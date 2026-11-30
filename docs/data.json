@@ -1,6 +1,6 @@
 {
   "app_title": "MyNews",
-  "generated_at": "2026-11-30T13:59:42.770142+00:00",
+  "generated_at": "2026-11-30T15:00:06.706558+00:00",
   "categories": [
     "音楽",
     "不動産",
@@ -14,7 +14,7 @@
       "name": "推しアーティスト",
       "category": "音楽",
       "emoji": "🎵",
-      "count": 12
+      "count": 11
     },
     {
       "name": "ライブ・コンサート全般",
@@ -26,13 +26,13 @@
       "name": "道場物件（品川・大田）",
       "category": "不動産",
       "emoji": "🏠",
-      "count": 2
+      "count": 5
     },
     {
       "name": "道場物件（鎌倉・湘南）",
       "category": "不動産",
       "emoji": "🏠",
-      "count": 7
+      "count": 5
     },
     {
       "name": "地域ニュース 品川",
@@ -50,7 +50,7 @@
       "name": "合気道・武道",
       "category": "武道",
       "emoji": "🥋",
-      "count": 5
+      "count": 9
     },
     {
       "name": "経済・ビジネス",
@@ -66,6 +66,42 @@
     }
   ],
   "items": [
+    {
+      "title": "Amodei提案のフロンティアAI法制化と、Anthropic自身の学習ペースの抑制",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWG1QNmROZ1FDWWwxaS1LWE8zWkRhaV9YVUdlLWVUOGdpRllmQlJsYjE5RHNDc3JsYnRURlA3VG1qeUhtRVZwZVFERERJSUw2WkhEblBhemNBUmI0azNFREwwdGlFQkRiVGl5a3FUMm9zM1FxTjRNU01qazI0Vm1tWTdIRnFZZDNmaE5zdzhzUnlnYnU2VTcwZ3QyZWcxRFBoMHpOUXphdG44UnRGdWgwRU1aaDBIUQ?oc=5",
+      "source": "news.lavx.hu",
+      "published": "2026-11-30T14:09:28+00:00",
+      "summary": "Amodei提案のフロンティアAI法制化と、Anthropic自身の学習ペースの抑制 news.lavx.hu",
+      "id": "baefa3e0cc2a13ec",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Amodei提案のフロンティアAI法制化と、Anthropic自身の訓練ペースの調整",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcjFjZGJSRzlPODZDYm51YWVfczE5RnM2ZXc4RjJfTmtOTDA2Zm55VjhZMG1xRXVBVklXNzRhZVVyOGtqVHotVkk4d1o2UTVnZWNzbkVkWUpoeVJPMEpuSlQ2N3RLaHlFNzA3RXl0blp4RkhjbTlkbjlvb1J2aG1uZFFreUF6RFBiX196ZkNmTmFkTm9OcWp3MkRVLUdlQXlxQkxYbGtpM0tvS1Y3eW1LcmdTaw?oc=5",
+      "source": "news.lavx.hu",
+      "published": "2026-11-30T14:09:28+00:00",
+      "summary": "Amodei提案のフロンティアAI法制化と、Anthropic自身の訓練ペースの調整 news.lavx.hu",
+      "id": "99b1ffd7068a79f9",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "AnthropicのCEOであるAmodei氏は、次期モデルのセキュリティとアライメントを",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeWctLVVFc1JLM25oZmpiTC13RWs5M2Vxd01tWDN0dURuUkpNT3ExNmRVVVRGLXpVcU1vejU2UGpZX3NiZm5peXFPbWNVaC1TLUV4Ny16aWdIUW9abnZEdl9iZFphZVM1ZFZjMWdoODBSZlpzdlRaTFM0LVVxMGl4YVc3OHJUY0lJNHFHNFlHM0ZfbXBoLXR4MWhqMmVUdVJ4dDU2NHFMMVZEZVVa?oc=5",
+      "source": "Moomoo",
+      "published": "2026-11-30T13:38:12+00:00",
+      "summary": "AnthropicのCEOであるAmodei氏は、次期モデルのセキュリティとアライメントを Moomoo",
+      "id": "c2c22cca1474c81c",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
     {
       "title": "Musk Flags Gavin Baker’s Warning: If Models Compete, the Surplus Flows “to Compute, Customers and Incumbents.” Bad News for Anthropic",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRExxLTdSSDJJR2Y5OVdCRHVwS1RoU3YyQ2xaZ01EaU1ZR3NTYld5ekFWb2Q1Z0x2ZVBhdmR6YnBJLTZlQm5EclRNZEIzbk9NZHBodXZOZTRHYno1bElhQ2NObjFrREpRQ1B1SWdEOTYzNWFLUHZmSkZvNWxydlVaMUh6dmZSN1R4U2NGYnpBN0ZjNVlsSkZQLU5rMjZQSkJXamhZNGRiWWc1amlUVXhHM3Rfd0xMdlFobHJQaVBQT01iOURxQmphdmNEVG5DSnNKQl90V2hxdDNXMjg0b28xWnVfTFgxeGNMT0NrYQ?oc=5",
@@ -187,36 +223,12 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "SpaceXとAnthropicのロックアップ解除が迫る、米国株の「兆ドル自社株買い防衛線」揺らぐ恐れ",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96aWF3dDRZb0U2d3h6Tm1ZMUc0UVhKalY4RGFCQWJZSTk1UFZrbW1DUDFuNHh6ZHc3NmpXVHFYemlTZ21VWG9KMF9uYTc0VkY1ZUxMb2hkbTVjQmRWUHAxcldFeDJ5eDhnQlpma3pGdlBqeHZD?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-11-30T09:26:00+00:00",
-      "summary": "SpaceXとAnthropicのロックアップ解除が迫る、米国株の「兆ドル自社株買い防衛線」揺らぐ恐れ BigGo ファイナンス",
-      "id": "893a2aa809d5eb27",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "「湘南藤沢オーパ」の特設スタジオで、レディオ湘南の公開生放送を行った",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mV3BrVEp4XzBKaExtVERzTlR0WE5yMFdOTXlnTUw0dC11RlRobEFrV3VRZUxNWkM5TG4zRjkyS3hGTk10NmJWTk1UWXNhVkxVbmJfQQ?oc=5",
       "source": "湘南経済新聞",
       "published": "2026-11-30T09:24:45+00:00",
       "summary": "「湘南藤沢オーパ」の特設スタジオで、レディオ湘南の公開生放送を行った 湘南経済新聞",
       "id": "79311201a8e15dc1",
-      "category": "不動産",
-      "topic": "道場物件（鎌倉・湘南）",
-      "emoji": "🏠",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "「湘南藤沢オーパ」館内の特設スタジオで公開生放送を見守る人たち",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZSjkyejFPSkcxSnVsZVU0Wk8wcHdDZWNXVU5BbklCSjhkdi1QVlNnQTQ5TmVSSDZXT1JjNnVsMzdiS0x4TGRYZWF0cGZEcjFlQmxPUQ?oc=5",
-      "source": "湘南経済新聞",
-      "published": "2026-11-30T09:24:45+00:00",
-      "summary": "「湘南藤沢オーパ」館内の特設スタジオで公開生放送を見守る人たち 湘南経済新聞",
-      "id": "acd4d49253f6ea8b",
       "category": "不動産",
       "topic": "道場物件（鎌倉・湘南）",
       "emoji": "🏠",
@@ -283,18 +295,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "「【eラーニング】ビジネスパーソンのための生成AIアウトプットレビュー（UAI19DD）」リリースのお知らせ（富士通ラーニングメディア）",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80dUV3YnNsblhfdDdndDhqR0ZaNWVrNy1Lc01BVFdnSWE5VllOZVllX1NudkJsR2o2b2FuSnFrRERsWE82WWF5QzF0X0tnN3RZZXVF?oc=5",
-      "source": "ZDNET Japan",
-      "published": "2026-11-30T08:45:00+00:00",
-      "summary": "「【eラーニング】ビジネスパーソンのための生成AIアウトプットレビュー（UAI19DD）」リリースのお知らせ（富士通ラーニングメディア） ZDNET Japan",
-      "id": "8e76c53072bdcc53",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "あいみょん、メジャーデビュー10周年記念日本武道館公演をU-NEXTで独占ライブ配信決定！",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sUzVvb1h6WmpjVXBuVHM1Z0lrbzIxTHA1WFcwV2h0dWF3TWktQUY0c1JYWVFDbVhPaWpfVXhjMUV6M0VxVS01ZV9zZHpDUUtYX0ppc3dSWEFoZk5KOFFWVnZUNU5OajJRanR0dEtmMm9Gc0RuM2FBZkxDbw?oc=5",
       "source": "産経ニュース",
@@ -304,18 +304,6 @@
       "category": "音楽",
       "topic": "推しアーティスト",
       "emoji": "🎵",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "塩漬けの基幹システムを、誰が読み解くのか――NSSOLがAnthropicと提携、Claude Codeでレガシー移行に挑む",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0xRVdVQlhOWmFlTEY2QjN1d1QtYU52YnRqNkhFX2NBY0hIdHhCZWRaS2pJT3EyYlFYYTNBWHk3S1k1QWVzV0RUWUs1TQ?oc=5",
-      "source": "ThinkIT",
-      "published": "2026-11-30T08:29:54+00:00",
-      "summary": "塩漬けの基幹システムを、誰が読み解くのか――NSSOLがAnthropicと提携、Claude Codeでレガシー移行に挑む ThinkIT",
-      "id": "56eeff4e5f633b8c",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -343,6 +331,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "東京流通センターで自動運転車両による輸送サービス「RaaS（Robovan as a Service）」PoC始動",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8wM0ozblJobDRqWk1LdlJXR1pNTGRrLU8wOEZFQWg3MV84a1NuNjFSUnY0TXdRTlRITWxEODZYbnNTNUhDNmp2RWZneXcxa3FneDNhVWlObGU1LXFlajJsNzZhTVNiNG13aUkxXzFwZ1YtcmRrWTl4WnJSMA?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-11-30T06:30:28+00:00",
+      "summary": "東京流通センターで自動運転車両による輸送サービス「RaaS（Robovan as a Service）」PoC始動 ニコニコニュース",
+      "id": "9b46315ad1514445",
+      "category": "不動産",
+      "topic": "道場物件（品川・大田）",
+      "emoji": "🏠",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "自動運転車を保有せず横持ち輸送、TRCで事業化検証",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE96VjVja19CRGZIMmJRaXJLRnJfMU8zdzEydEwzMEZzWktTRzVpcVUza3VWTldoc29nMVBmSzB3NW4xTGVUeHowVGl3?oc=5",
       "source": "LOGISTICS TODAY",
@@ -351,6 +351,18 @@
       "id": "db0c3c4d119632d6",
       "category": "不動産",
       "topic": "道場物件（品川・大田）",
+      "emoji": "🏠",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "「湘南藤沢オーパ」館内の特設スタジオで公開生放送を見守る人たち",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZSjkyejFPSkcxSnVsZVU0Wk8wcHdDZWNXVU5BbklCSjhkdi1QVlNnQTQ5TmVSSDZXT1JjNnVsMzdiS0x4TGRYZWF0cGZEcjFlQmxPUQ?oc=5",
+      "source": "湘南経済新聞",
+      "published": "2026-11-30T05:03:21+00:00",
+      "summary": "「湘南藤沢オーパ」館内の特設スタジオで公開生放送を見守る人たち 湘南経済新聞",
+      "id": "acd4d49253f6ea8b",
+      "category": "不動産",
+      "topic": "道場物件（鎌倉・湘南）",
       "emoji": "🏠",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
@@ -439,18 +451,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "パフォーマンスカンパニーto R mansionによる光と影とサーカスが織りなす新しい『あらしのよるに』 12/1 （水）チケット一般発売開始！",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VakVQaTFTVkZubmxaT3U5Q3dKbjVEU3JSYzlPdGZoTWxLQ3QtSHpudXpMWXNoT1BPVHdWaDd5YmN4cFV0bkU5M0gzYWxfZmxsWHdBb1EzX0FVN0lDNFdCQlBVZVN3YTg4REE?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-11-30T01:00:02+00:00",
-      "summary": "パフォーマンスカンパニーto R mansionによる光と影とサーカスが織りなす新しい『あらしのよるに』 12/1 （水）チケット一般発売開始！ PR TIMES",
-      "id": "c58dd3a13396b852",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "鶴岡八幡宮で破魔矢作りが最盛期 神奈川 鎌倉",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OdG9kQWFrYWRwTE5maVEtR3NMcnluSVJQRklNRW5xWmNXNnNBY0RmckFBYkZJWGJpeHEwZkJmWU5aMG1WcjBwSG5HbkRtdThISU9DY0tLVEJ3RzBGTG84?oc=5",
       "source": "NHKニュース",
@@ -493,18 +493,6 @@
       "published": "2026-11-29T13:10:28+00:00",
       "summary": "鎌倉・七里ガ浜で「サーファーが流されている」救急隊が引き揚げも男性死亡、当時は波浪注意報が発令 Yahoo!ニュース",
       "id": "59496f7a8427e430",
-      "category": "地域",
-      "topic": "地域ニュース 鎌倉",
-      "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "鎌倉市の七里ヶ浜でサーフィン中の男性（52）流され死亡（テレビ朝日系（ANN））",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaYmNTbE9CR2VwQWZsclF1TzBqb0o0OEN1b1YtTTZMZGo3WFl5ZFFYOXRUdXl3N0RwMmhLQkNCNkpRQzJQc3otRmpqUEZrZElIRmpyLTFwd1N0UF9OQ0NRNnBWWXpwdDVhUzI3YWh1aWNqcFJGS0JuYmNQdm5KLTg?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-29T09:49:04+00:00",
-      "summary": "鎌倉市の七里ヶ浜でサーフィン中の男性（52）流され死亡（テレビ朝日系（ANN）） Yahoo!ニュース",
-      "id": "9aeffdd76eb42d86",
       "category": "地域",
       "topic": "地域ニュース 鎌倉",
       "emoji": "📍",
@@ -559,6 +547,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "「な、なんやこれ！！！ めっちゃおいしい……」 “鎌倉の隠れ銘菓”に「激ウマすぎて止まらんですw」「軽い食感でおいしい」と絶賛の声（ねとらぼ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PcjRlMnFNR0xHX3d5Z3kwdThWTUVWLWduRTJKOUhQV0lYSmtSMVJBX1p6cVBxdGRhUlgyaEZXLUhseFltb3pmM2g5TW50UzZoVzRDX1l1dTlLRXRJWjhyTnZFREg2RnpiNnl3OTdnSThpTGxPS3QyMV9xYW00cDA?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-11-28T13:20:00+00:00",
+      "summary": "「な、なんやこれ！！！ めっちゃおいしい……」 “鎌倉の隠れ銘菓”に「激ウマすぎて止まらんですw」「軽い食感でおいしい」と絶賛の声（ねとらぼ） Yahoo!ニュース",
+      "id": "e1d634ca7580cc5f",
+      "category": "地域",
+      "topic": "地域ニュース 鎌倉",
+      "emoji": "📍",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "【柔道】黒潮旗武道大会で男子は東海大相模高、女子は淑徳高が優勝 女子代表の塚田真希監督「将来代表になってくれたら」",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA4eHdXbjFRT0hZRUdyTlBhaVdnUmlUWF82U0s1RU51cEZaNGIxOEdqQUNtN214aFJwOHZlLWlSNWFFY1NSRGpZ?oc=5",
       "source": "スポーツブル",
@@ -607,12 +607,12 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "SWEET LOVE SHOWER 2026が大盛況のうちに終幕! あいみょん、Creepy Nuts、レミオロメン、アジカン、Vaundyら96組が集結した3日間",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OcXRGUWFaMGxlM3F3eE03bkhuNHZaVGJ2RktjVXl3cmtaRFFkMEVpSTVXSW04UGNSdWQ4SjAwQXUxZzdBNUxrRDZZeG13WG9KQnc?oc=5",
-      "source": "Mikiki by TOWER RECORDS",
-      "published": "2026-11-28T01:33:27+00:00",
-      "summary": "SWEET LOVE SHOWER 2026が大盛況のうちに終幕! あいみょん、Creepy Nuts、レミオロメン、アジカン、Vaundyら96組が集結した3日間 Mikiki by TOWER RECORDS",
-      "id": "399dd6c6377ad6f0",
+      "title": "【あいみょん セトリ】 10th anniversary LIVE 2026「、、、」(てんてんてん)IN 日本武道館 セットリストまとめ",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ud2VpTXdGTjZ5STBuRlFaSEVrbEtBVFJmVGhRODZ4T1BaY2x1S0dPdzZDNWRuNG5Qdk5SZGRENWEtY05CYk5XVld3?oc=5",
+      "source": "もとりょこblog -",
+      "published": "2026-11-28T06:40:10+00:00",
+      "summary": "【あいみょん セトリ】 10th anniversary LIVE 2026「、、、」(てんてんてん)IN 日本武道館 セットリストまとめ もとりょこblog -",
+      "id": "952c4e11748a5792",
       "category": "音楽",
       "topic": "推しアーティスト",
       "emoji": "🎵",
@@ -631,12 +631,12 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "「ひとりTPDプロデュース東京パフォーマンスドール」が12/26日に東京・新宿のハナミチ東京歌舞伎町で「太陽とシスコムーン」と〝競演〟 チケット一般発売がスタート（中日スポーツ）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBESUJaRHVwa2RHdVpPZ1NCZE9CaHE0WkhVVVQ5cktLLXJvM2dQVXJDNi1ZbUtobWxkTWVPcU1TS05RMTBFaTNUTDFxeE1RSzFtZlNsaTJSNTFSek1fanRneHBLNV83UlRjcndFdUMzZkcwdFRLSVZaUHc5X1ZqX0k?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-27T15:00:53+00:00",
-      "summary": "「ひとりTPDプロデュース東京パフォーマンスドール」が12/26日に東京・新宿のハナミチ東京歌舞伎町で「太陽とシスコムーン」と〝競演〟 チケット一般発売がスタート（中日スポーツ） Yahoo!ニュース",
-      "id": "50a277217824e53b",
+      "title": "「ひとりTPDプロデュース東京パフォーマンスドール」が12/26日に東京・新宿のハナミチ東京歌舞伎町で「太陽とシスコムーン」と〝競演〟 チケット一般発売がスタート",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPTnVwZjlpOVI0ZUg2QnU4endLZHNHal9jQmtoN0pRRk5rUXlyLVR5SnMtOTktUUQxY2ZiVXRfb1RxUFZPcFY4YVotajJRMV8yWFdRaA?oc=5",
+      "source": "中日新聞Web",
+      "published": "2026-11-27T15:00:00+00:00",
+      "summary": "「ひとりTPDプロデュース東京パフォーマンスドール」が12/26日に東京・新宿のハナミチ東京歌舞伎町で「太陽とシスコムーン」と〝競演〟 チケット一般発売がスタート 中日新聞Web",
+      "id": "dd33dd0f3f961d8f",
       "category": "音楽",
       "topic": "ライブ・コンサート全般",
       "emoji": "🎤",
@@ -787,6 +787,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "豪快な技披露 合気道東湖塾演武大会",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZdVBwS0pkQy1ZTmtaOFZCQW1ubTFuNXFjenNnM0xfVEl3YVV6b2FfQ2N5MlYxNDVzUC1XX1BwaUpTUlNzQU1WVFI1cllOekU?oc=5",
+      "source": "福島民報デジタル",
+      "published": "2026-11-25T20:00:00+00:00",
+      "summary": "豪快な技披露 合気道東湖塾演武大会 福島民報デジタル",
+      "id": "3c3332fadabcb74e",
+      "category": "武道",
+      "topic": "合気道・武道",
+      "emoji": "🥋",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "＜レポート＞横浜アリーナに最多の3万人、ふるさと港北＆ヨコアリくん祭り大盛況",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tVTBia1JQb3NKUXJfcUZaU0ZQTXk5MDA5T29TZ3dWQkt3UURwNTBYLTRoTk5MN2U5VDZ1UUdYdERVMktZNE1Fd3phVzlCN1p1cEY0Z2ZDQTZPWnJIdlpZdHk5RQ?oc=5",
       "source": "新横浜新聞（しんよこ新聞）",
@@ -799,15 +811,15 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "仙台大が初優勝 明治神宮野球",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBlTFpJUjJWOEdPZmJJQlBwd2Z6QlpuYXpZd01PVGJ4ejlwNkxYVFhxMlloR0ZDSWpEYnU3bzVkRkMtakpiU1FkclJITjNGYUpaV3dn?oc=5",
-      "source": "湘南経済新聞",
-      "published": "2026-11-25T09:00:14+00:00",
-      "summary": "仙台大が初優勝 明治神宮野球 湘南経済新聞",
-      "id": "8ed36648cd3d33d3",
-      "category": "不動産",
-      "topic": "道場物件（鎌倉・湘南）",
-      "emoji": "🏠",
+      "title": "その僧侶は、武道への情熱を携えて2026年の全国スポーツ大会に出場する。",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWZZTnJTX09zSlpUenlrZTBIMW1vVVNDbHQ0OUdTblBqUG5RSEJUV0ZDMU16Ulp6dmpObDQ4V0QyMlg5dm56bUtnZS02bkxJQXlwZnJXZFBQVTFtR2dEUDlPVmdYOU5YRU03RXk0dGYyTDV4VHpiaFdvMzN5YzBEZWlJRE5zS05HV3JMX2NOS0VjN3pM?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-11-25T07:16:03+00:00",
+      "summary": "その僧侶は、武道への情熱を携えて2026年の全国スポーツ大会に出場する。 Vietnam.vn",
+      "id": "36d90f9a61eef041",
+      "category": "武道",
+      "topic": "合気道・武道",
+      "emoji": "🥋",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -823,26 +835,26 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "取り調べ勉強会初公開",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sd1VVMDNrSXVDTmxRZHBaSmQ5Z192MDFDa0RiQmxXb2NlVElFOG53bG15V3VETFpXcF82MVdrR3lZOUloRnZwNFBvZUlJel85QXNn?oc=5",
+      "title": "政府専門調査会が初会合",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Scnd3c2pSMTVobUNTaHdpc21vbGhCSFgzbUdFNG9XQzg1aEFUVktrdGF5YTN5SFUwek9xcUxiWTBHckx5TFBCX1RUcWI4U3hXZ2tN?oc=5",
       "source": "湘南経済新聞",
-      "published": "2026-11-24T11:59:52+00:00",
-      "summary": "取り調べ勉強会初公開 湘南経済新聞",
-      "id": "f798cc087b4777e5",
+      "published": "2026-11-24T11:30:11+00:00",
+      "summary": "政府専門調査会が初会合 湘南経済新聞",
+      "id": "190dc0412206b37e",
       "category": "不動産",
       "topic": "道場物件（鎌倉・湘南）",
       "emoji": "🏠",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "戸郷、４０００万円ダウン プロ野球",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16V1NnaGsxcHc4ekpnLTRQNjVOeXh2MHBKR1Y3LUxwS1A2eDN3M3Fxdk0zU0pjYldDZHpQY18wQ1NGN3BidjQ0andSaGRpWG15eFRB?oc=5",
-      "source": "湘南経済新聞",
-      "published": "2026-11-24T10:59:51+00:00",
-      "summary": "戸郷、４０００万円ダウン プロ野球 湘南経済新聞",
-      "id": "5fb825242741d35c",
+      "title": "福島県のスーパーマーケット「いちい」が商業施設向けリーシングDXシステム「ショップカウンター エンタープライズ」を導入",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16alk2c2hzVDlnSUlGQzNMczZDTENfXzA0djRCQzJBdmMyOGg4Z3RiNVZ5VXd2UTdEMjJUSktxd3AwZC1NWHFVNkxtcE9zZHBFbFpaVVNzV1pJdUY2bmt3UnNSS3B2aTgy?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-11-24T08:51:13+00:00",
+      "summary": "福島県のスーパーマーケット「いちい」が商業施設向けリーシングDXシステム「ショップカウンター エンタープライズ」を導入 ニコニコニュース",
+      "id": "4369795d6431a36b",
       "category": "不動産",
-      "topic": "道場物件（鎌倉・湘南）",
+      "topic": "道場物件（品川・大田）",
       "emoji": "🏠",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
@@ -871,18 +883,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "【鎌倉市】「HERSTONE Guest Room」開催｜金沢のほうじ茶やシルクシャツ、パールジュエリーが集結",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xOEtLLXJwSVFoNVBZY3RmU2gtOGpjZnV5Ymd3b3VWSnc1S2ZGSHZGMGc2MEZHWTg1VDJBOF9zSENxZ0VtUjZ4VWlCMUltQzhFSENleThyaEdjckV2NXI3QkE1bm9mUzEy?oc=5",
-      "source": "湘南人",
-      "published": "2026-11-23T08:00:00+00:00",
-      "summary": "【鎌倉市】「HERSTONE Guest Room」開催｜金沢のほうじ茶やシルクシャツ、パールジュエリーが集結 湘南人",
-      "id": "b48c70d0f530f5db",
-      "category": "不動産",
-      "topic": "道場物件（鎌倉・湘南）",
-      "emoji": "🏠",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "あいみょん、タトゥー丸見えの筋肉披露し「ムキムキすぎ（汗）」 二の腕の仕上がりぶりに反響（ピンズバNEWS）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iSTBUUlFja0pjbXJuZDY1R1FNZFBIaVhVOFplazFuamlOalhIWjNFbHlwRnBVQl9WQ3VkZHJVenJRQmRCdjd1UDdHdWJRSGYzUW5Gb0trbFhOdEdNOS0tdklmbFdTcHo1NEFzbzNUR2o5N3MxZ0RUd0NDNzVfQTQ?oc=5",
       "source": "Yahoo!ニュース",
@@ -892,6 +892,18 @@
       "category": "音楽",
       "topic": "推しアーティスト",
       "emoji": "🎵",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "ちゃんみな自身初の東京ドーム公演を全国100館規模の映画館でライブビューイング！一般発売1時間完売のプレミア公演",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vNjFrVTZYaldWamh5SjFKV19PNkc1MWJJZTdDaXBBZGpaZW9yU0Q0YlRkQzYtZHNteUVPa2ZGUXEtTVZ1cVc0ci1Yb3FzWk16QUFxd2N30gFbQVVfeXFMT3V6NjFiMkk5b1JvNWptNjgya0xJWDN4X0VfRHpEQ2w5LWR2MTV0QkJMVW1KNlhkTXloLU96V2NxNmNwTDFFbGRTR3VlbGZtcEdudHRPcmhqbENHYw?oc=5",
+      "source": "ウォーカープラス",
+      "published": "2026-11-22T08:00:00+00:00",
+      "summary": "ちゃんみな自身初の東京ドーム公演を全国100館規模の映画館でライブビューイング！一般発売1時間完売のプレミア公演 ウォーカープラス",
+      "id": "04b0f4c7ebcbaba4",
+      "category": "音楽",
+      "topic": "ライブ・コンサート全般",
+      "emoji": "🎤",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -931,10 +943,22 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "TOCビル 建て替えて2040年前後に開業！テナントは？最新情報も！",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZU3Z1eUo0RmVfTlI2VThLLWcxakF3RmJkZmRCYTFJTmFZenBVX2xkQjZpTjJFcWs3eWo0S2lhZFNuNDhHOFBhT3h5QkstN2M?oc=5",
+      "source": "出店ウォッチ",
+      "published": "2026-11-21T08:00:00+00:00",
+      "summary": "TOCビル 建て替えて2040年前後に開業！テナントは？最新情報も！ 出店ウォッチ",
+      "id": "8f63a34f0f6b3e7e",
+      "category": "不動産",
+      "topic": "道場物件（品川・大田）",
+      "emoji": "🏠",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "品川区「秋の八潮花火大会」が本日開催 模擬店や盆踊りも",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSjQ1aXR2Y1dDY2UwN3BOZm9TeEtISjlKLUZBcHBKbW8zTjk5YlZNdkxRN3kyU2FSdVlqMW5EdmFiSEU1MFdWdVI1NTJ4U2RGSXBGbFNvZm15aG5HWTN2ZUxEdzlqUE93V0JIUE5DU0FUUlFPcUtKV0dUTEN5bGRaTjlCWGtYdw?oc=5",
       "source": "夜景FAN",
-      "published": "2026-11-21T05:27:13+00:00",
+      "published": "2026-11-21T08:00:00+00:00",
       "summary": "品川区「秋の八潮花火大会」が本日開催 模擬店や盆踊りも 夜景FAN",
       "id": "762fb1ddb3e64e59",
       "category": "地域",
@@ -967,18 +991,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "あいみょん、NHK『SONGS』出演決定 もう一度見たいパフォーマンスを募集",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ya2wzTFIwc2pFUWh3cEpaUGdBUUJFekhmWm1lZ19neENrNWp5eWg3WUQ0bXI2bW5tSlZ2dGNzNEJCUUpqVC1fYXBfY1p2eFZ6dlNfZVFQcU9RUS1zZTFHUXJXUVNXTW5JOWJUb29Sbw?oc=5",
-      "source": "ぴあエンタメ情報",
-      "published": "2026-11-20T08:00:00+00:00",
-      "summary": "あいみょん、NHK『SONGS』出演決定 もう一度見たいパフォーマンスを募集 ぴあエンタメ情報",
-      "id": "8749fe910038f3c3",
-      "category": "音楽",
-      "topic": "推しアーティスト",
-      "emoji": "🎵",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "若者向け新イベント「出張版しなわかカフェ」",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01elFGWWJOeUR5Yk9jRHRoMElKZl94bzFlZEFLbmM0SjRlNUdjV0tISVlhR1V2OFJ1VmhfTktCQnpYc0pzVF8wVTlRS0VVdzFaVVZjMUplR2tzaF8tR2R0VmxMUmEtVmJJcmxLWU8tR0s0S3pVM3hIYWRESHV3UQ?oc=5",
       "source": "www.city.shinagawa.tokyo.jp",
@@ -991,6 +1003,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "今年はどっちが勝つ？琴平高校で剣道部VSなぎなた部「異種武道大会」 香川",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10bmFRcGFpRVd2akp4ZmtrM1JTbTduN3BmMUdiTUpJYzEtMHhnNnBLaXd5UnFMUGNuNzJTa0xzWEp5MUxQbmRsYVBMY2pRclZO?oc=5",
+      "source": "KSBニュース",
+      "published": "2026-11-20T08:00:00+00:00",
+      "summary": "今年はどっちが勝つ？琴平高校で剣道部VSなぎなた部「異種武道大会」 香川 KSBニュース",
+      "id": "00da75f1dfc292e0",
+      "category": "武道",
+      "topic": "合気道・武道",
+      "emoji": "🥋",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "区民の祭典“ふるさと港北”と“ヨコアリくん祭り”は11月23日（祝）にアリーナで",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mMnYtSkRkQk96YnlNd0h0b1lxR2xSb3F1YXY3d0QzUUZuOU5oalFkT24ybTVINWhCUUVBNlM4OHo0cUp0YVE2RDVmWFdmVVpLaV8ydlN0VGF5VTVBa2VKTg?oc=5",
       "source": "新横浜新聞（しんよこ新聞）",
@@ -1000,6 +1024,30 @@
       "category": "音楽",
       "topic": "ライブ・コンサート全般",
       "emoji": "🎤",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "第10回全国スポーツ大会：ダナン武道大会、準備完了",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd2QwalcxMWk3N2Y5bDZqUGVUYUpiUDNuVW04aExmaVpHWk9lQndROUhXenlGQmd2YW1oWmw5NWpnV0lBQ19SZ2xUZGVlMkhyTzluMWlLem5MWmNoVWc2Ym1LOWhDeWJXc01rSUZlTG0wdmF3djM2QVVrTUpPRFg3eHZKWEpUSDlYV2FSQXZVNGxLZw?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-11-19T00:03:35+00:00",
+      "summary": "第10回全国スポーツ大会：ダナン武道大会、準備完了 Vietnam.vn",
+      "id": "c4676970745c0e71",
+      "category": "武道",
+      "topic": "合気道・武道",
+      "emoji": "🥋",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "片瀬海岸で高校生ライブイベント 「青春」をテーマに開催へ、出演者募集",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5MSU5URHFwQndXZVQ5N3JJVTRjZ0ViU2xfbDVuc09DSjNVa0pQMW5aNDhxVHQ1S2xxSGhZSlVDanU3cmkybnNiN3ZVOWFYTXYzSXc?oc=5",
+      "source": "湘南経済新聞",
+      "published": "2026-11-18T08:00:00+00:00",
+      "summary": "片瀬海岸で高校生ライブイベント 「青春」をテーマに開催へ、出演者募集 湘南経済新聞",
+      "id": "91f32b65ed0fea1e",
+      "category": "不動産",
+      "topic": "道場物件（鎌倉・湘南）",
+      "emoji": "🏠",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -1028,10 +1076,10 @@
     },
     {
       "title": "商業不動産の“新規テナント開拓”をAIで支援する「SHOPCOUNTER リーシング」を提供開始",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxRnJmVkc3VmFYcEZIVmVGMnJUNWJPZzEwUzF2dEZQMzlNQWR4X2tzZU5nMDlNWnVsLUxBcXFHYkRBaVA3NWJpSkQ3RmRRLUttYWEtTWdieEpyVzJzWDVFd1dQVmx1S1hnWHc?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-11-17T08:00:00+00:00",
-      "summary": "商業不動産の“新規テナント開拓”をAIで支援する「SHOPCOUNTER リーシング」を提供開始 PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92SzFPVF81bFV4NFo4bTBwQjdPMER6Ulo1S1JITHhaT2Y5dzNZUm1zajNpWkhxaGhPYnJVRWdYaE9FWUpnbDFpRUVISUVrTVFoclUxenlOOE9NOXMzM3Rvb2lmYUJVcG0xZTZrY0ZRYmZ1dw?oc=5",
+      "source": "Infoseek",
+      "published": "2026-11-17T03:15:25+00:00",
+      "summary": "商業不動産の“新規テナント開拓”をAIで支援する「SHOPCOUNTER リーシング」を提供開始 Infoseek",
       "id": "34cf5d5cd7e4b304",
       "category": "不動産",
       "topic": "道場物件（品川・大田）",
@@ -1039,5 +1087,5 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     }
   ],
-  "count": 81
+  "count": 85
 }
