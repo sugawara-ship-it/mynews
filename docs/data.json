@@ -1,6 +1,6 @@
 {
   "app_title": "MyNews",
-  "generated_at": "2026-12-01T06:49:30.192569+00:00",
+  "generated_at": "2026-12-01T07:50:26.941630+00:00",
   "categories": [
     "音楽",
     "不動産",
@@ -20,7 +20,7 @@
       "name": "ライブ・コンサート全般",
       "category": "音楽",
       "emoji": "🎤",
-      "count": 8
+      "count": 9
     },
     {
       "name": "道場物件（品川・大田）",
@@ -32,7 +32,7 @@
       "name": "道場物件（鎌倉・湘南）",
       "category": "不動産",
       "emoji": "🏠",
-      "count": 7
+      "count": 8
     },
     {
       "name": "地域ニュース 品川",
@@ -50,7 +50,7 @@
       "name": "合気道・武道",
       "category": "武道",
       "emoji": "🥋",
-      "count": 9
+      "count": 7
     },
     {
       "name": "経済・ビジネス",
@@ -66,6 +66,90 @@
     }
   ],
   "items": [
+    {
+      "title": "Anthropicが格子暗号論文を公開、ML-KEMの基盤に触れBitcoinが一時5.8万ドル割れ",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43dzl6N0RrWUJRdFh5NDRDcE5EV3diRFBMZEoxeldVcVh0UldLT0ozZ0pwWTl0VU5RbDNUMUlhbEhQbC1rOFZZVjF0VEZVa3FRZmpmb1hNMEdVR3gwUW5Zd0R1MmlqRUFJU29SV3RaSjRIWkxR?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-01T07:36:00+00:00",
+      "summary": "Anthropicが格子暗号論文を公開、ML-KEMの基盤に触れBitcoinが一時5.8万ドル割れ BigGo ファイナンス",
+      "id": "b724e7d07c51d46e",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Anthropic、AIで格子暗号の新たな量子計算手法を発見 現行の耐量子暗号規格への実用上の影響なし",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pMjVucmxYeHNtMFgyaVdmdzRpUFh3WmNTT0JhZVVKRHhrelFGLThOdEpIYkxZRk1mY0JYTmxkQ0NuTUFyakJQblVtTFRzZzNkNkRpODBqeklNbTVvYUFHZlItUQ?oc=5",
+      "source": "NOVAIST",
+      "published": "2026-12-01T07:18:41+00:00",
+      "summary": "Anthropic、AIで格子暗号の新たな量子計算手法を発見 現行の耐量子暗号規格への実用上の影響なし NOVAIST",
+      "id": "787649e34403125c",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Anthropic社は、新しいAIモデルの開発を14日間一時停止し、トレーニングを2027年1月まで延期した。",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWm9GY05qeEpsQm1ZM3lUVDB1ZVZONnRmMFp0cG1MNTl1UjM1OTJaOGxjRFNjYUJHR1lyeHhweFY0NEI4YmtWNVNEX2RFNlV3TkJQWERrUG5QN0xPRFJCS2ljaWhXNDJLOG1aV1R1SjVFRHF1YlVnN3RvdnlVaGtMSThmSEhjRXFpU1RidGl2RVIwNDhGd0VGWWJ2dndESmNXdFdUYjBPVE9YRUZjSzNpbG4tLWU0TWxnWnY3M3lIUQ?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-01T07:09:54+00:00",
+      "summary": "Anthropic社は、新しいAIモデルの開発を14日間一時停止し、トレーニングを2027年1月まで延期した。 Vietnam.vn",
+      "id": "d146e1ee2bd95f31",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Anthropic、Claudeの作業拒否報告に見解 「過度な慎重さ」が一因",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSW9zdUVJUGcwaERWbEoxeEN4MnVlalRSd1libVhKem1tc0tZYlhBOVcxLWl4TXBvZXlCRDB0Ui1jMjRCOWhhZjd3Mi1HU0pfSVlCYjRSVXh6SDIxT2pNcUJpMEExdWcyOTJXa2wtOU83S1ZxOHAzWnh3UEVRVlhIdU9NMnYxVm55T1pfNXhfYnh3TTQ0d0lYNFZ6bnhzdWszSVNxQWphR21rMmlMa1ZSWUtqMnU?oc=5",
+      "source": "디지털투데이",
+      "published": "2026-12-01T07:00:00+00:00",
+      "summary": "Anthropic、Claudeの作業拒否報告に見解 「過度な慎重さ」が一因 디지털투데이",
+      "id": "2951d0b27ed7a03d",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "「広告敗因会議 2026 冬 ～生成AI・ゼロクリック検索・Cookie完全移行。激動の年に、 9社が明かすリアルな敗因とV字回復～」にWACULが登壇（PR TIMES）",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rYWZMVHpuQzhCYjYyYnM0aUV3MEQ4dEdGV2paLUVhRjBCMDBCTV9hMjc5YXRRdVJNNmd2YTJDbWZBWkctcDFyZ09jejhPZ3hUeTNUYzVfQ1V3UFY5Sm5FLVpkLWFuYm1z?oc=5",
+      "source": "毎日新聞",
+      "published": "2026-12-01T06:53:05+00:00",
+      "summary": "「広告敗因会議 2026 冬 ～生成AI・ゼロクリック検索・Cookie完全移行。激動の年に、 9社が明かすリアルな敗因とV字回復～」にWACULが登壇（PR TIMES） 毎日新聞",
+      "id": "df40aa1f3984aa28",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Anthropic、次期AIモデルの事前学習を6週間以上延期 安全対策と自己改善の速度制限を導入",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fbl81eTI5YW9TZXI3bU5mZmhhVjdCSDlkTnEwVVdPajBvNmI3dktEczlYX1BaWnI4MU50am1ETnZuSmJmM3RZRXNVMmhPVk1VVjdLZ2JlMG5pcHZTa2dSbEdFRENIN3Bv?oc=5",
+      "source": "NOVAIST",
+      "published": "2026-12-01T06:47:49+00:00",
+      "summary": "Anthropic、次期AIモデルの事前学習を6週間以上延期 安全対策と自己改善の速度制限を導入 NOVAIST",
+      "id": "364b745ebd65fec8",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Anthropic、AI開発を減速　次期モデルの学習延期",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53N1l1SnUybEhXSldwQWFPNWpDMlpsQzljQ3hmVHhFWXdqUUZyVFU4RVozdlMzbUh1eVcyMmNjMGd1QWZsT25xNHduSVB4bXQtOGFuWXhobVlWcVZCR0ZMRG5LUGM0VFJIUmZTcjFMY2pETDV6MVkxLVhn0gGOAUFVX3lxTFA4VnRwYjFza0E2dG5hM2R1VnY5RlhKcnZfTGpkdmowekJMOVVPQWw1TGlmT29UalROMmpVYWMwU19FYnVWVy1pa3RRQnVxdDRnX3RqM3dqZjd1X2hPT2l6cjNXOXpGN042WHJ5RTlOSTdtWWJPMy13UV91dnJUR0ZwSlJYcW96VWtXbHRwUkE?oc=5",
+      "source": "Chosunbiz",
+      "published": "2026-12-01T06:44:00+00:00",
+      "summary": "Anthropic、AI開発を減速 次期モデルの学習延期 Chosunbiz",
+      "id": "0ba43c6ceee8d947",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
     {
       "title": "プレスリリース：生成AIは人事をどう変えるのか？日本マイクロソフト、パナソニック、YKK APらが登壇する「第1回 HR EXPO オンライン」を開催（PR TIMES）",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CRGpTcVpsVTdTRXd4dnRFUjZmOFVWejhKMXdGQml4bnhKZXZycTdIQ0pCQmVRNzdkVjJzUGVRTUFId2JrOVVPRUNHeHVCT0QxN0RUNlQ3ZHN4VW1xbFVEVU5GZEZTTGtX?oc=5",
@@ -151,66 +235,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "アンソロピック、Claudeによる耐量子暗号の解読研究を公開",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XMzJiVzd4Q3FCZ0VaeVI0LS1VZDBkV3VwVzlPY1lsRFBuT21VOUk4OVRNdGZMaHhUOF9KeW9CalBzN2NUVm5WWUJicG5yYkpYeGxBSA?oc=5",
-      "source": "CoinPartner",
-      "published": "2026-12-01T04:01:55+00:00",
-      "summary": "アンソロピック、Claudeによる耐量子暗号の解読研究を公開 CoinPartner",
-      "id": "fd21d38da02d2238",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "Anthropic（アンソロピック）、格子暗号への量子攻撃の理論を公表 暗号学者団体「現行規格には遠く及ばない」",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UbUp3M29GQ19OaWRUVElha2ZuRFEtcGRjcEMwX19nelZCcHlaNzVVMDBzMEFnR1lTbWg5aFBHWi1JX2JEbnhSVTM5cEZDaWIydlVNUmx0Qnd2SHpaUlVqeXFZQnY1UXE4bmtSYWk1SUNxYlFScTJaM3hTOTJxOEU?oc=5",
-      "source": "Iolite（アイオライト）",
-      "published": "2026-12-01T03:45:00+00:00",
-      "summary": "Anthropic（アンソロピック）、格子暗号への量子攻撃の理論を公表 暗号学者団体「現行規格には遠く及ばない」 Iolite（アイオライト）",
-      "id": "7b67efb39f15d26b",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "Claudeのアンソロピックとソニー、ホンダの「意外な共通点」 | 今週のキーワード 真壁昭夫",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9zQ3J2Q05rVlJaZUcyYWhWUjF0UlQ4b2hnVEtlZmppd2FYYnBsSkdTUm9RdXJ1YWRTczhFMVJrYkZMQ2thMkVRaUc5U0o?oc=5",
-      "source": "ダイヤモンド・オンライン",
-      "published": "2026-12-01T03:30:00+00:00",
-      "summary": "Claudeのアンソロピックとソニー、ホンダの「意外な共通点」 | 今週のキーワード 真壁昭夫 ダイヤモンド・オンライン",
-      "id": "f38cee3edb061199",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "Anthropicが自ら6週間のブレーキ――次世代AIモデルの学習、2027年1月まで延期に",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5wY2xOTWVNYlpOWHlRZ3ZIQ3c0WjAtT3htNE1IOGFYWWVyT0xyQmJMRXBGS1V4alVJRnplSTlab21PZw?oc=5",
-      "source": "shiritomo",
-      "published": "2026-12-01T03:26:50+00:00",
-      "summary": "Anthropicが自ら6週間のブレーキ――次世代AIモデルの学習、2027年1月まで延期に shiritomo",
-      "id": "20f7b8f818c516f5",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "Anthropicが未公開のClaudeで次世代暗号技術の安全性に疑問を投げかける数学的な研究成果を発表",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaV2FwU2NvZ04zTWVWZ2dmN18yZ2k0b1pjVlhWYWU1LVkwY3VVZGF4bjRwYUExcDJURWxKM2pPWE50M1ZyYXJpbG5CZVp1T290eFNhU3FhbExWMVRyTFczdVphVHpaQlFfc256V09CNFhGSU9LbnRB?oc=5",
-      "source": "GIGAZINE",
-      "published": "2026-12-01T03:19:00+00:00",
-      "summary": "Anthropicが未公開のClaudeで次世代暗号技術の安全性に疑問を投げかける数学的な研究成果を発表 GIGAZINE",
-      "id": "6f62009d19fc8150",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "令和8年度「大崎第二地区 地域交流レクリエーション」を開催",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU2RWT3k2bEk3eUQ3ank2SnhKVUxjbFRTMXk5U0pjeGxOZUNldFhTZjRyRUdHb0JtVEpucG15bVhvcUtOZFJRaHdzMWU0R21WQ0RPSU4tbDlKN2ZoMG9MdzlyanJvWm9TUW0xNkpBdHh1S2xDU0pLWDNkNGFMZDZrSEJyNS13cU1fb0ZxMHU0ejNGdjl6?oc=5",
       "source": "www.city.shinagawa.tokyo.jp",
@@ -232,18 +256,6 @@
       "category": "経済",
       "topic": "経済・ビジネス",
       "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "AnthropicのAI、耐量子暗号の弱点を発見…「現行のセキュリティに影響なし」",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UVnpaSWZ0aC01STN5VXhSN1IzUUkxSlhlUDhyNDZ6Vk5qV2tfb3dtbTA3N2dwWnlvZkYzWlBkTFRqemprR2t3QkR1SHpoTkRWZUphUG4xZ0hjbzhET0VvOHpyOWY3RnAxS0cwOGhvaGs5Y19N?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-12-01T02:40:53+00:00",
-      "summary": "AnthropicのAI、耐量子暗号の弱点を発見…「現行のセキュリティに影響なし」 BigGo ファイナンス",
-      "id": "3fcdf82e1154716f",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -271,15 +283,15 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "「RSA暗号が解読された」騒動、Anthropicも火消し--「現在のセキュリティに影響なし」",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GNkxEcm1laFZKbGlDYnRrNEZPUG1HZHVUdWItc2ZmVjcxZ1A1SmNjVzRYckZLeDJIS3R5N3hOUG10RG4xRDhfSmFlVjNzRzZzd1E?oc=5",
-      "source": "CNET Japan",
-      "published": "2026-12-01T01:57:00+00:00",
-      "summary": "「RSA暗号が解読された」騒動、Anthropicも火消し--「現在のセキュリティに影響なし」 CNET Japan",
-      "id": "6ce14b27638506f7",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
+      "title": "藤沢で自宅から材料を持ち寄る工作ワークショップ 遊び方「再発見」の場に",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JcnJUTjNuY2twbmJOQTB3aC10Y08zMTRyekNOSEhPeUJQY1k1ejhXbGVtVXByLXBMQkVaaFdvTGVybXh2QldLaEhrOVE0S2d6eEE?oc=5",
+      "source": "湘南経済新聞",
+      "published": "2026-12-01T01:09:30+00:00",
+      "summary": "藤沢で自宅から材料を持ち寄る工作ワークショップ 遊び方「再発見」の場に 湘南経済新聞",
+      "id": "bb934c8eade0dc3c",
+      "category": "不動産",
+      "topic": "道場物件（鎌倉・湘南）",
+      "emoji": "🏠",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -391,6 +403,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "「湘南藤沢オーパ」館内の特設スタジオで公開生放送を見守る人たち",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZSjkyejFPSkcxSnVsZVU0Wk8wcHdDZWNXVU5BbklCSjhkdi1QVlNnQTQ5TmVSSDZXT1JjNnVsMzdiS0x4TGRYZWF0cGZEcjFlQmxPUQ?oc=5",
+      "source": "湘南経済新聞",
+      "published": "2026-11-30T09:24:45+00:00",
+      "summary": "「湘南藤沢オーパ」館内の特設スタジオで公開生放送を見守る人たち 湘南経済新聞",
+      "id": "acd4d49253f6ea8b",
+      "category": "不動産",
+      "topic": "道場物件（鎌倉・湘南）",
+      "emoji": "🏠",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "【LIVE】『AIMYON 10th anniversary LIVE 2026「、、、」IN 日本武道館』の独占ライブ配信について",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QRVR2Wk5saUVvRVIzbXNjWktSQ3Ytby1UVzRkTGloSmlXS1BKdWlMZnlBM1NSbTQxNDdJbTlST3NJTzFXOVRObGRlMDRGMlExa3ZmRnNOaVRpV1I5?oc=5",
       "source": "U-NEXTヘルプセンター",
@@ -436,18 +460,6 @@
       "category": "地域",
       "topic": "地域ニュース 鎌倉",
       "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "コロッケさんが詐欺被害防止訴え",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JVnVPWHI5ZWhDbmZBRmdYWHBZRDZzdlgxVGhBUkZHVTlVMEgxX3pINGY1emJOb0RhbDF2eHhEbGY4cEVUNDFhbU1yck9jazBjcWNn?oc=5",
-      "source": "湘南経済新聞",
-      "published": "2026-11-30T08:03:43+00:00",
-      "summary": "コロッケさんが詐欺被害防止訴え 湘南経済新聞",
-      "id": "4a4636c2a78094fe",
-      "category": "不動産",
-      "topic": "道場物件（鎌倉・湘南）",
-      "emoji": "🏠",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -499,18 +511,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "「市議が婚姻届など無断撮影し投稿」鎌倉市が発表 市議反論「個人情報写ってない」（テレビ朝日系（ANN））",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0cWlfc0o3cGZvMlJwamJwaFg0QlJNZHdYcTZqZ3F2ek05V09XQTJXYnZkV0sxdVBZZldHQk5aNVgzbTBobThxblZvVjBkazBMWm1BdExib1BFR2F6QzNUZE5kcWZRLTdIVzBDSWk0d3NnTnRCUHF2cW5YcXc0X00?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-30T03:03:15+00:00",
-      "summary": "「市議が婚姻届など無断撮影し投稿」鎌倉市が発表 市議反論「個人情報写ってない」（テレビ朝日系（ANN）） Yahoo!ニュース",
-      "id": "70963c1bcaf1004b",
-      "category": "地域",
-      "topic": "地域ニュース 鎌倉",
-      "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "東京ホテイソン単独公演ツアー「鵺－ぬえ－」全国8会場で",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlSW44aEV1UlhUQzhuREZqQU9NanNMbmlQTzJmejI2dWJOcVFuLWxDZTZObm52OFpsbHZSZ0EyM2l3THVicWktcElZOUgxQQ?oc=5",
       "source": "ナタリー",
@@ -529,18 +529,6 @@
       "published": "2026-11-30T01:26:47+00:00",
       "summary": "日銀・植田総裁、12月利上げに含み「次回会合含め適切に判断」 日本経済新聞",
       "id": "40e6edd259e47691",
-      "category": "経済",
-      "topic": "経済・ビジネス",
-      "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "2026年11月版のデータ整備を行いました。",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FWjRxc182MUVPeWp3QzBtZDdjczhBUUxJWTlrQXNTSG5RbjRmYWEwRWE0eTRRU3NiSW44VVNFWGhmUjBsaXJ0cXpkZVlKdEtfd2RlVzJ3RXRzSTlUSmgxcXl0UnJxYzZpRlE?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-11-30T01:16:22+00:00",
-      "summary": "2026年11月版のデータ整備を行いました。 PR TIMES",
-      "id": "03f55e45bc6ec794",
       "category": "経済",
       "topic": "経済・ビジネス",
       "emoji": "💹",
@@ -667,6 +655,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "「な、なんやこれ！！！ めっちゃおいしい……」 “鎌倉の隠れ銘菓”に「激ウマすぎて止まらんですw」「軽い食感でおいしい」と絶賛の声（ねとらぼ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PcjRlMnFNR0xHX3d5Z3kwdThWTUVWLWduRTJKOUhQV0lYSmtSMVJBX1p6cVBxdGRhUlgyaEZXLUhseFltb3pmM2g5TW50UzZoVzRDX1l1dTlLRXRJWjhyTnZFREg2RnpiNnl3OTdnSThpTGxPS3QyMV9xYW00cDA?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-11-28T13:20:00+00:00",
+      "summary": "「な、なんやこれ！！！ めっちゃおいしい……」 “鎌倉の隠れ銘菓”に「激ウマすぎて止まらんですw」「軽い食感でおいしい」と絶賛の声（ねとらぼ） Yahoo!ニュース",
+      "id": "e1d634ca7580cc5f",
+      "category": "地域",
+      "topic": "地域ニュース 鎌倉",
+      "emoji": "📍",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "【柔道】黒潮旗武道大会で男子は東海大相模高、女子は淑徳高が優勝 女子代表の塚田真希監督「将来代表になってくれたら」",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA4eHdXbjFRT0hZRUdyTlBhaVdnUmlUWF82U0s1RU51cEZaNGIxOEdqQUNtN214aFJwOHZlLWlSNWFFY1NSRGpZ?oc=5",
       "source": "スポーツブル",
@@ -688,6 +688,18 @@
       "category": "音楽",
       "topic": "ライブ・コンサート全般",
       "emoji": "🎤",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "電気代・ガス代補助金2026冬｜12月使用分から10社値下がり・1月から4.5円引き【いつまで・いくら】",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SQkNlTnk1eTFKLUs5MF9KRHRoanlFelRjWjdxYTI2dFNwQnh3S2J3eUI4Qm40UG1LeDZaMUVpQ25udmFPUHV1Mmx4eUx2clJBTG9MZkVJRGV4U3V4b2pF?oc=5",
+      "source": "補助金ポータル",
+      "published": "2026-11-28T08:00:00+00:00",
+      "summary": "電気代・ガス代補助金2026冬｜12月使用分から10社値下がり・1月から4.5円引き【いつまで・いくら】 補助金ポータル",
+      "id": "bbe40ae403bd9ef6",
+      "category": "経済",
+      "topic": "経済・ビジネス",
+      "emoji": "💹",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -727,12 +739,12 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "「ひとりTPDプロデュース東京パフォーマンスドール」が12/26日に東京・新宿のハナミチ東京歌舞伎町で「太陽とシスコムーン」と〝競演〟 チケット一般発売がスタート（中日スポーツ）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBESUJaRHVwa2RHdVpPZ1NCZE9CaHE0WkhVVVQ5cktLLXJvM2dQVXJDNi1ZbUtobWxkTWVPcU1TS05RMTBFaTNUTDFxeE1RSzFtZlNsaTJSNTFSek1fanRneHBLNV83UlRjcndFdUMzZkcwdFRLSVZaUHc5X1ZqX0k?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-27T15:00:53+00:00",
-      "summary": "「ひとりTPDプロデュース東京パフォーマンスドール」が12/26日に東京・新宿のハナミチ東京歌舞伎町で「太陽とシスコムーン」と〝競演〟 チケット一般発売がスタート（中日スポーツ） Yahoo!ニュース",
-      "id": "50a277217824e53b",
+      "title": "「ひとりTPDプロデュース東京パフォーマンスドール」が12/26日に東京・新宿のハナミチ東京歌舞伎町で「太陽とシスコムーン」と〝競演〟 チケット一般発売がスタート",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPTnVwZjlpOVI0ZUg2QnU4endLZHNHal9jQmtoN0pRRk5rUXlyLVR5SnMtOTktUUQxY2ZiVXRfb1RxUFZPcFY4YVotajJRMV8yWFdRaA?oc=5",
+      "source": "中日新聞Web",
+      "published": "2026-11-27T15:00:00+00:00",
+      "summary": "「ひとりTPDプロデュース東京パフォーマンスドール」が12/26日に東京・新宿のハナミチ東京歌舞伎町で「太陽とシスコムーン」と〝競演〟 チケット一般発売がスタート 中日新聞Web",
+      "id": "dd33dd0f3f961d8f",
       "category": "音楽",
       "topic": "ライブ・コンサート全般",
       "emoji": "🎤",
@@ -775,12 +787,12 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "米ドル円相場のカギは高市政権の夏場の政策運営 財政拡張抑制が焦点 野村證券・後藤祐二朗",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93MHl0RWo5OFpld1RfVVpwekxtYnVJOTVBM1pMY2NUSHRJYUlVVHJoTTNEX0FuR2FSNndhbENpNVctbmJxTXpibFgxM0QyT0VfbXh0VWQ0QkE0MnRPY1pz?oc=5",
+      "title": "日本の「勝ち筋」 「3つの上げ」で「四方よし」。日本経済の変身は2026年も進む 野村證券・森田京平",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JMUpIWkIxQmpZejgtamtOY3BnY2pzcXptSHNBTGxYYU1Ebm5HTGp0cllaa19QRGR1dEtnSnBlU0hHVUZZLXZ2Y3NzcE1EZVNEczFRaC1YM2FQdjN5N1Iw?oc=5",
       "source": "野村證券",
       "published": "2026-11-27T08:00:00+00:00",
-      "summary": "米ドル円相場のカギは高市政権の夏場の政策運営 財政拡張抑制が焦点 野村證券・後藤祐二朗 野村證券",
-      "id": "787aff718f6c76b2",
+      "summary": "日本の「勝ち筋」 「3つの上げ」で「四方よし」。日本経済の変身は2026年も進む 野村證券・森田京平 野村證券",
+      "id": "5e77da4bdc3397b1",
       "category": "経済",
       "topic": "経済・ビジネス",
       "emoji": "💹",
@@ -823,6 +835,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "豪快な技披露 合気道東湖塾演武大会",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZdVBwS0pkQy1ZTmtaOFZCQW1ubTFuNXFjenNnM0xfVEl3YVV6b2FfQ2N5MlYxNDVzUC1XX1BwaUpTUlNzQU1WVFI1cllOekU?oc=5",
+      "source": "福島民報デジタル",
+      "published": "2026-11-25T20:00:00+00:00",
+      "summary": "豪快な技披露 合気道東湖塾演武大会 福島民報デジタル",
+      "id": "3c3332fadabcb74e",
+      "category": "武道",
+      "topic": "合気道・武道",
+      "emoji": "🥋",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "２９年大河は「三成のうた」",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Wc2p4ZGpCZ0FSbndqVW9WNmE1Z294djZLV1VLU2NMLXZ4Vk9QR2xwV2lIRng1cFJDQ2x4aTRid3JtTGFUSWpOeGdXMXNPZHlRY0JZ?oc=5",
       "source": "湘南経済新聞",
@@ -856,18 +880,6 @@
       "category": "不動産",
       "topic": "道場物件（鎌倉・湘南）",
       "emoji": "🏠",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "その僧侶は、武道への情熱を携えて2026年の全国スポーツ大会に出場する。",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWZZTnJTX09zSlpUenlrZTBIMW1vVVNDbHQ0OUdTblBqUG5RSEJUV0ZDMU16Ulp6dmpObDQ4V0QyMlg5dm56bUtnZS02bkxJQXlwZnJXZFBQVTFtR2dEUDlPVmdYOU5YRU03RXk0dGYyTDV4VHpiaFdvMzN5YzBEZWlJRE5zS05HV3JMX2NOS0VjN3pM?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-11-25T07:16:03+00:00",
-      "summary": "その僧侶は、武道への情熱を携えて2026年の全国スポーツ大会に出場する。 Vietnam.vn",
-      "id": "36d90f9a61eef041",
-      "category": "武道",
-      "topic": "合気道・武道",
-      "emoji": "🥋",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -931,6 +943,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "ちゃんみな自身初の東京ドーム公演を全国100館規模の映画館でライブビューイング！一般発売1時間完売のプレミア公演",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vNjFrVTZYaldWamh5SjFKV19PNkc1MWJJZTdDaXBBZGpaZW9yU0Q0YlRkQzYtZHNteUVPa2ZGUXEtTVZ1cVc0ci1Yb3FzWk16QUFxd2N30gFbQVVfeXFMT3V6NjFiMkk5b1JvNWptNjgya0xJWDN4X0VfRHpEQ2w5LWR2MTV0QkJMVW1KNlhkTXloLU96V2NxNmNwTDFFbGRTR3VlbGZtcEdudHRPcmhqbENHYw?oc=5",
+      "source": "ウォーカープラス",
+      "published": "2026-11-22T08:00:00+00:00",
+      "summary": "ちゃんみな自身初の東京ドーム公演を全国100館規模の映画館でライブビューイング！一般発売1時間完売のプレミア公演 ウォーカープラス",
+      "id": "04b0f4c7ebcbaba4",
+      "category": "音楽",
+      "topic": "ライブ・コンサート全般",
+      "emoji": "🎤",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "トミーズ雅、米津玄師の姿勢に感銘「好きレベルで勝てる時代は終わった」（日刊スポーツ）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TUDk4a0Q4S05abHNMWUtqRHBPQktCOGd6b1dvSllxR1daTC1RLWoyMHNKRWcyRl9qa1ZxdmNUUDBSXzdXb1RRdnFwbXVVRkNBQWtFd0lpRS1pZnNjOHF3UjF5VzhrYzNFRE5GVFBjTUdyakhnNVh1TU4xWmROTmc?oc=5",
       "source": "Yahoo!ニュース",
@@ -976,30 +1000,6 @@
       "category": "地域",
       "topic": "地域ニュース 品川",
       "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "今年はどっちが勝つ？琴平高校で剣道部VSなぎなた部「異種武道大会」 香川",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10bmFRcGFpRVd2akp4ZmtrM1JTbTduN3BmMUdiTUpJYzEtMHhnNnBLaXd5UnFMUGNuNzJTa0xzWEp5MUxQbmRsYVBMY2pRclZO?oc=5",
-      "source": "KSBニュース",
-      "published": "2026-11-20T08:00:00+00:00",
-      "summary": "今年はどっちが勝つ？琴平高校で剣道部VSなぎなた部「異種武道大会」 香川 KSBニュース",
-      "id": "00da75f1dfc292e0",
-      "category": "武道",
-      "topic": "合気道・武道",
-      "emoji": "🥋",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "第10回全国スポーツ大会：ダナン武道大会、準備完了",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd2QwalcxMWk3N2Y5bDZqUGVUYUpiUDNuVW04aExmaVpHWk9lQndROUhXenlGQmd2YW1oWmw5NWpnV0lBQ19SZ2xUZGVlMkhyTzluMWlLem5MWmNoVWc2Ym1LOWhDeWJXc01rSUZlTG0wdmF3djM2QVVrTUpPRFg3eHZKWEpUSDlYV2FSQXZVNGxLZw?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-11-19T00:03:35+00:00",
-      "summary": "第10回全国スポーツ大会：ダナン武道大会、準備完了 Vietnam.vn",
-      "id": "c4676970745c0e71",
-      "category": "武道",
-      "topic": "合気道・武道",
-      "emoji": "🥋",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
