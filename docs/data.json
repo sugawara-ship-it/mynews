@@ -1,6 +1,6 @@
 {
   "app_title": "MyNews",
-  "generated_at": "2026-12-06T20:20:10.409846+00:00",
+  "generated_at": "2026-12-06T21:36:06.970761+00:00",
   "categories": [
     "音楽",
     "不動産",
@@ -26,7 +26,7 @@
       "name": "道場物件（品川・大田）",
       "category": "不動産",
       "emoji": "🏠",
-      "count": 2
+      "count": 3
     },
     {
       "name": "道場物件（鎌倉・湘南）",
@@ -38,7 +38,7 @@
       "name": "地域ニュース 品川",
       "category": "地域",
       "emoji": "📍",
-      "count": 8
+      "count": 9
     },
     {
       "name": "地域ニュース 鎌倉",
@@ -67,6 +67,54 @@
   ],
   "items": [
     {
+      "title": "NEC、自社のSI知見とClaude Codeを組み合わせたモダナイゼーション支援を開始 開発の高速化とガバナンス強化を両立",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkMkN5c2ZOLUFXel8yb0kxNnNuZHVMRjZVMXV0NFJXclB5NnpwRFY0TExNVzhTWHF0N2RJVjVienFHZE5jWUxPU0JtNTdJcjBnWmhFU3Qtd0pBbEhDS2p6VnpnaFl6UmM?oc=5",
+      "source": "クラウド Watch",
+      "published": "2026-12-06T21:30:00+00:00",
+      "summary": "NEC、自社のSI知見とClaude Codeを組み合わせたモダナイゼーション支援を開始 開発の高速化とガバナンス強化を両立 クラウド Watch",
+      "id": "e7e056022b68142f",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Alibaba’s Qwen4 Matched Claude Sonnet 5.5 on Accounting at 1/167th of the Cost. Bad News for Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZnZKM2FoYnVOT0wzYnN4bUdmOFgxN08xMGNkX0ppbWZ0Q0FYMEFRN0R5SWY3M3hacVV6Q19QcC1ORXVlTEhwaVJBMl9ZOUR3bW80X3JBeDlYSjUteUFLZi1HUDA5OFhYSTVCVmJlaTlhV3dIU0VhS28tcDdES2dBZlZRLTdxdTFpaVJ2ZVA2UFIzLU5mUjVmX1RmME1vX0lFRDZfOE9CQXpwMjB5Z3VSZk81cWZjOEo5OXl5el9IU0ZGTlpJa0NUNQ?oc=5",
+      "source": "TIKR.com",
+      "published": "2026-12-06T21:27:18+00:00",
+      "summary": "Alibaba’s Qwen4 Matched Claude Sonnet 5.5 on Accounting at 1/167th of the Cost. Bad News for Anthropic TIKR.com",
+      "id": "6ece0cc04aca9b9c",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "【鎌倉市】能登半島地震から学ぶ防災と福祉 1月16日に講演会開催・定員80名",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53RU8yV09zalJrUW1YQ0xVZExlOHN6RUU5TExndlFjRVd6QS02QktuRzJGNTF4NGxKRVNWckJvLUY5NkxDLV96RTBYV1NPTVp6c0JadEpXUy1rMFN3eGpn?oc=5",
+      "source": "選挙ドットコム",
+      "published": "2026-12-06T21:04:22+00:00",
+      "summary": "【鎌倉市】能登半島地震から学ぶ防災と福祉 1月16日に講演会開催・定員80名 選挙ドットコム",
+      "id": "bf1b9b21be52351f",
+      "category": "地域",
+      "topic": "地域ニュース 鎌倉",
+      "emoji": "📍",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "「日銀の利上げ」は景気を冷やすどころか日本経済を救う【円安を食い止めることこそがこの国の重要な課題だから】",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54dXE5Q2pya0hRX0twR2lEYjJaVFJINjJlQnJOdEMyeXZyS3IzZDZMWW9zMlBld1FqTXRVbUdpRFhULUhiTm4tU19jY0xMb1U?oc=5",
+      "source": "現代ビジネス",
+      "published": "2026-12-06T21:00:30+00:00",
+      "summary": "「日銀の利上げ」は景気を冷やすどころか日本経済を救う【円安を食い止めることこそがこの国の重要な課題だから】 現代ビジネス",
+      "id": "761265a2b99fac29",
+      "category": "経済",
+      "topic": "経済・ビジネス",
+      "emoji": "💹",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "2027日本経済総予測：政策金利正常化は最終盤 2028年初に2.0％か 木内登英",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HcEJremkwZFZ1Q2c0ZHUtS1BqUEhJbnZ2dGpFcV9YUUhiUGlPaWNXeEZlcFJOdGkwR1VxLTFjcEVnam45RnZNN2ZXX0x5TGgxaDl6Y29nUkVVQWVkdXVpVXJRMUc1T2pHZEU0VmlEQnRmMlYwekE0YmZSQmYtdzg?oc=5",
       "source": "週刊エコノミスト Online",
@@ -88,6 +136,18 @@
       "category": "経済",
       "topic": "経済・ビジネス",
       "emoji": "💹",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Claude Code「今後確認しない」の意外なワナ 公開リポジトリ1122件で認証情報の漏えいが発覚した理由",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HcnhIOHA0OEJkWnJ2Rm4tekhvMUJWakl4Sl9vTTRPN05iX3k3MWZwV2FZYzlQcjRCWElaVmZaMlVWQkVINzFiRV93VndJRVpjYWJKTjEwTkRzZHZPelYyYlNKa1BXQl91QkkwS2gtTmU1QQ?oc=5",
+      "source": "ITmedia",
+      "published": "2026-12-06T20:00:00+00:00",
+      "summary": "Claude Code「今後確認しない」の意外なワナ 公開リポジトリ1122件で認証情報の漏えいが発覚した理由 ITmedia",
+      "id": "42ff339a175d30f7",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -157,6 +217,18 @@
       "published": "2026-12-06T12:31:01+00:00",
       "summary": "3つの部品を交換しても直らない。そんなとき、Claudeが頼りになった（ライフハッカー・ジャパン） Yahoo!ニュース",
       "id": "0762341e59b29fc4",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "PA日報 | AnthropicとOpenAI、暗号技術の一部弱点に関する声明を発表；過去30日間で休眠10年以上のアドレスから計15,409枚のBTCが起動",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GV2Y2NnAtUkxPaFk4dlJsUzN2S3JmTElndlltY1RYVTdtLTd0QThWWjZBVXF5QURvTXhrNTN6OXJRbVhuaDQzQV9sdFRIeW9KSm5FRVV4WnhVU2VKRnpfMjBucEF6SU10VS1ZSWp2MHFWWE0zVlVveWhXLUhrVDA?oc=5",
+      "source": "PANews",
+      "published": "2026-12-06T09:57:11+00:00",
+      "summary": "PA日報 | AnthropicとOpenAI、暗号技術の一部弱点に関する声明を発表；過去30日間で休眠10年以上のアドレスから計15,409枚のBTCが起動 PANews",
+      "id": "c8badc013dabd99d",
       "category": "テック",
       "topic": "テクノロジー・AI",
       "emoji": "🤖",
@@ -244,54 +316,6 @@
       "category": "音楽",
       "topic": "ライブ・コンサート全般",
       "emoji": "🎤",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "プレスリリース：生成AIに「弁護士事務所のおすすめは？」を144回質問、言及率30%超は2社［2026年11月調査］（PR TIMES）",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JRGNGODNZdktHcGJMOHVTR3N3TzhuWTA2WFhjN0RIUWpjRFc2WktfUGtYejdPRWl4aWtVcy01TU1xR2hlMUxGd0lxWVNlNGZYbW9ZSjVxVXR5TEVYd1R0VC1xdGhHZjB5?oc=5",
-      "source": "毎日新聞",
-      "published": "2026-12-06T03:22:41+00:00",
-      "summary": "プレスリリース：生成AIに「弁護士事務所のおすすめは？」を144回質問、言及率30%超は2社［2026年11月調査］（PR TIMES） 毎日新聞",
-      "id": "1ed4d204371ac7a7",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "OpenAIとAnthropic、2027年前半に耐量子暗号へ移行--大幅な前倒し",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xMnhWanhVVV9mMXNtODdzOXRKZjhFS1pTMWFld2hhUkpXakZXUlY0bGpwZFBQby1rQU9iaG1Eb09kUlhSMkxPbDRJRUZoQ2dwQmxwQ0wzLUVJVEd1dnZ6VWU5ZXZNeU5PX3ZRNlFvOUNVejR3WDd6dExIaFFZanM?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-06T02:19:00+00:00",
-      "summary": "OpenAIとAnthropic、2027年前半に耐量子暗号へ移行--大幅な前倒し Yahoo!ニュース",
-      "id": "8e4b3b9fcd3c6196",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "OpenAIとAnthropic、耐量子暗号への移行を2027年上期に前倒し 未公開AIの試験で暗号に弱点",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zMDg4eFFwbTZlUWR3LXB0N3ExTlRKczFnOUpsSFZmWWhGUjZCOEZRdWVucXc2aXo2OGtTNnozazdzVlJtOGw1bTVhM2xzUUQzQ0E?oc=5",
-      "source": "CNET Japan",
-      "published": "2026-12-06T00:44:00+00:00",
-      "summary": "OpenAIとAnthropic、耐量子暗号への移行を2027年上期に前倒し 未公開AIの試験で暗号に弱点 CNET Japan",
-      "id": "60983ab3c2fde5b6",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "Waseem AlShikh氏、Claudeモデルが高い割合で企業の指示を上書きすることを発見",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYjdDTWRnLU56TTJuZmRjRXhfT2ZTTDh3VEthSWZ3YlA3SlMwSnlMclEtMGh5MF82RF96SVJNLVc0cE9SU196blhxTU5TRDVkanZFdm1fR250WUFwV1lQMDJZSnZpY3BZdm9aTEpXVFNlblBsSVg3UXNUT3cteXR5N0FFYWphVDBJcG84YzRCY0VUWk1vckRSVmxNeEt2WnJmQlhaY091bFZTLU9ISTZJVlBnUnNsRUVVOW1ESV9NV3NGcUstcFE?oc=5",
-      "source": "news.lavx.hu",
-      "published": "2026-12-06T00:18:35+00:00",
-      "summary": "Waseem AlShikh氏、Claudeモデルが高い割合で企業の指示を上書きすることを発見 news.lavx.hu",
-      "id": "0e8caf85b2e4ccab",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -643,18 +667,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "広島を、日本で2番目にAIを使いこなす県へ。ホリエモンAI学校が「広島校」を開校、地元中小企業のDXを対面支援",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ENXYyNG5kZ01jMzhkUWJjSnNDN3o1Smt5MHg5d0Jsdlo0TFdENEtyeVQyazJIaDlsMHpkdGZsZlM2eXpqUTg4UmJIaGZ3M3BiUEx6ZmVpOTlBZ25FWUNEMFVlS0IzX2l3dHc?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-12-03T23:30:01+00:00",
-      "summary": "広島を、日本で2番目にAIを使いこなす県へ。ホリエモンAI学校が「広島校」を開校、地元中小企業のDXを対面支援 PR TIMES",
-      "id": "e054e82049e8e00d",
-      "category": "経済",
-      "topic": "経済・ビジネス",
-      "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "【鎌倉市】12月5・6日開催！図書館イベントが無料・申込不要",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tNXpaam41VTRJbXBISUo2MDlZS0pFaEpMNGozWUhyVFVoWGdlZ2M2N2Nobm5rRnNZNHJzamVGNFZuU2p5TkRXYkJTc0xQQ0htNV9vdXVjM3hyTVZDY2lR?oc=5",
       "source": "選挙ドットコム",
@@ -751,14 +763,14 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "湘南鎌倉総合病院 妊産婦向け無料オンデマンドバス 市内全域に拡大 鎌倉市がシステム改修費などを助成",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SQ2tDOVlneU5EbjRHdnJ3X1BlSjRHQmJMNzBXUERGU0JBTnlsTEwxYnFQSFBTUFV2NHBHc2xHajlUamF6dW9vamtBY2ZiUTA2YXJxMnE5SXZkTkdTcmd0VUdLVEo?oc=5",
-      "source": "タウンニュース",
-      "published": "2026-12-03T15:00:00+00:00",
-      "summary": "湘南鎌倉総合病院 妊産婦向け無料オンデマンドバス 市内全域に拡大 鎌倉市がシステム改修費などを助成 タウンニュース",
-      "id": "2b4d85aa2c4e3134",
+      "title": "【品川区】五反田TOCビルで入場無料の親子イベント「リトル・ママフェスタ」が12/11・12に開催されます",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zTUlkMUxkMkRNdnR3MDdDNXRjVE0xbVhBaWE4QmQzZl9ndFlaTGtDSzBVZjcxeFNMYVRSN3pOYXk5bkREVW5sMFEwcFhvUE5zQzg5SUNkNElPOUljcE0wdE8wSEp3b2FVcHpOY2VpWXhLdnJsUGc?oc=5",
+      "source": "号外NET 品川区",
+      "published": "2026-12-03T02:10:00+00:00",
+      "summary": "【品川区】五反田TOCビルで入場無料の親子イベント「リトル・ママフェスタ」が12/11・12に開催されます 号外NET 品川区",
+      "id": "edc21eba9bf7aad4",
       "category": "地域",
-      "topic": "地域ニュース 鎌倉",
+      "topic": "地域ニュース 品川",
       "emoji": "📍",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
@@ -931,6 +943,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "東京流通センターで自動運転車両による輸送サービス「RaaS（Robovan as a Service）」PoC始動",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50aVEtSzMxdTQ1QVMyVjZqNjZZMU1RNTB1SEdRanlBd2pFUXl6U3dLcWZVM0t1cHRDLXYteUJqLWg0RnBXMmFvTzg1UjlqSlBDUFp2R0Nsa3RyUmVIcWppUGRZb19PTVdEdS05SjE4dw?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-11-30T06:30:28+00:00",
+      "summary": "東京流通センターで自動運転車両による輸送サービス「RaaS（Robovan as a Service）」PoC始動 ニコニコニュース",
+      "id": "9b46315ad1514445",
+      "category": "不動産",
+      "topic": "道場物件（品川・大田）",
+      "emoji": "🏠",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "【柔道】黒潮旗武道大会で男子は東海大相模高、女子は淑徳高が優勝 女子代表の塚田真希監督「将来代表になってくれたら」",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VanF1OEJYTXc5VnF0Y09zZ205NVg4STVqLThBUXhiMmFFU0xJejlBQllhczRpUHBBRko4NVJnSkFGWWtvNVdieFp5d1ZOOXc2bGhLUENtVi1xOU1BRm54cjVn?oc=5",
       "source": "スポーツ報知",
@@ -1003,5 +1027,5 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     }
   ],
-  "count": 78
+  "count": 80
 }
