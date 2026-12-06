@@ -1,6 +1,6 @@
 {
   "app_title": "MyNews",
-  "generated_at": "2026-12-06T21:36:06.970761+00:00",
+  "generated_at": "2026-12-06T22:52:54.837711+00:00",
   "categories": [
     "音楽",
     "不動産",
@@ -26,19 +26,19 @@
       "name": "道場物件（品川・大田）",
       "category": "不動産",
       "emoji": "🏠",
-      "count": 3
+      "count": 2
     },
     {
       "name": "道場物件（鎌倉・湘南）",
       "category": "不動産",
       "emoji": "🏠",
-      "count": 2
+      "count": 3
     },
     {
       "name": "地域ニュース 品川",
       "category": "地域",
       "emoji": "📍",
-      "count": 9
+      "count": 8
     },
     {
       "name": "地域ニュース 鎌倉",
@@ -50,7 +50,7 @@
       "name": "合気道・武道",
       "category": "武道",
       "emoji": "🥋",
-      "count": 6
+      "count": 7
     },
     {
       "name": "経済・ビジネス",
@@ -66,6 +66,54 @@
     }
   ],
   "items": [
+    {
+      "title": "米政府が言及した暗号の弱点、報告元はAnthropicとOpenAI 未公開AIで発見",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZT0JzT1J3aGstdEcwZzBJZTZrX0pPTUJkaVZFaWMtejZ4T1RxSVNJbHhkaTRzemFXanJ6MmpNaG1Cdk9wNVQ0NExJdUt4U1phTXFaR3gzMDY3a2Z4azFidDd1blV5ZjRK?oc=5",
+      "source": "マイナビニュース",
+      "published": "2026-12-06T22:44:08+00:00",
+      "summary": "米政府が言及した暗号の弱点、報告元はAnthropicとOpenAI 未公開AIで発見 マイナビニュース",
+      "id": "ee02a2949b4ec7eb",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Anthropic、OpenAIら米テック大手9社、ポスト量子暗号へ早期移行を支持する共同声明。米政府3機関の声明を受け",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43TXlnOVI1MTlqeGNPUWNoVTdPZUdmYUppbUctNU1UMXBmVjdzSVdzS2tBVm1iR3JxUGZxNlp5SG9qcXRLZUg4NV9zUkF4ZWlWcFU3bDRKLW1MVmx3WnpNaXRicDdzZmFnN2l3?oc=5",
+      "source": "INTERNET Watch",
+      "published": "2026-12-06T22:30:00+00:00",
+      "summary": "Anthropic、OpenAIら米テック大手9社、ポスト量子暗号へ早期移行を支持する共同声明。米政府3機関の声明を受け INTERNET Watch",
+      "id": "0285b74039ea0584",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "「日銀の利上げ」は景気を冷やすどころか日本経済を救う【円安を食い止めることこそがこの国の重要な課題だから】(マネー現代)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSlpvSlhzdHoxTFA3bXBBS0dKWC1acy13Z3k4MjlCVUF0a2MtUEpoTnU2djljRV9LaVJTUkdjbTNBTG8xcHBWNkZCdlFiVnZ6Tk5lMExTV2VuQjJtXzhCTXBONkJvNlZDWklhOWYxaWF3U0l0ekZKajhMa0ZxMVU5ZnBrdDFpcDQ?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-06T22:03:47+00:00",
+      "summary": "「日銀の利上げ」は景気を冷やすどころか日本経済を救う【円安を食い止めることこそがこの国の重要な課題だから】(マネー現代) Yahoo!ファイナンス",
+      "id": "e7add7b6928df681",
+      "category": "経済",
+      "topic": "経済・ビジネス",
+      "emoji": "💹",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "ＬＣＣ連覇の守屋美穂に鎌倉涼、西橋奈未、三浦永理…ＱＣ控える強豪集結～尼崎ヴィーナスＳ８日開幕",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jUUFabGt5QTRnM0swZ2c5Ql9Vbi1fNkhZREhEME5lcmJ5STBBYkU5V1I2MnYybkxkREpIdHM0UlZQNXc0QmctSGRQTHN2bnF1N2ZtUVdGNkxteEpDMWhSWHpycFl6YW1rUG5NSTk4Yw?oc=5",
+      "source": "ボートナビ報知",
+      "published": "2026-12-06T22:00:00+00:00",
+      "summary": "ＬＣＣ連覇の守屋美穂に鎌倉涼、西橋奈未、三浦永理…ＱＣ控える強豪集結～尼崎ヴィーナスＳ８日開幕 ボートナビ報知",
+      "id": "224c4fd4bb6b3519",
+      "category": "地域",
+      "topic": "地域ニュース 鎌倉",
+      "emoji": "📍",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
     {
       "title": "NEC、自社のSI知見とClaude Codeを組み合わせたモダナイゼーション支援を開始 開発の高速化とガバナンス強化を両立",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkMkN5c2ZOLUFXel8yb0kxNnNuZHVMRjZVMXV0NFJXclB5NnpwRFY0TExNVzhTWHF0N2RJVjVienFHZE5jWUxPU0JtNTdJcjBnWmhFU3Qtd0pBbEhDS2p6VnpnaFl6UmM?oc=5",
@@ -212,7 +260,7 @@
     },
     {
       "title": "3つの部品を交換しても直らない。そんなとき、Claudeが頼りになった（ライフハッカー・ジャパン）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yb1Y1bllwTTB3cDNxTlp3alNtU0lIeEs2di1vVGFPcXA0MjJuUndxTUhlYmh5SHFFbW55VWxlZUJzZVFXUzBaR2xvMk1kOEV5dGhPc2Z1cFJSR2pRX1Q5NFBVLXdXNVNjZjJXa2RCYlR5bUxIQTBDQXZ6VkVsSkE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSzg5VW45eV84c3FEX2djTmhVVXVTSXdoQlhNZ0R3c2x5STFRcEhNalpGOTZXUDdkLVZfVVdONGFJWExEV3J0NmJRZkdZSW53ZnMwWEphVDM4bmpRWEpKb2U2cEc1Zk4za3QtSkp6QVJzUVhSMS1qZlY3OGN1eHJ0UEptOHhWbXpHN3dNaDlR?oc=5",
       "source": "Yahoo!ニュース",
       "published": "2026-12-06T12:31:01+00:00",
       "summary": "3つの部品を交換しても直らない。そんなとき、Claudeが頼りになった（ライフハッカー・ジャパン） Yahoo!ニュース",
@@ -259,18 +307,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "OpenAIとAnthropic、未公開AIが暗号の弱点を発見 対象は明かさず",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPQ0hmMWxCSFppRkFSdEw4ck9pUUVRODJNZ0ZmTVB5a19vaVZORXB5QUNPQkpmMXlzdVB4NHBHd3VuT3hxSXZ6SjJZQ0I2RUE2QUxBWWcySzRPUHVuN19WNzNlR0hZSFNXUEE0NnA5S3A4ZkNtSnJHbXZHd2tES1V3cy1zR0RkeGpQdFNoai1tTTBxeXJQQ1YxZjFNeDFYQkxFV25YbU5iMGJlQzV0ZTlMb25EQ0V5QkNBdlJqS2QtN3gyS3lzbWQ5b0dJeXkwVDBtbjBYeUdRSktjZjVneGtYR3QyQ0Y4amhlVU1kVERqMnV1ZlFOREJLcVI0akdJai1oSFJscnU4N1VPYVJyMzFHTw?oc=5",
-      "source": "Martin Cid Magazine",
-      "published": "2026-12-06T07:10:10+00:00",
-      "summary": "OpenAIとAnthropic、未公開AIが暗号の弱点を発見 対象は明かさず Martin Cid Magazine",
-      "id": "410744d7dfab587f",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "シュワーボが関東大会優勝 4戦連続PK戦を制す",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BMWs0SGV1ZUxMdVYxVkYzNEVYdlpNYkx4Y0RWRVUtQ2VZdndkell2Zm1GakpzeWNWZlJ4MDY3eHMzN2Q4akc2Vkhnb1pKbEtMMXRPVExGdHg5ZVU?oc=5",
       "source": "東京サッカー [TOKYO FOOTBALL]",
@@ -280,30 +316,6 @@
       "category": "地域",
       "topic": "地域ニュース 鎌倉",
       "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "AIに下書き、公開は人──Claude Code で WordPress を運用する「AIサイト運用担当者 養成講座」開講",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96Vmw2R0xrc2QxaHpqbWJzTHRyeWJSSmdYYUFQTk9DMFREMzFPUEdJVGI5SjdISXFhZVhKOXRHa3BtRG91RnZqaks2Z0RVMURyRG1J?oc=5",
-      "source": "innovaTopia",
-      "published": "2026-12-06T05:31:00+00:00",
-      "summary": "AIに下書き、公開は人──Claude Code で WordPress を運用する「AIサイト運用担当者 養成講座」開講 innovaTopia",
-      "id": "1dc56c2773db3da5",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "FPTポリテクニック・タイ・グエン・オープン・ボビナム・トーナメントには、約500人の武道家が集まった。",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMUpwRFp1LTk1emZzUzJzaUVZczRJMHd3RnNNQ2ViMWtnZWlJUTRTbW5rU1NmMTFmbGF0RW1VTE5pMzZoSVprUU5DQVItQm1kOGtTaFRTbmdXeFVmRGRmNDlGS0JqNjJZcHFQX0tFYllRQW9Bc0hoYVltbG4wMl9DN05DR25vTE5uUnJtUWQzdkxxUW43T051YW5JZGx0alFBV0Nz?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-12-06T03:30:24+00:00",
-      "summary": "FPTポリテクニック・タイ・グエン・オープン・ボビナム・トーナメントには、約500人の武道家が集まった。 Vietnam.vn",
-      "id": "4917bcbffa6f819f",
-      "category": "武道",
-      "topic": "合気道・武道",
-      "emoji": "🥋",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -595,18 +607,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "補助金を装った詐欺被害が増加！小規模事業者持続化補助金事務局が注意喚起",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RRUptZV9mSHVQcHJYckdtZElJcTdXWGozRnNLeUIzbEdQZnRnZW5CVmtOOFpmUTMtUzNnRkVSRG5ybFFoVE5oZ2Ezc09hSXhUVGpDa2ZnYw?oc=5",
-      "source": "創業手帳株式会社",
-      "published": "2026-12-04T04:49:56+00:00",
-      "summary": "補助金を装った詐欺被害が増加！小規模事業者持続化補助金事務局が注意喚起 創業手帳株式会社",
-      "id": "607bca3e1bcb04b3",
-      "category": "経済",
-      "topic": "経済・ビジネス",
-      "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "米津玄師やback numberカバーも飛び出したONEWE、日本公演を観た！　確かな技術に裏打ちされる音楽性の豊かさ",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxRlN6cVh2WnhXYmxMUmlKMHVnaDRqTkZwLVNIMXhMdkM2WWVNQlB1aFRyT2dMSml1RktvX19ZVXByeWV3SmVFdnlrcHF1dGV1eFNlbDBVdVhQZ9IBX0FVX3lxTE94ZklMTThpNUpGZ2tzbkpQY25WcURramhUYjFrTTk3cU1heUxMNVlSNE9YU0U4Q1pNbi10RWxsdm5OektUXzN3bXdEcVo2OVlVa05kMHYwZEVVTzI4dmgw?oc=5",
       "source": "リアルサウンド",
@@ -715,24 +715,24 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "【ビルボード 2026年 年間Hot 100】米津玄師「IRIS OUT」がHot 100を含め8冠に輝く、M!LKはトップ3内に2作",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zeUo5dVpFRjVtOFVZNkszUkljRFF3YnNrZVQ2ZXU3UU9fdXdFVEtVN0RncC1BaTdoN194SGhHQzIydkhtdjVlM3l5LVNQWWl4eThqbTRiR0hrbFM0ZXRB?oc=5",
-      "source": "エンタメOVO",
-      "published": "2026-12-03T19:00:00+00:00",
-      "summary": "【ビルボード 2026年 年間Hot 100】米津玄師「IRIS OUT」がHot 100を含め8冠に輝く、M!LKはトップ3内に2作 エンタメOVO",
-      "id": "4a11c23c94304e30",
-      "category": "音楽",
-      "topic": "推しアーティスト",
-      "emoji": "🎵",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "米津玄師「IRIS OUT」Billboard JAPAN 2026年間チャート総合1位・8冠に輝く【コメント】",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SOE1qZXJrSXdyZEtQSktXZ0hWZnVpS1Q3ZmhLQmE1OGNaMDFrWUUxeTg0WGRJbzJWR3dCSjl3MjBGYmRBN3d0SnUySU9MVjVHM2V3QmNmbXBuMEtrZV9WSUFSRWdpN1Nycy15TUxR?oc=5",
       "source": "au Webポータル",
       "published": "2026-12-03T19:00:00+00:00",
       "summary": "米津玄師「IRIS OUT」Billboard JAPAN 2026年間チャート総合1位・8冠に輝く【コメント】 au Webポータル",
       "id": "591a76a59c5e12de",
+      "category": "音楽",
+      "topic": "推しアーティスト",
+      "emoji": "🎵",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "【ビルボード 2026年 年間Hot 100】米津玄師「IRIS OUT」がHot 100を含め8冠に輝く、M!LKはトップ3内に2作",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zeUo5dVpFRjVtOFVZNkszUkljRFF3YnNrZVQ2ZXU3UU9fdXdFVEtVN0RncC1BaTdoN194SGhHQzIydkhtdjVlM3l5LVNQWWl4eThqbTRiR0hrbFM0ZXRB?oc=5",
+      "source": "エンタメOVO",
+      "published": "2026-12-03T19:00:00+00:00",
+      "summary": "【ビルボード 2026年 年間Hot 100】米津玄師「IRIS OUT」がHot 100を含め8冠に輝く、M!LKはトップ3内に2作 エンタメOVO",
+      "id": "4a11c23c94304e30",
       "category": "音楽",
       "topic": "推しアーティスト",
       "emoji": "🎵",
@@ -748,30 +748,6 @@
       "category": "不動産",
       "topic": "道場物件（品川・大田）",
       "emoji": "🏠",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "鎌倉レッドサン ３年連続 全国で熱闘 松尾市長へ表敬訪問も",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53SUdTR2JPWE1HV2pwWWVoNVNMRE1XTWI4SXpiTEtBeE95SmhaV2c0OWVnaVhBNFlXYjRKenpFeWFEQXl0NmRyYW9lMTVVOXprVHJ0dHFHT09RQkFkVC1uNmEyLVU?oc=5",
-      "source": "タウンニュース",
-      "published": "2026-12-03T15:00:00+00:00",
-      "summary": "鎌倉レッドサン ３年連続 全国で熱闘 松尾市長へ表敬訪問も タウンニュース",
-      "id": "738fde561ca434c6",
-      "category": "地域",
-      "topic": "地域ニュース 鎌倉",
-      "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "【品川区】五反田TOCビルで入場無料の親子イベント「リトル・ママフェスタ」が12/11・12に開催されます",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zTUlkMUxkMkRNdnR3MDdDNXRjVE0xbVhBaWE4QmQzZl9ndFlaTGtDSzBVZjcxeFNMYVRSN3pOYXk5bkREVW5sMFEwcFhvUE5zQzg5SUNkNElPOUljcE0wdE8wSEp3b2FVcHpOY2VpWXhLdnJsUGc?oc=5",
-      "source": "号外NET 品川区",
-      "published": "2026-12-03T02:10:00+00:00",
-      "summary": "【品川区】五反田TOCビルで入場無料の親子イベント「リトル・ママフェスタ」が12/11・12に開催されます 号外NET 品川区",
-      "id": "edc21eba9bf7aad4",
-      "category": "地域",
-      "topic": "地域ニュース 品川",
-      "emoji": "📍",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -820,6 +796,18 @@
       "category": "音楽",
       "topic": "ライブ・コンサート全般",
       "emoji": "🎤",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "忍者コスプレで当日参加OK！「くの一武道大会 丹波 福知山の段」",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rLXFlQzVlRVVyZFhfTlBDenk4NlVES0lWWjRjRS0weUFWQUtPQnNISUFwOGI1SUZiejNabWVBQndlUHhwZTlhZHZUNWRGVnJkUUw1ZNIBWkFVX3lxTFBLeHVUVnF6dXJiVzlOaXg0RDZXTkc3WGVacm9QS0pCZ1E2N3Frc0IyRE9qcW9jMEg0V0FnVW53cmRfWFpmVTdOLThNbHhxcnBTVDluNG5CQm40QQ?oc=5",
+      "source": "ウォーカープラス",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "忍者コスプレで当日参加OK！「くの一武道大会 丹波 福知山の段」 ウォーカープラス",
+      "id": "1638e8084470e732",
+      "category": "武道",
+      "topic": "合気道・武道",
+      "emoji": "🥋",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -943,27 +931,15 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "東京流通センターで自動運転車両による輸送サービス「RaaS（Robovan as a Service）」PoC始動",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50aVEtSzMxdTQ1QVMyVjZqNjZZMU1RNTB1SEdRanlBd2pFUXl6U3dLcWZVM0t1cHRDLXYteUJqLWg0RnBXMmFvTzg1UjlqSlBDUFp2R0Nsa3RyUmVIcWppUGRZb19PTVdEdS05SjE4dw?oc=5",
-      "source": "ニコニコニュース",
-      "published": "2026-11-30T06:30:28+00:00",
-      "summary": "東京流通センターで自動運転車両による輸送サービス「RaaS（Robovan as a Service）」PoC始動 ニコニコニュース",
-      "id": "9b46315ad1514445",
+      "title": "追加利上げ、１２月含め判断",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiLWJYNE9HM1pUUUtjT2lhRklkQVFkcTBxSW1DZHpmMXAycHVUMVdFQVAyVnkxZE1heVAydkMwTGlDakZJd2ZWS2N6NVl2TV9KYkNz?oc=5",
+      "source": "湘南経済新聞",
+      "published": "2026-11-30T04:08:19+00:00",
+      "summary": "追加利上げ、１２月含め判断 湘南経済新聞",
+      "id": "923de61a8e30bebb",
       "category": "不動産",
-      "topic": "道場物件（品川・大田）",
+      "topic": "道場物件（鎌倉・湘南）",
       "emoji": "🏠",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "【柔道】黒潮旗武道大会で男子は東海大相模高、女子は淑徳高が優勝 女子代表の塚田真希監督「将来代表になってくれたら」",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VanF1OEJYTXc5VnF0Y09zZ205NVg4STVqLThBUXhiMmFFU0xJejlBQllhczRpUHBBRko4NVJnSkFGWWtvNVdieFp5d1ZOOXc2bGhLUENtVi1xOU1BRm54cjVn?oc=5",
-      "source": "スポーツ報知",
-      "published": "2026-11-28T12:42:00+00:00",
-      "summary": "【柔道】黒潮旗武道大会で男子は東海大相模高、女子は淑徳高が優勝 女子代表の塚田真希監督「将来代表になってくれたら」 スポーツ報知",
-      "id": "26356b279d8986ac",
-      "category": "武道",
-      "topic": "合気道・武道",
-      "emoji": "🥋",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -979,6 +955,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "【柔道】黒潮旗武道大会で男子は東海大相模高、女子は淑徳高が優勝 女子代表の塚田真希監督「将来代表になってくれたら」",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VanF1OEJYTXc5VnF0Y09zZ205NVg4STVqLThBUXhiMmFFU0xJejlBQllhczRpUHBBRko4NVJnSkFGWWtvNVdieFp5d1ZOOXc2bGhLUENtVi1xOU1BRm54cjVn?oc=5",
+      "source": "スポーツ報知",
+      "published": "2026-11-28T08:00:00+00:00",
+      "summary": "【柔道】黒潮旗武道大会で男子は東海大相模高、女子は淑徳高が優勝 女子代表の塚田真希監督「将来代表になってくれたら」 スポーツ報知",
+      "id": "26356b279d8986ac",
+      "category": "武道",
+      "topic": "合気道・武道",
+      "emoji": "🥋",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "品川区、「しながわボウル」提供店舗拡大",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4bjVYbkIyRWZfeHk5N1lReWlxdTdtTHcyQlQ3eWwyZ1UyNW9zWHFvTTFjeVZ3YmptVTZOcHFIOE93WjlDUHlaN0N3MTdJZzBlN2NBSnN0NERSR3NZcUt4Tnd6cVpTRjBhYml3bGxKQXBLUXd0cmt4OEo1Zw?oc=5",
       "source": "産経ニュース",
@@ -988,6 +976,18 @@
       "category": "地域",
       "topic": "地域ニュース 品川",
       "emoji": "📍",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "ドラゴンボールの世界を体験できる“天下一武道祭”池袋サンシャインシティで開催",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hOV9ya2JnRmhtVFF1VkRrOHR1V0p3YkpxajctOHBfVjU0eGhpcWdhOWhMellRNnE0UjB6ZzZqME1wMnhyX05GVldHX2czQlBhT0oxNg?oc=5",
+      "source": "ウォーカープラス",
+      "published": "2026-11-27T08:00:00+00:00",
+      "summary": "ドラゴンボールの世界を体験できる“天下一武道祭”池袋サンシャインシティで開催 ウォーカープラス",
+      "id": "648ede1b0fb90298",
+      "category": "武道",
+      "topic": "合気道・武道",
+      "emoji": "🥋",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
