@@ -1,6 +1,6 @@
 {
   "app_title": "MyNews",
-  "generated_at": "2026-12-06T22:52:54.837711+00:00",
+  "generated_at": "2026-12-07T01:06:36.620360+00:00",
   "categories": [
     "音楽",
     "不動産",
@@ -32,7 +32,7 @@
       "name": "道場物件（鎌倉・湘南）",
       "category": "不動産",
       "emoji": "🏠",
-      "count": 3
+      "count": 4
     },
     {
       "name": "地域ニュース 品川",
@@ -67,12 +67,60 @@
   ],
   "items": [
     {
-      "title": "米政府が言及した暗号の弱点、報告元はAnthropicとOpenAI 未公開AIで発見",
+      "title": "OpenAIとAnthropic、一部暗号技術の数学的弱点を確認 PQC移行前倒しへ",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbmQyQlV1YmptR3VPZGQtY3hHcWt3ZnFwMWxVQW11bnpsM1draUFmazQzMkl2SDNNV2lsdWhsZnJTNHlZRUY1a0FJQTdYUEFkZ28wdUZCMUh5cy1JczNBaGp5OURXY2EtMHJmemwxWWM1RXFIdnVYd09xVFpOQjUtdDUwSjYzVlJIZEZPaU9jM1R0RWJZUU9nVHF0MUNNSGhNeXVISTB1eWE0Qlp6aVNaS0Y2em01RjExMjUtcnB1dWtnd3dvR2xrMXV0ZzVYQWc?oc=5",
+      "source": "디지털투데이",
+      "published": "2026-12-06T23:53:59+00:00",
+      "summary": "OpenAIとAnthropic、一部暗号技術の数学的弱点を確認 PQC移行前倒しへ 디지털투데이",
+      "id": "deb88ce9854cad28",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Anthropic、AIコーディング拡大でGit運用刷新 自社製「Scion」に移行",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQUk0NnJERUZVU3ltYXhwWDlySF8tUU9wazVYRndGNDdSOTRKVW42SlVlcG9WeThrNC1oenNNaTZYdjB4R0VBNTRIVm1BMFEwTHlZeXBUUTlEZVRUbklyaDBDdGZreHFuRnZDRy1sMEtNTEFmMmhJYXFhV1JtVDZocWJZUloxbnVRX3lpYXBXdy1JVEdGQW51U3pzcXBObHZOOUMwemxmSVdfakZETjh0MUp5U1RFWmRfZ2RBdk84TQ?oc=5",
+      "source": "디지털투데이",
+      "published": "2026-12-06T23:45:35+00:00",
+      "summary": "Anthropic、AIコーディング拡大でGit運用刷新 自社製「Scion」に移行 디지털투데이",
+      "id": "cd611b554b7d1d52",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Stayway、静岡県島田市へ「補助金クラウド for Gov」を提供。地域企業へ補助金制度を迅速かつ的確に届ける支援体制を構築",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MZWd6QTlTVmZCbUFxaVBhSWozdFJGVmJRQTEwMWtscFVTLUNXRm5hYlRONWxIZzFZdUkxZHl0UVV4bGpyaV9wSXdlbEFtclRvUlRNaU5uc2l5NWtkRVRQZk5ZcnFhVzJOS2c?oc=5",
+      "source": "PR TIMES",
+      "published": "2026-12-06T23:00:02+00:00",
+      "summary": "Stayway、静岡県島田市へ「補助金クラウド for Gov」を提供。地域企業へ補助金制度を迅速かつ的確に届ける支援体制を構築 PR TIMES",
+      "id": "311715e6ede2c2bd",
+      "category": "経済",
+      "topic": "経済・ビジネス",
+      "emoji": "💹",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "中小企業庁の公式サイトに、成長加速マッチングサービスの支援者インタビューとしてYKフューチャーコンサルティングの取材記事が掲載されました。",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtcDhNUFAtWi1JVFFTRXAxM2dIS3g1UjVoNnRRV3B2WkNFSGtQS3dFZ3Z3a0U3OElQelVaMjZ2eHo3TldmaElmeHVfeXo2TVdhZDQ3NjAzZ1dXXzhoZmJJWklKdkdTRGd5Qnc?oc=5",
+      "source": "PR TIMES",
+      "published": "2026-12-06T23:00:02+00:00",
+      "summary": "中小企業庁の公式サイトに、成長加速マッチングサービスの支援者インタビューとしてYKフューチャーコンサルティングの取材記事が掲載されました。 PR TIMES",
+      "id": "ac69a17e4f9c3f12",
+      "category": "経済",
+      "topic": "経済・ビジネス",
+      "emoji": "💹",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "米政府が言及した暗号の弱点、報告元はAnthropicとOpenAI 両社が共同声明",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZT0JzT1J3aGstdEcwZzBJZTZrX0pPTUJkaVZFaWMtejZ4T1RxSVNJbHhkaTRzemFXanJ6MmpNaG1Cdk9wNVQ0NExJdUt4U1phTXFaR3gzMDY3a2Z4azFidDd1blV5ZjRK?oc=5",
       "source": "マイナビニュース",
       "published": "2026-12-06T22:44:08+00:00",
-      "summary": "米政府が言及した暗号の弱点、報告元はAnthropicとOpenAI 未公開AIで発見 マイナビニュース",
-      "id": "ee02a2949b4ec7eb",
+      "summary": "米政府が言及した暗号の弱点、報告元はAnthropicとOpenAI 両社が共同声明 マイナビニュース",
+      "id": "9fb7de2cc14dc273",
       "category": "テック",
       "topic": "テクノロジー・AI",
       "emoji": "🤖",
@@ -112,6 +160,18 @@
       "category": "地域",
       "topic": "地域ニュース 鎌倉",
       "emoji": "📍",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "OpenAIとAnthropicが秘密の暗号化脆弱性を認める ビットコインも危険か",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeTU4NGRibldyN3ZaLWNYemh2ZlMzSW9Da3lkZl9XX0lXQm42WnpCQUp1dDB6QXdNNF84cUlRUkZrQlgxbHJHQnpQVUFDZkwtaThpdDlpS1NIdllWZXVWbEUzYmM0Zjk1LVpjMlJ1SzFwazQxV1pFaGt1S1Y2elRCRzZR?oc=5",
+      "source": "BeInCrypto",
+      "published": "2026-12-06T22:00:00+00:00",
+      "summary": "OpenAIとAnthropicが秘密の暗号化脆弱性を認める ビットコインも危険か BeInCrypto",
+      "id": "289474e055fa530d",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -187,6 +247,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "円相場4カ月ぶり161円台 ドル1強、日米「利上げ比べ」が焦点",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YUnp6Y2ZNSWZxOXVvUk5ORTdWSTA1NVpKUUtMeFpaTzJ2RktZQlh6aWt6NWlKRWRkYVU2cUs0UHc0RGZ3aGhYWEtvUnNleFRSenVTRGpSaTYybzdfQi14QWxIRTBhcTdqTDFEUw?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-06T20:00:00+00:00",
+      "summary": "円相場4カ月ぶり161円台 ドル1強、日米「利上げ比べ」が焦点 日本経済新聞",
+      "id": "1d9023fb16d9227c",
+      "category": "経済",
+      "topic": "経済・ビジネス",
+      "emoji": "💹",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "Claude Code「今後確認しない」の意外なワナ 公開リポジトリ1122件で認証情報の漏えいが発覚した理由",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HcnhIOHA0OEJkWnJ2Rm4tekhvMUJWakl4Sl9vTTRPN05iX3k3MWZwV2FZYzlQcjRCWElaVmZaMlVWQkVINzFiRV93VndJRVpjYWJKTjEwTkRzZHZPelYyYlNKa1BXQl91QkkwS2gtTmU1QQ?oc=5",
       "source": "ITmedia",
@@ -196,6 +268,18 @@
       "category": "テック",
       "topic": "テクノロジー・AI",
       "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "桑田佳祐×あいみょん「なごり雪」配信開始 ライブアルバム『九段下フォーク・フェスティバル'25』発売カウントダウン企画",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EYXhkYVlWdS1YS19fc0YxWDBGcDBOTTRUM3V4dVdHb09McW1JMXhHUVpfOGNmYUtvNGNWME9XbjBpUDVaTlVZTFpqSFEtVURQWHc?oc=5",
+      "source": "山陽新聞",
+      "published": "2026-12-06T18:48:43+00:00",
+      "summary": "桑田佳祐×あいみょん「なごり雪」配信開始 ライブアルバム『九段下フォーク・フェスティバル'25』発売カウントダウン企画 山陽新聞",
+      "id": "9808c40ab211e96b",
+      "category": "音楽",
+      "topic": "推しアーティスト",
+      "emoji": "🎵",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -260,47 +344,11 @@
     },
     {
       "title": "3つの部品を交換しても直らない。そんなとき、Claudeが頼りになった（ライフハッカー・ジャパン）",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSzg5VW45eV84c3FEX2djTmhVVXVTSXdoQlhNZ0R3c2x5STFRcEhNalpGOTZXUDdkLVZfVVdONGFJWExEV3J0NmJRZkdZSW53ZnMwWEphVDM4bmpRWEpKb2U2cEc1Zk4za3QtSkp6QVJzUVhSMS1qZlY3OGN1eHJ0UEptOHhWbXpHN3dNaDlR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yb1Y1bllwTTB3cDNxTlp3alNtU0lIeEs2di1vVGFPcXA0MjJuUndxTUhlYmh5SHFFbW55VWxlZUJzZVFXUzBaR2xvMk1kOEV5dGhPc2Z1cFJSR2pRX1Q5NFBVLXdXNVNjZjJXa2RCYlR5bUxIQTBDQXZ6VkVsSkE?oc=5",
       "source": "Yahoo!ニュース",
       "published": "2026-12-06T12:31:01+00:00",
       "summary": "3つの部品を交換しても直らない。そんなとき、Claudeが頼りになった（ライフハッカー・ジャパン） Yahoo!ニュース",
       "id": "0762341e59b29fc4",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "PA日報 | AnthropicとOpenAI、暗号技術の一部弱点に関する声明を発表；過去30日間で休眠10年以上のアドレスから計15,409枚のBTCが起動",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GV2Y2NnAtUkxPaFk4dlJsUzN2S3JmTElndlltY1RYVTdtLTd0QThWWjZBVXF5QURvTXhrNTN6OXJRbVhuaDQzQV9sdFRIeW9KSm5FRVV4WnhVU2VKRnpfMjBucEF6SU10VS1ZSWp2MHFWWE0zVlVveWhXLUhrVDA?oc=5",
-      "source": "PANews",
-      "published": "2026-12-06T09:57:11+00:00",
-      "summary": "PA日報 | AnthropicとOpenAI、暗号技術の一部弱点に関する声明を発表；過去30日間で休眠10年以上のアドレスから計15,409枚のBTCが起動 PANews",
-      "id": "c8badc013dabd99d",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "OpenAIとAnthropicが共同でポスト量子セキュリティ標準を発表。",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNEN1M0NmRkRHYlZ1bmY4cXVqN19ZX05kbkJiVE9zN1NIdnRwREF3cE9KNnk2cUtJZ0I4QURiODFialk3WEVudTVxM25oaXZ6VTdiejVBOGJZelFZMjJYeTJqMUNYa0JiWU5qdU5oTDZlSjhYdTlPTGdtaGw1MDhOZ0M2clpCcHJhR29vaHFJbVhzY1MxWVE?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-12-06T08:35:21+00:00",
-      "summary": "OpenAIとAnthropicが共同でポスト量子セキュリティ標準を発表。 Vietnam.vn",
-      "id": "3e508603b10b62f7",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "「ネットの暗号を引っ越せ」の正体、AnthropicとOpenAIが明かした暗号の弱点",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9kSDNfdE41TmxfYURxaDZHdzZEZW83YjZ5TkVROUtQTmZJYXF0ZlpXOFByM3RmcXBBMTdjczhKZDQxUQ?oc=5",
-      "source": "shiritomo",
-      "published": "2026-12-06T08:26:07+00:00",
-      "summary": "「ネットの暗号を引っ越せ」の正体、AnthropicとOpenAIが明かした暗号の弱点 shiritomo",
-      "id": "f6aa5ea7af70063c",
       "category": "テック",
       "topic": "テクノロジー・AI",
       "emoji": "🤖",
@@ -340,6 +388,18 @@
       "category": "地域",
       "topic": "地域ニュース 鎌倉",
       "emoji": "📍",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "【茅ヶ崎市】11月30日、茅ヶ崎駅北口のエメロード沿いに3階建ての商業テナントビル「フィル・パーク湘南茅ヶ崎」が完成しました。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9leWk4SjhWeUdqSUFxTHhSMDdpNEQ4b3pQNWY2MV80OElndngtWE51RWJVOE9jdlFFaW95ZXpjdVlKaXk4Q0Y0eVUxSkRLMUo0ZGx5VjZkM2JXaDV0MWRIM1daWnNTZG9NTUVYMUs3WkdfV3hSZTRERGFla2hPRTA?oc=5",
+      "source": "地域ニュースサイト号外NET",
+      "published": "2026-12-05T21:11:09+00:00",
+      "summary": "【茅ヶ崎市】11月30日、茅ヶ崎駅北口のエメロード沿いに3階建ての商業テナントビル「フィル・パーク湘南茅ヶ崎」が完成しました。 地域ニュースサイト号外NET",
+      "id": "ff367965b933e052",
+      "category": "不動産",
+      "topic": "道場物件（鎌倉・湘南）",
+      "emoji": "🏠",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -559,48 +619,12 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "日銀、予想通り利上げを決定 次の利上げは12月メイン、10月リスクシナリオに 野村證券・森田京平",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0ta3NxdUJxVDRhY2dnWHh3bExMNHg4QWhLQjZQYVVvci1vNVg4X2VCSXZpa3FLbm51eXhFOElFams0UTk0dW80VDFXaXVIRWJXZ3R5S1lkVzVSd1pOZmRJ?oc=5",
+      "title": "山場を迎える高市政権マクロ政策 金融政策、財政政策ともに6月こそが重要な分岐点の可能性 野村證券・森田京平",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DZWVTUzRzdHRSei01Skw5NW12RS1mVDJxQXF5NWdYaF9wcW9IN0ZQY1JoRjU0VThPRUl6NDkxbGMzYi1HVnhzLWFKRTlOYnJvNzAyWnR2ei02RE5jWGhZ?oc=5",
       "source": "野村證券",
       "published": "2026-12-04T08:00:00+00:00",
-      "summary": "日銀、予想通り利上げを決定 次の利上げは12月メイン、10月リスクシナリオに 野村證券・森田京平 野村證券",
-      "id": "87957c1a3808fc1b",
-      "category": "経済",
-      "topic": "経済・ビジネス",
-      "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "2025～27年度の経済見通し改定 消費税減税は2027年度実質GDPを0.2％押し上げと予想 野村證券・森田京平",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HeGwxSHc4V0lBa25ibV9EMTI1NkNmSHBXUlRSTXlnTk8ycmEzV05EcW02ektHQWdYTXl1WEhZVjY5MGVDd2pSRk9RMFZUVVNzX3dtdHd2dGZ1WUdhVmow?oc=5",
-      "source": "野村證券",
-      "published": "2026-12-04T08:00:00+00:00",
-      "summary": "2025～27年度の経済見通し改定 消費税減税は2027年度実質GDPを0.2％押し上げと予想 野村證券・森田京平 野村證券",
-      "id": "66610acb3a904366",
-      "category": "経済",
-      "topic": "経済・ビジネス",
-      "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "【2026年12月】中小企業向け補助金6制度まとめ｜締切・補助率・上限額一覧",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Idm5vYjJtajVIYjhheTZVVTVQTXRXMndVNkRmWnVEZnZyNVRRV3ZncXZhREsxNXBqYXFZSlZmNHhLeHhkbUNRcXljRlJNWVh2ZmZrSXlsVVJsdGI5RGtBdmoxUGx1YlozMUE?oc=5",
-      "source": "補助金ポータル",
-      "published": "2026-12-04T08:00:00+00:00",
-      "summary": "【2026年12月】中小企業向け補助金6制度まとめ｜締切・補助率・上限額一覧 補助金ポータル",
-      "id": "40d70d3d3a22e009",
-      "category": "経済",
-      "topic": "経済・ビジネス",
-      "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "債券15時 長期金利、2.750%に低下 株安でリスク回避",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HYVFNWXlZZHhOWEhod2dsVDB5bE16LS1pSV8zNEdSaUtvbzFpY0kzQk1mNDYxckNtN2tEYTRvbjY3LVhBajJCamh5c1dNWEJWRERFSi04dk04blpVbkRLUWNqQ2N6aTBHTUN5aQ?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-04T06:27:18+00:00",
-      "summary": "債券15時 長期金利、2.750%に低下 株安でリスク回避 日本経済新聞",
-      "id": "48a9cee43b7fcec7",
+      "summary": "山場を迎える高市政権マクロ政策 金融政策、財政政策ともに6月こそが重要な分岐点の可能性 野村證券・森田京平 野村證券",
+      "id": "6068bbea3d007d41",
       "category": "経済",
       "topic": "経済・ビジネス",
       "emoji": "💹",
@@ -715,24 +739,24 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "米津玄師「IRIS OUT」Billboard JAPAN 2026年間チャート総合1位・8冠に輝く【コメント】",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SOE1qZXJrSXdyZEtQSktXZ0hWZnVpS1Q3ZmhLQmE1OGNaMDFrWUUxeTg0WGRJbzJWR3dCSjl3MjBGYmRBN3d0SnUySU9MVjVHM2V3QmNmbXBuMEtrZV9WSUFSRWdpN1Nycy15TUxR?oc=5",
-      "source": "au Webポータル",
-      "published": "2026-12-03T19:00:00+00:00",
-      "summary": "米津玄師「IRIS OUT」Billboard JAPAN 2026年間チャート総合1位・8冠に輝く【コメント】 au Webポータル",
-      "id": "591a76a59c5e12de",
-      "category": "音楽",
-      "topic": "推しアーティスト",
-      "emoji": "🎵",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "【ビルボード 2026年 年間Hot 100】米津玄師「IRIS OUT」がHot 100を含め8冠に輝く、M!LKはトップ3内に2作",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zeUo5dVpFRjVtOFVZNkszUkljRFF3YnNrZVQ2ZXU3UU9fdXdFVEtVN0RncC1BaTdoN194SGhHQzIydkhtdjVlM3l5LVNQWWl4eThqbTRiR0hrbFM0ZXRB?oc=5",
       "source": "エンタメOVO",
       "published": "2026-12-03T19:00:00+00:00",
       "summary": "【ビルボード 2026年 年間Hot 100】米津玄師「IRIS OUT」がHot 100を含め8冠に輝く、M!LKはトップ3内に2作 エンタメOVO",
       "id": "4a11c23c94304e30",
+      "category": "音楽",
+      "topic": "推しアーティスト",
+      "emoji": "🎵",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "米津玄師「IRIS OUT」Billboard JAPAN 2026年間チャート総合1位・8冠に輝く【コメント】",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SOE1qZXJrSXdyZEtQSktXZ0hWZnVpS1Q3ZmhLQmE1OGNaMDFrWUUxeTg0WGRJbzJWR3dCSjl3MjBGYmRBN3d0SnUySU9MVjVHM2V3QmNmbXBuMEtrZV9WSUFSRWdpN1Nycy15TUxR?oc=5",
+      "source": "au Webポータル",
+      "published": "2026-12-03T19:00:00+00:00",
+      "summary": "米津玄師「IRIS OUT」Billboard JAPAN 2026年間チャート総合1位・8冠に輝く【コメント】 au Webポータル",
+      "id": "591a76a59c5e12de",
       "category": "音楽",
       "topic": "推しアーティスト",
       "emoji": "🎵",
@@ -748,18 +772,6 @@
       "category": "不動産",
       "topic": "道場物件（品川・大田）",
       "emoji": "🏠",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "【2026.12最新版】神戸の『ライブ情報』を総まとめ！ 「ジーライオンアリーナ神戸」など全3会場 ～あいみょん・矢沢永吉・Vaundy・HYなど",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yOHJTV1dxMks1OVhidnJKWUg3WklKek84eXBkdWRiOHBPVTVOeGhQTUY3YW1Fd1JVVnI0RG8xcC1QaTgxWDBzTHpBa0hyTm96TDQybDRLRnN0OVlmV2c?oc=5",
-      "source": "神戸ジャーナル",
-      "published": "2026-12-02T09:10:27+00:00",
-      "summary": "【2026.12最新版】神戸の『ライブ情報』を総まとめ！ 「ジーライオンアリーナ神戸」など全3会場 ～あいみょん・矢沢永吉・Vaundy・HYなど 神戸ジャーナル",
-      "id": "f33dadff3e08f9a9",
-      "category": "音楽",
-      "topic": "推しアーティスト",
-      "emoji": "🎵",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -1027,5 +1039,5 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     }
   ],
-  "count": 80
+  "count": 81
 }
