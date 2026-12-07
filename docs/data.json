@@ -1,6 +1,6 @@
 {
   "app_title": "MyNews",
-  "generated_at": "2026-12-07T06:10:16.659470+00:00",
+  "generated_at": "2026-12-07T07:10:44.764462+00:00",
   "categories": [
     "音楽",
     "不動産",
@@ -26,13 +26,13 @@
       "name": "道場物件（品川・大田）",
       "category": "不動産",
       "emoji": "🏠",
-      "count": 2
+      "count": 3
     },
     {
       "name": "道場物件（鎌倉・湘南）",
       "category": "不動産",
       "emoji": "🏠",
-      "count": 4
+      "count": 5
     },
     {
       "name": "地域ニュース 品川",
@@ -67,11 +67,47 @@
   ],
   "items": [
     {
+      "title": "NEC、「Claude Code」を活用したシステム刷新サービスを提供開始",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxblUteF9IbGQ1RkptTlZ5SkJWTnJ6ODU5SGcyS3RSUWFrc0x0NUpVRjhmaUZJVlVBRG5ld2FpZTJsVmY1YTFEeWE5RG1BTGhmSnI0Q3J1S0VCb19qTW5mdWtOWVNUNGkx?oc=5",
+      "source": "マイナビニュース",
+      "published": "2026-12-07T07:06:18+00:00",
+      "summary": "NEC、「Claude Code」を活用したシステム刷新サービスを提供開始 マイナビニュース",
+      "id": "bca55ba57d170174",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "AWSとAnthropic、企業データセンターにClaude提供へ",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MTnlOZW85QlhYQkhDdHRCemJXOVlIRGxObThtbmREVHhXaTlZc0UtNzNqXzkyaTFEZ2Q5VDEzcGtNRXJrbHJ6Q0U0OFU5VjlGQmVvcTJFUkthWmZuU2xPbWFMazJNSXFXRTE2eGpzRi04aUpEN2I4eHVn?oc=5",
+      "source": "Chosunbiz",
+      "published": "2026-12-07T07:03:00+00:00",
+      "summary": "AWSとAnthropic、企業データセンターにClaude提供へ Chosunbiz",
+      "id": "32240a0f7cde9764",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "「GS2 Studio」×Claude Codeでネットワーク機能を約20分で実装！ クエスト作成からUnity上の動作確認まで実演【GTMF 2026】",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4dk9fT0t6MmpxaXBUbWRmNGhmYzUwTVhpZS1SNWNxTFRxS1FWdnBOVUNCeFhHN1dRYWRHMU1xcXgzdnNZTjJmWW93ZVNpZ1ZUVGZEUExKMWJaUmo1cUgySUwwampWVEJC?oc=5",
+      "source": "GameBusiness.jp",
+      "published": "2026-12-07T06:00:04+00:00",
+      "summary": "「GS2 Studio」×Claude Codeでネットワーク機能を約20分で実装！ クエスト作成からUnity上の動作確認まで実演【GTMF 2026】 GameBusiness.jp",
+      "id": "11bae28208cae78b",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "【ニッポンハムグループ工場探訪】手間と時間を惜しまぬハム作り、伝統のおいしさを守り新たな挑戦【鎌倉ハム富岡商会】",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xQ3NhNmpKZWhqWFpTSFBNT2wwYWlGWXNyOHpJVkhudEVQZWtzd2xkZndzLXVpaWhFNmNCWmhzMWhpQUpWaVliM1F2cWZadGt5N2pnaG1FOHpHMXJqMUtj?oc=5",
-      "source": "Excite エキサイト",
-      "published": "2026-12-07T05:44:00+00:00",
-      "summary": "【ニッポンハムグループ工場探訪】手間と時間を惜しまぬハム作り、伝統のおいしさを守り新たな挑戦【鎌倉ハム富岡商会】 Excite エキサイト",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzX3FOQmZUc0FjT19IbGw4N2FBNkh3YldXQUEwZS1JSzZVZkdnMTVfQlI3V25jRll2MzBwUFpSOW11UVNGbWUtQ1JmRGd2NUVoZEo2b0ZFV05TMnEwalN4OUNseFVKM2d0UUgwR3RwZkhxTUllVFBVNHVpMExKVW8?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-07T05:51:22+00:00",
+      "summary": "【ニッポンハムグループ工場探訪】手間と時間を惜しまぬハム作り、伝統のおいしさを守り新たな挑戦【鎌倉ハム富岡商会】 Yahoo!ニュース",
       "id": "c845a1bd99c7ca32",
       "category": "地域",
       "topic": "地域ニュース 鎌倉",
@@ -139,6 +175,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "Maison AI、画像生成モデル「Seedream 5.5」を追加 下げ札の小さな日本語まで描ける",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NdXhtaEQ4bXZid1NvOHgyNktjdnRCZDJRS0VvMExKblBvcnJicEw3S2J0ekQtbmZUQ2MteFc3TzdEczBvQVgtUDFsS0pod1RCTEpUcHFVR1Q1T0NpeDlyU1B1WHNmZWlFYmc?oc=5",
+      "source": "PR TIMES",
+      "published": "2026-12-07T04:00:02+00:00",
+      "summary": "Maison AI、画像生成モデル「Seedream 5.5」を追加 下げ札の小さな日本語まで描ける PR TIMES",
+      "id": "c4efac03d1116dff",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "タイグエン出身の武道家が、全国スポーツ大会で20個のメダルを獲得した。",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeXNLTmJITlF0X0JPaEx1YW53RGc5OFFVcnFPTHhNcXRCZ2NKeVdSbW91QU1TU3hWVTJVdzlXS3ZITTZLYXlYbU4wOTM3QWRDYUNMbGZQSFprX25RRTd6X3RMU1pjZlB3U3BLY0FhREJVUFB0VWJKalh4RnkyVVdUNWtfdUVkRTJfREQ3d0xHb3NYVVNQbGN6Yi13?oc=5",
       "source": "Vietnam.vn",
@@ -199,30 +247,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "AnthropicとOpenAIにEUが正式調査を検討か AIの安全性評価で相次ぐ不正アクセス",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54QlBCdVVLTi1ENDlJR3RENGJwM0I3anFfaGNJWlQ2OXUybDgxbEhuXzBmZl84ZmxxTVJqNktzUnJjQ1hFN21mcnZ5VkFYYk03TkNNRnZmdTE5aV9yXzlNMVNB?oc=5",
-      "source": "NOVAIST",
-      "published": "2026-12-07T02:51:02+00:00",
-      "summary": "AnthropicとOpenAIにEUが正式調査を検討か AIの安全性評価で相次ぐ不正アクセス NOVAIST",
-      "id": "4d9cd36d13138af6",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "OpenAIとAnthropicが異例の共同声明 — 自社AIモデルが現行暗号の脆弱性を発見、ポスト量子暗号への移行を2027年前半に前倒し",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xcmNudzBCMTFscm51Sm1Lc05oaF9JUTFpTTJBZDBOaGpGeWVZbzk4eGZtRV95OXc2M0o2WldaRjJTcGszSGttOEIxSmo1WXhOSktlR1NaYy1NQTRKbnVrRW9walZSZEE3N181RlVB?oc=5",
-      "source": "フリーランスジョブ",
-      "published": "2026-12-07T02:36:41+00:00",
-      "summary": "OpenAIとAnthropicが異例の共同声明 — 自社AIモデルが現行暗号の脆弱性を発見、ポスト量子暗号への移行を2027年前半に前倒し フリーランスジョブ",
-      "id": "6207d55188077278",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "AX支援会社カオスマップ2026を公開｜30社を5カテゴリーに分類。AI導入の効果に「売上や利益の向上」を挙げた企業は3.9%",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4ycjR3cTZGY3pqQzV0dzdocVluOUFHUzZkTlN3Mk4xcGZzcVNNdXRmNVF0UU9mUEM3dTdmUlZ1WE5uNmFXN2dhbzB4WjQzWDY1YlpNZWg5dTdjOW00TWVSdnl4emtzR2JtMEpsSGI1SG4?oc=5",
       "source": "山陽新聞",
@@ -232,30 +256,6 @@
       "category": "経済",
       "topic": "経済・ビジネス",
       "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "プレスリリース：興生総合病院、電子カルテと「ユビー生成AI」のデータ連携開始により、電子カルテからの患者情報を引き継いで生成AIを活用できる環境に（PR TIMES）",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aWmt6ZFJ0UjVLaGRNdC0wNFl3akxPZktTT2J2SUQyMFZxNGc2M2g4dmRHUi1PbmVxZk5vMmxkeFl0MXZfRzFBV2YweHdlWDBrZjYySkREeHpPM3AtTUtLb2xyWnRRV3Fq?oc=5",
-      "source": "毎日新聞",
-      "published": "2026-12-07T02:23:21+00:00",
-      "summary": "プレスリリース：興生総合病院、電子カルテと「ユビー生成AI」のデータ連携開始により、電子カルテからの患者情報を引き継いで生成AIを活用できる環境に（PR TIMES） 毎日新聞",
-      "id": "dab1d232ec5d98ea",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "AnthropicとOpenAI、未公開AIが現行暗号の弱点を発見したと認める 自社の耐量子暗号移行は2027年前半に前倒し",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16QmRJekxUanlLRHBlNGdHN3k3Smk4dUtaUVByaGlBMjRqWW96RGJvWlFrTEgzZGlYUzlyb3AtSURlVFN1NU9yX2hTWXhSOTNUMVNKcHJLaENFS3hNeWtURTJsWVpmTC1xNnZ1UDY5d1FkS3VlbjlOYmw2Q2JkT0E?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-07T02:14:58+00:00",
-      "summary": "AnthropicとOpenAI、未公開AIが現行暗号の弱点を発見したと認める 自社の耐量子暗号移行は2027年前半に前倒し Yahoo!ニュース",
-      "id": "5bc643b680ca4ac0",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -451,6 +451,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "【茅ヶ崎市】11月30日、茅ヶ崎駅北口のエメロード沿いに3階建ての商業テナントビル「フィル・パーク湘南茅ヶ崎」が完成しました。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9leWk4SjhWeUdqSUFxTHhSMDdpNEQ4b3pQNWY2MV80OElndngtWE51RWJVOE9jdlFFaW95ZXpjdVlKaXk4Q0Y0eVUxSkRLMUo0ZGx5VjZkM2JXaDV0MWRIM1daWnNTZG9NTUVYMUs3WkdfV3hSZTRERGFla2hPRTA?oc=5",
+      "source": "地域ニュースサイト号外NET",
+      "published": "2026-12-05T21:11:09+00:00",
+      "summary": "【茅ヶ崎市】11月30日、茅ヶ崎駅北口のエメロード沿いに3階建ての商業テナントビル「フィル・パーク湘南茅ヶ崎」が完成しました。 地域ニュースサイト号外NET",
+      "id": "ff367965b933e052",
+      "category": "不動産",
+      "topic": "道場物件（鎌倉・湘南）",
+      "emoji": "🏠",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "SWEET LOVE SHOWER 2026が大盛況のうちに終幕! あいみょん、Creepy Nuts、レミオロメン、アジカン、Vaundyら96組が集結した3日間",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OcXRGUWFaMGxlM3F3eE03bkhuNHZaVGJ2RktjVXl3cmtaRFFkMEVpSTVXSW04UGNSdWQ4SjAwQXUxZzdBNUxrRDZZeG13WG9KQnc?oc=5",
       "source": "Mikiki by TOWER RECORDS",
@@ -475,12 +487,12 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "ここでしか聴けないコラボステージに横浜が燃えた7時間！『東武鉄道 presents ANIMAX MUSIX 2026 supported by Lemino』【DAY2】レポート",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmbTRCM1diMzVNdWpJR3Ffc253X1VFcTJ0TEVUWWwyblRNSVQxdGJ2MEc0Zm51V0dreXZKQS1wY1EtNTRaQlhDSXNmeTc1UjTSAVRBVV95cUxQRGVMMUpLOTRreXR1ZlBjX1dtckdRV0JKUDd3aFlETktaSjBDUDlpa3ZaSHlzYUctVHp5RVR1NzdXdVphZGdnZE52UHd4c2FobHNVUzM?oc=5",
-      "source": "エンタメ特化型情報メディア スパイス",
-      "published": "2026-12-05T09:00:00+00:00",
-      "summary": "ここでしか聴けないコラボステージに横浜が燃えた7時間！『東武鉄道 presents ANIMAX MUSIX 2026 supported by Lemino』【DAY2】レポート エンタメ特化型情報メディア スパイス",
-      "id": "e79ad2725926aed8",
+      "title": "ここでしか聴けないコラボステージに横浜が燃えた7時間！『東武鉄道 presents ANIMAX MUSIX 2026",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LU0oza0VPMXdOMmlkYzBYcFdlMzZOcXBOWlVZT290VDQwczBiVnY4bWJCU284NTNvQ21YdXFDVTh3czY2OC1jcHoxN2VwX2ZIeDBfR0ROTVItR3ZEOHhDUXZRX1hvNzNM?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-12-05T09:00:17+00:00",
+      "summary": "ここでしか聴けないコラボステージに横浜が燃えた7時間！『東武鉄道 presents ANIMAX MUSIX 2026 ニコニコニュース",
+      "id": "0431b9774c945445",
       "category": "音楽",
       "topic": "ライブ・コンサート全般",
       "emoji": "🎤",
@@ -703,12 +715,12 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "【鎌倉市】Lino Drops Kamakuraが渋谷で桜貝アクセサリーPOPUPを開催、12月11日から",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4QTVFU3h0SWI3Qld4N1BJMk80OTVHVlFxdGlMeENJV1pqOTNyR2lGbjd6ak1WMERBOThua0F2dWZZVWJPNnRYV18wUjZtYkY4WXlHaUxiRHRvZmY4LUtyRlNVZlFIOUZQeFlFajd3?oc=5",
-      "source": "湘南人",
-      "published": "2026-12-03T23:36:38+00:00",
-      "summary": "【鎌倉市】Lino Drops Kamakuraが渋谷で桜貝アクセサリーPOPUPを開催、12月11日から 湘南人",
-      "id": "61d60215d6e159b4",
+      "title": "【鎌倉市】12月5・6日開催！図書館イベントが無料・申込不要",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tNXpaam41VTRJbXBISUo2MDlZS0pFaEpMNGozWUhyVFVoWGdlZ2M2N2Nobm5rRnNZNHJzamVGNFZuU2p5TkRXYkJTc0xQQ0htNV9vdXVjM3hyTVZDY2lR?oc=5",
+      "source": "選挙ドットコム",
+      "published": "2026-12-03T21:06:03+00:00",
+      "summary": "【鎌倉市】12月5・6日開催！図書館イベントが無料・申込不要 選挙ドットコム",
+      "id": "112787ab2e71e4f1",
       "category": "地域",
       "topic": "地域ニュース 鎌倉",
       "emoji": "📍",
@@ -721,18 +733,6 @@
       "published": "2026-12-03T19:05:05+00:00",
       "summary": "【ビルボード 2026年 年間Japan Songs】米津玄師「IRIS OUT」が4つの国と地域で日本語楽曲1位、海外ツアー効果に期待（コメントあり）（Billboard JAPAN） Yahoo!ニュース",
       "id": "4b8b713b3aa4be77",
-      "category": "音楽",
-      "topic": "推しアーティスト",
-      "emoji": "🎵",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "ビルボードジャパンが今年の年間チャート発表 総合ソング１位は米津玄師「ＩＲＩＳ ＯＵＴ」",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zcF9UNXBnNlNPN012eGdsaEtnc0NDcTNPakpQVl92azRzOVF2OFN4UGxfbjFHMXpoNDdGdlBYeVNIS1RCdERrZzB1YmpTWW85TXRtZE5VYTdpQllHTWhRT25LNjU5V2I1S2pIX3ZB?oc=5",
-      "source": "au Webポータル",
-      "published": "2026-12-03T19:04:18+00:00",
-      "summary": "ビルボードジャパンが今年の年間チャート発表 総合ソング１位は米津玄師「ＩＲＩＳ ＯＵＴ」 au Webポータル",
-      "id": "e9f09a091f7567d4",
       "category": "音楽",
       "topic": "推しアーティスト",
       "emoji": "🎵",
@@ -784,6 +784,18 @@
       "category": "不動産",
       "topic": "道場物件（品川・大田）",
       "emoji": "🏠",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "【2026.12最新版】神戸の『ライブ情報』を総まとめ！ 「ジーライオンアリーナ神戸」など全3会場 ～あいみょん・矢沢永吉・Vaundy・HYなど",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yOHJTV1dxMks1OVhidnJKWUg3WklKek84eXBkdWRiOHBPVTVOeGhQTUY3YW1Fd1JVVnI0RG8xcC1QaTgxWDBzTHpBa0hyTm96TDQybDRLRnN0OVlmV2c?oc=5",
+      "source": "神戸ジャーナル",
+      "published": "2026-12-02T09:10:27+00:00",
+      "summary": "【2026.12最新版】神戸の『ライブ情報』を総まとめ！ 「ジーライオンアリーナ神戸」など全3会場 ～あいみょん・矢沢永吉・Vaundy・HYなど 神戸ジャーナル",
+      "id": "f33dadff3e08f9a9",
+      "category": "音楽",
+      "topic": "推しアーティスト",
+      "emoji": "🎵",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -871,36 +883,36 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "Hey! Say! JUMPのチケット倍率・当落2026・2027｜「Juliet」福岡・愛知の一般発売と東京・大阪の日程",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91LVF0Y3FNeTNzOUZKcFVvUWl2UHlKYVA0R1NMcThBOE9WaUVoOUx6WWx2M1UyYnFLNTV3Q1A4VUh0VUo2R2tUUWVJWEZBUjJV?oc=5",
-      "source": "LIGNEA",
-      "published": "2026-11-30T11:10:24+00:00",
-      "summary": "Hey! Say! JUMPのチケット倍率・当落2026・2027｜「Juliet」福岡・愛知の一般発売と東京・大阪の日程 LIGNEA",
-      "id": "da1a57aea60a4323",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "嵐ライブ歴代ツアーまとめラストライブ・セトリ・DVD・個人ファンクラブ",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE95S3VsczZDeGE3YVltc0JQVENEYVBYandYVjhHTDRDOGhPeElCNHpWeURIcTVDanhpQTRFQVNIMnVBQQ?oc=5",
-      "source": "LIGNEA",
-      "published": "2026-11-30T10:16:21+00:00",
-      "summary": "嵐ライブ歴代ツアーまとめラストライブ・セトリ・DVD・個人ファンクラブ LIGNEA",
-      "id": "204f17194338d290",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "さだまさしのチケット一般発売2026｜「神さまの言うとおり」の取り方・当落・倍率",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81czU3RWFrdEt3YW5IMks3aWFIdkJWdnJleXVlc3hWbjh6R3BNeUdoaUVhVmhFZzgtdy03dGhub0Q1cjdLRzd6bkRvRnBCMU9BWVE?oc=5",
       "source": "LIGNEA",
       "published": "2026-11-30T10:01:48+00:00",
       "summary": "さだまさしのチケット一般発売2026｜「神さまの言うとおり」の取り方・当落・倍率 LIGNEA",
       "id": "d9c36e082c23411b",
+      "category": "音楽",
+      "topic": "ライブ・コンサート全般",
+      "emoji": "🎤",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "徳永英明チケット2026｜一般発売・当落・倍率と取り方【COVERS & BEST】",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9WZnY4R3VJc2pWalhVb3FvSUVXTHJWOFZIcUZRdDBxY1VVSDZJS0JFMkNOMFFzY3Nkb1l3UmwydEJPM2JiTy1hRk44VEZWdw?oc=5",
+      "source": "LIGNEA",
+      "published": "2026-11-30T10:00:54+00:00",
+      "summary": "徳永英明チケット2026｜一般発売・当落・倍率と取り方【COVERS & BEST】 LIGNEA",
+      "id": "6d3bf6e602ca1308",
+      "category": "音楽",
+      "topic": "ライブ・コンサート全般",
+      "emoji": "🎤",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "INIチケット2026｜一般発売はまだ買える？公式トレード・倍率・取り方",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBJbEFQTHY3aDEySWsydVRQaTdJWjRRZHBtRzFYMGhkWWhGV21PVldfNXhGOGZPRGoyM3NKTXk2LVVkRlNFQU1Z?oc=5",
+      "source": "LIGNEA",
+      "published": "2026-11-30T09:57:44+00:00",
+      "summary": "INIチケット2026｜一般発売はまだ買える？公式トレード・倍率・取り方 LIGNEA",
+      "id": "071ebca6a7ccace1",
       "category": "音楽",
       "topic": "ライブ・コンサート全般",
       "emoji": "🎤",
@@ -940,6 +952,18 @@
       "category": "地域",
       "topic": "地域ニュース 品川",
       "emoji": "📍",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "東京流通センターで自動運転車両による輸送サービス「RaaS（Robovan as a Service）」PoC始動",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50aVEtSzMxdTQ1QVMyVjZqNjZZMU1RNTB1SEdRanlBd2pFUXl6U3dLcWZVM0t1cHRDLXYteUJqLWg0RnBXMmFvTzg1UjlqSlBDUFp2R0Nsa3RyUmVIcWppUGRZb19PTVdEdS05SjE4dw?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-11-30T06:30:28+00:00",
+      "summary": "東京流通センターで自動運転車両による輸送サービス「RaaS（Robovan as a Service）」PoC始動 ニコニコニュース",
+      "id": "9b46315ad1514445",
+      "category": "不動産",
+      "topic": "道場物件（品川・大田）",
+      "emoji": "🏠",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -1039,5 +1063,5 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     }
   ],
-  "count": 81
+  "count": 83
 }
