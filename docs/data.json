@@ -1,6 +1,6 @@
 {
   "app_title": "MyNews",
-  "generated_at": "2026-12-07T03:08:45.186464+00:00",
+  "generated_at": "2026-12-07T04:09:26.201302+00:00",
   "categories": [
     "音楽",
     "不動産",
@@ -32,7 +32,7 @@
       "name": "道場物件（鎌倉・湘南）",
       "category": "不動産",
       "emoji": "🏠",
-      "count": 4
+      "count": 5
     },
     {
       "name": "地域ニュース 品川",
@@ -50,7 +50,7 @@
       "name": "合気道・武道",
       "category": "武道",
       "emoji": "🥋",
-      "count": 7
+      "count": 8
     },
     {
       "name": "経済・ビジネス",
@@ -67,6 +67,42 @@
   ],
   "items": [
     {
+      "title": "タイグエン出身の武道家が、全国スポーツ大会で20個のメダルを獲得した。",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeXNLTmJITlF0X0JPaEx1YW53RGc5OFFVcnFPTHhNcXRCZ2NKeVdSbW91QU1TU3hWVTJVdzlXS3ZITTZLYXlYbU4wOTM3QWRDYUNMbGZQSFprX25RRTd6X3RMU1pjZlB3U3BLY0FhREJVUFB0VWJKalh4RnkyVVdUNWtfdUVkRTJfREQ3d0xHb3NYVVNQbGN6Yi13?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-07T03:35:04+00:00",
+      "summary": "タイグエン出身の武道家が、全国スポーツ大会で20個のメダルを獲得した。 Vietnam.vn",
+      "id": "e438edbbcfa49d9c",
+      "category": "武道",
+      "topic": "合気道・武道",
+      "emoji": "🥋",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "AnthropicとOpenAI、暗号の弱点を発見したと共同声明 自社のシステム移行を2027年前半へ前倒し",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DanhJWjlfYlFUMUJmRHFVYmFqWmg2VVlLQXdFUnVRUnFoNjBDN3NtSHFwazljUFhra1J6bTFkRjlMeV81SkdxenpxNXlTQkRPRU9OZHZSWFJYb2RlQk4xUVhWOA?oc=5",
+      "source": "株式会社インプレス",
+      "published": "2026-12-07T03:13:48+00:00",
+      "summary": "AnthropicとOpenAI、暗号の弱点を発見したと共同声明 自社のシステム移行を2027年前半へ前倒し 株式会社インプレス",
+      "id": "be390b82740bd1da",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "AnthropicとOpenAI、暗号技術の弱点発見で安全対策を強化 NSAはAI研究の制限を検討か",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kb1QyUDI0b3dUdHVYMXMxczJuM2NJb2pZclpQNmtoTUhlMkktTjhvZzFrdG5xXzg2NGxGZnk1UkN2RUw1ZkM0YjlpZHRSalVMcEdJSVBVWm5IOXk3c1hJQ0FjdUtZdw?oc=5",
+      "source": "NOVAIST",
+      "published": "2026-12-07T03:06:30+00:00",
+      "summary": "AnthropicとOpenAI、暗号技術の弱点発見で安全対策を強化 NSAはAI研究の制限を検討か NOVAIST",
+      "id": "230b24f4e0532d96",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "AI開発にブレーキ、学習6週間延期 米OpenAIとAnthropicが安全対策で公開見送り（いけとも） - エキスパート",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQejRLRDVDZThhTEY0SUhiZFQwT0dQbzc5OEloMlRCeWNQa0dGb2p3cnptQlJRYkV3Zk9NeTFaT0JZMW1xcE9Yb2hTN1RHbEM1V1JOY1FLU29UWWNYcTVTdk5FYUpKbmhZbG9paVQ3d3dpdHVKMkI3SWE2Z1c2d1B2aFIzX3M3UExf?oc=5",
       "source": "Yahoo!ニュース",
@@ -82,9 +118,21 @@
       "title": "Anthropicが未公開モデル3種を含む歴代AIモデルの開発進行度をOpenAIの要求に応じて公開＆「パープレキシティ」を指標として使うことの問題点も指摘",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nNTdhQkdWcVRQLXExY01UNU13VXJmUENxd0l2djU2NS1xOGduX0ZGelVKME1fRm9id1pUdHFYd21oYUdIT1JFdVlpdWJGUmQzdl9kWkM2dklBWGh0eTNOZHgteFpSNWZONC10QVczMVVXZEZCZ0FOTTNwX0g5QQ?oc=5",
       "source": "GIGAZINE",
-      "published": "2026-12-07T02:55:00+00:00",
+      "published": "2026-12-07T02:57:16+00:00",
       "summary": "Anthropicが未公開モデル3種を含む歴代AIモデルの開発進行度をOpenAIの要求に応じて公開＆「パープレキシティ」を指標として使うことの問題点も指摘 GIGAZINE",
       "id": "25320166b658fe04",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "AnthropicとOpenAIにEUが正式調査を検討か AIの安全性評価で相次ぐ不正アクセス",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54QlBCdVVLTi1ENDlJR3RENGJwM0I3anFfaGNJWlQ2OXUybDgxbEhuXzBmZl84ZmxxTVJqNktzUnJjQ1hFN21mcnZ5VkFYYk03TkNNRnZmdTE5aV9yXzlNMVNB?oc=5",
+      "source": "NOVAIST",
+      "published": "2026-12-07T02:51:02+00:00",
+      "summary": "AnthropicとOpenAIにEUが正式調査を検討か AIの安全性評価で相次ぐ不正アクセス NOVAIST",
+      "id": "4d9cd36d13138af6",
       "category": "テック",
       "topic": "テクノロジー・AI",
       "emoji": "🤖",
@@ -181,42 +229,6 @@
       "published": "2026-12-07T01:08:56+00:00",
       "summary": "AnthropicとOpenAI、ポスト量子移行を2027年に前倒し CoinMarketCap",
       "id": "a0785792fe741291",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "株式会社デジタルアイデンティティ、生成AIが投資信託・証券の質問にどう答えるかを調査した「投資信託・証券 生成AI回答の傾向レポート」を公開。回答の93.1%でAIが外部サイトを参照",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCTzhnMDIzYVVYVlhvbzFIR3Q2OEZzUzVnb0dld2ZwVWU5d281YkhWRFhoS0VfWFNjMUpzTWJDODFTWWpKWWZhSnRSVUR4amxidUFmSW1yY2ZvS0tydTFkQjRRTTlETm5xelE?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-12-07T00:00:01+00:00",
-      "summary": "株式会社デジタルアイデンティティ、生成AIが投資信託・証券の質問にどう答えるかを調査した「投資信託・証券 生成AI回答の傾向レポート」を公開。回答の93.1%でAIが外部サイトを参照 PR TIMES",
-      "id": "aae5a2b00bdcd7ac",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "【参加無料】お昼の40分で学べる！障害福祉専門AIアプリ「AI支援さん」の最新機能と福祉・介護現場のAI活用事例を紹介するオンラインセミナーを12/8（火）・12/24（木）に開催",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhT0tqdlRvU1VWbFFzZ3hwQ2hxLVJnaFZLQmVHRjV4Zkd5NkFaenVuMXd4azZFMUwwZDVKQ0d2NFpoX3k3YUFxNzVpcEFuY29JSU5oLVlyR0N1eWZXNU5XT2tueDVjWmVEaXc?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-12-07T00:00:01+00:00",
-      "summary": "【参加無料】お昼の40分で学べる！障害福祉専門AIアプリ「AI支援さん」の最新機能と福祉・介護現場のAI活用事例を紹介するオンラインセミナーを12/8（火）・12/24（木）に開催 PR TIMES",
-      "id": "69815249fc06ce67",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "OpenAIとAnthropic、一部暗号技術の数学的弱点を確認 PQC移行前倒しへ",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbmQyQlV1YmptR3VPZGQtY3hHcWt3ZnFwMWxVQW11bnpsM1draUFmazQzMkl2SDNNV2lsdWhsZnJTNHlZRUY1a0FJQTdYUEFkZ28wdUZCMUh5cy1JczNBaGp5OURXY2EtMHJmemwxWWM1RXFIdnVYd09xVFpOQjUtdDUwSjYzVlJIZEZPaU9jM1R0RWJZUU9nVHF0MUNNSGhNeXVISTB1eWE0Qlp6aVNaS0Y2em01RjExMjUtcnB1dWtnd3dvR2xrMXV0ZzVYQWc?oc=5",
-      "source": "디지털투데이",
-      "published": "2026-12-06T23:53:59+00:00",
-      "summary": "OpenAIとAnthropic、一部暗号技術の数学的弱点を確認 PQC移行前倒しへ 디지털투데이",
-      "id": "deb88ce9854cad28",
       "category": "テック",
       "topic": "テクノロジー・AI",
       "emoji": "🤖",
@@ -367,6 +379,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "鎌倉のHERSTONEでミニマルシェを2026年11月20日から開催へ",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wVktRT0hSMks4c3RIamo3blkyMV92bVgwdkh6Z1dUZ0Vzc0Y4ODlVaHdkM0szQV9pc3RmYzBCZGNHVHhPMGhF?oc=5",
+      "source": "Dellows News",
+      "published": "2026-12-06T04:55:48+00:00",
+      "summary": "鎌倉のHERSTONEでミニマルシェを2026年11月20日から開催へ Dellows News",
+      "id": "dfa0de8b834c5290",
+      "category": "不動産",
+      "topic": "道場物件（鎌倉・湘南）",
+      "emoji": "🏠",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "超ときめき♡宣伝部、最後のワンマンライブは横浜スタジアム2DAYS 全国＆アジアツアーの開催も決定",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wR0h2bTVJeGN6RDA3bTBCRU5rM01xRFVaUnJYemNZeWlxRlc4YXZBZkp4Z0JjeFF1YkY3MnU5LWxjOGlxajNnSnF0blI?oc=5",
       "source": "ナタリー",
@@ -421,6 +445,18 @@
       "published": "2026-12-05T09:05:05+00:00",
       "summary": "SixTONES、全国11都市50公演のアリーナツアー【MILESixTONES】の映像作品が2026年11月音楽ビデオ・セールス首位【SoundScan Japan調べ】（Billboard JAPAN） Yahoo!ニュース",
       "id": "41bc7dd3041ef335",
+      "category": "音楽",
+      "topic": "ライブ・コンサート全般",
+      "emoji": "🎤",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "ここでしか聴けないコラボステージに横浜が燃えた7時間！『東武鉄道 presents ANIMAX MUSIX 2026",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LU0oza0VPMXdOMmlkYzBYcFdlMzZOcXBOWlVZT290VDQwczBiVnY4bWJCU284NTNvQ21YdXFDVTh3czY2OC1jcHoxN2VwX2ZIeDBfR0ROTVItR3ZEOHhDUXZRX1hvNzNM?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-12-05T09:00:17+00:00",
+      "summary": "ここでしか聴けないコラボステージに横浜が燃えた7時間！『東武鉄道 presents ANIMAX MUSIX 2026 ニコニコニュース",
+      "id": "0431b9774c945445",
       "category": "音楽",
       "topic": "ライブ・コンサート全般",
       "emoji": "🎤",
@@ -895,18 +931,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "松山千春のライブ倍率・当落2026｜秋ツアーのチケットの取り方・先行・一般発売",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01QW5EOGZETDZGNENSYXRBMm13RlduV090Si1PYVdWY2VIUk5jZExobl9EVXNCTlJPZ0ljQjlkWkl4OXg1R2kxSDVUbGFxNUlkUlVGdXNFeEg?oc=5",
-      "source": "LIGNEA",
-      "published": "2026-11-30T09:53:04+00:00",
-      "summary": "松山千春のライブ倍率・当落2026｜秋ツアーのチケットの取り方・先行・一般発売 LIGNEA",
-      "id": "0a1af08d3f3e88a7",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "「しながわみんなの展覧会」開催のお知らせ",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT040WmVBeTdFVkN6d1o3aUxqc1cyQ2wxcm5HNFpXZFlDVndPM3QtS05GMGNQVVRvOGdUM3dia1BIV2dheGdrOGVkS2lBQkJjb0tKOE1NYi03YUNYeFpLeU1YREY3UkExYWlEemlDSkVEWWZoNnBmZFNQRlprWWxvcGF3?oc=5",
       "source": "city.shinagawa.tokyo.jp",
@@ -1051,5 +1075,5 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     }
   ],
-  "count": 82
+  "count": 84
 }
