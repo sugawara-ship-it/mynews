@@ -1,6 +1,6 @@
 {
   "app_title": "MyNews",
-  "generated_at": "2026-12-07T05:09:48.506315+00:00",
+  "generated_at": "2026-12-07T06:10:16.659470+00:00",
   "categories": [
     "音楽",
     "不動産",
@@ -26,7 +26,7 @@
       "name": "道場物件（品川・大田）",
       "category": "不動産",
       "emoji": "🏠",
-      "count": 3
+      "count": 2
     },
     {
       "name": "道場物件（鎌倉・湘南）",
@@ -38,7 +38,7 @@
       "name": "地域ニュース 品川",
       "category": "地域",
       "emoji": "📍",
-      "count": 8
+      "count": 7
     },
     {
       "name": "地域ニュース 鎌倉",
@@ -66,6 +66,30 @@
     }
   ],
   "items": [
+    {
+      "title": "【ニッポンハムグループ工場探訪】手間と時間を惜しまぬハム作り、伝統のおいしさを守り新たな挑戦【鎌倉ハム富岡商会】",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xQ3NhNmpKZWhqWFpTSFBNT2wwYWlGWXNyOHpJVkhudEVQZWtzd2xkZndzLXVpaWhFNmNCWmhzMWhpQUpWaVliM1F2cWZadGt5N2pnaG1FOHpHMXJqMUtj?oc=5",
+      "source": "Excite エキサイト",
+      "published": "2026-12-07T05:44:00+00:00",
+      "summary": "【ニッポンハムグループ工場探訪】手間と時間を惜しまぬハム作り、伝統のおいしさを守り新たな挑戦【鎌倉ハム富岡商会】 Excite エキサイト",
+      "id": "c845a1bd99c7ca32",
+      "category": "地域",
+      "topic": "地域ニュース 鎌倉",
+      "emoji": "📍",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "日本経済指標【景気動向指数（速報値）】",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAwT0dvTXlFTUlrRDdlNW9ZYU83X1QtTlpVdDBBM2ozdG5SSjFmZ1QzZ1N2Nm03TUh6XzRhdDNGc3VsaGlnQTNETQ?oc=5",
+      "source": "みんかぶ FX/為替",
+      "published": "2026-12-07T05:00:43+00:00",
+      "summary": "日本経済指標【景気動向指数（速報値）】 みんかぶ FX/為替",
+      "id": "9907d7cefbf7dc21",
+      "category": "経済",
+      "topic": "経済・ビジネス",
+      "emoji": "💹",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
     {
       "title": "OpenAIとAnthropicは、AIによるインターネットセキュリティリスクについて警告を発している。",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdGEzTnhncXhpYkNTZWFFZ0FJQWhhUWxaR1NkZWUxOHJsOGhOQkF4dU5xUXZoS2liNG55UjJGVjNFb0JYcEdTd0pUY3pJYVpELUNLUHJia3pIbzhLb1d0b3NHb1hRajVsMi0xOUpRQVJCZlZvV3lmZl81aXYyeXpZakRaOEpwYl9TTlpxTTBB?oc=5",
@@ -97,6 +121,18 @@
       "published": "2026-12-07T04:20:00+00:00",
       "summary": "NSAがGoogle・OpenAI・Anthropicに暗号化の研究を一時停止するよう要請、政府発行のセキュリティクリアランスの義務付けを検討中 GIGAZINE",
       "id": "d926c5a4ac1c16bd",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "AnthropicのCEO、中国を含む世界規模で検証可能なAI開発停止を求める",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hR2pyeXE3ek9ZdVhtNDdrZVBJNDA5eHRGdTFraVl1N0ZSM1FSNlJMc1JJb09iV2dzNThHSXB1SVk4QW5yQzNCY2lpQWRzZ3lLT3RNOEtrSUhZWjA5YmZ5UmhWYTl1XzBsVEM3QUx3ZGI?oc=5",
+      "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+      "published": "2026-12-07T04:10:00+00:00",
+      "summary": "AnthropicのCEO、中国を含む世界規模で検証可能なAI開発停止を求める Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+      "id": "94b4e44a66ad3dc3",
       "category": "テック",
       "topic": "テクノロジー・AI",
       "emoji": "🤖",
@@ -223,18 +259,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "OpenAIとAnthropic、AIモデル保護に課題 国家支援型攻撃への備え不十分",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcEhQM0JhNXNaTG9QYXJ4QVlYSUxMTEM4c0xWcEF2N2s1dXR2REpJRllDRmxhcWJiUjNHcVNQZ0lLaXhldGFING0zSmFVMnptblprbTBCQ1o0REZheUVWRmFvRTJRRjVpMjJ0eFltQ1FGRHI2QkNwbHFjdzZGQjRmak9Bbl91Y2FGWW1qOWdTWGJmbE9QckdaN3Q3OXNVQ2tTZlh0VWpvaWV5V1o5U09SaVRReV96el9LcEY0a3lYTHVsTk9qUkp0UHJR?oc=5",
-      "source": "디지털투데이",
-      "published": "2026-12-07T02:01:46+00:00",
-      "summary": "OpenAIとAnthropic、AIモデル保護に課題 国家支援型攻撃への備え不十分 디지털투데이",
-      "id": "2c4bd2a3d702a789",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "Stayway、静岡県島田市へ「補助金クラウド for Gov」を提供。地域企業へ補助金制度を迅速かつ的確に届ける支援体制を構築",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EOGx6dVZjbmJVZmxvTXhNZVk4N2VsSm1JQWNDNmRVWk9IbWJ4RTlmZ3Jja25zQ0Itc3NwMHhlbGV3R19VeDQ3aXlBSDk4TmRSd21zanVPTDFJYm1BVElQbHh3TUp1Q3JJZFNrV2IyYWVuejJiR3NQZw?oc=5",
       "source": "ニコニコニュース",
@@ -340,6 +364,18 @@
       "category": "経済",
       "topic": "経済・ビジネス",
       "emoji": "💹",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "桑田佳祐×あいみょん「なごり雪」配信開始 ライブアルバム『九段下フォーク・フェスティバル'25』発売カウントダウン企画",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EYXhkYVlWdS1YS19fc0YxWDBGcDBOTTRUM3V4dVdHb09McW1JMXhHUVpfOGNmYUtvNGNWME9XbjBpUDVaTlVZTFpqSFEtVURQWHc?oc=5",
+      "source": "山陽新聞",
+      "published": "2026-12-06T18:48:43+00:00",
+      "summary": "桑田佳祐×あいみょん「なごり雪」配信開始 ライブアルバム『九段下フォーク・フェスティバル'25』発売カウントダウン企画 山陽新聞",
+      "id": "9808c40ab211e96b",
+      "category": "音楽",
+      "topic": "推しアーティスト",
+      "emoji": "🎵",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -475,6 +511,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "U-NEXT、M!LKの横浜アリーナでのツアー最終公演を生配信",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Td1VxMzgwZE1uekFOVVFZVTlZTUljWEZ0TzR5TzVweVBzOXFtM3NWVnRKbWRSVmM1ZHl4U0pGZXlmM3oyM1FTV3BIOVRfbEVCbXRybnRDVjNfeGptT2tEcC1pblBLZkE3Snc?oc=5",
+      "source": "とれまがニュース",
+      "published": "2026-12-05T05:01:56+00:00",
+      "summary": "U-NEXT、M!LKの横浜アリーナでのツアー最終公演を生配信 とれまがニュース",
+      "id": "8014bbd5d84c222a",
+      "category": "音楽",
+      "topic": "ライブ・コンサート全般",
+      "emoji": "🎤",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "中小企業が使える国の補助金概要（2026/12/05時点）｜齊藤肇",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YYllJSDBFTUU4ak5uaGJ6LWtQNE0wNHpxc1VTRzIycTdtRmw3Yk0ySXJSeUFUazJDbE8xaHJPWVZhaFJzSXphSjlFS0xvbkVIR0lEV01zSHQ2SHZ4ZGlNempzWEYxN3ZUYjlB?oc=5",
       "source": "JIJICO",
@@ -499,18 +547,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "M!LKのグループ史上最大規模のアリーナツアー「シャカリキレボリューション」ファイナル・横浜アリーナ公演を独占生配信決定！",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxMHBhMmE0Wi1xWW5tUFUzM0FoTDVwZ3U4X0xLclZ1NkxndWxSWUJ1cnRyaUw0ZmRmMGo5ZVU1QUZiRTBlTTFETDlYa2ZLbVQ2dkZ1WkNGNVNOSlFGZDFCaFlOS21XLUthYnc?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-12-05T03:00:02+00:00",
-      "summary": "M!LKのグループ史上最大規模のアリーナツアー「シャカリキレボリューション」ファイナル・横浜アリーナ公演を独占生配信決定！ PR TIMES",
-      "id": "91a65987422683fe",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "米津玄師が「劇場版 薬屋のひとりごと」主題歌「春が灯り」リリース、最終予告映像公開（動画あり）",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsTjhJVjRDNHd2WkIwQjN1RnBNSDdVQ3RqdUFiVklSaUZMdU5NbzRicWtkRk9oTGNaM1VQcV80ZXdjZGtBT3pTZk0ybFg?oc=5",
       "source": "ナタリー",
@@ -520,6 +556,18 @@
       "category": "音楽",
       "topic": "推しアーティスト",
       "emoji": "🎵",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "M!LKのグループ史上最大規模のアリーナツアー「シャカリキレボリューション」ファイナル・横浜アリーナ公演を独占生配信決定！",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1OVHN6WDZNakZsS3p6Yk9seW1zMnhENXpxMUNQNlJudjZMaEpUeVN1N0Nkb3ctSFQ5cjFpb0toMVdzZ0dUVGQycDhvU3Uzd3ZfZWw4?oc=5",
+      "source": "ZDNET Japan",
+      "published": "2026-12-05T03:00:00+00:00",
+      "summary": "M!LKのグループ史上最大規模のアリーナツアー「シャカリキレボリューション」ファイナル・横浜アリーナ公演を独占生配信決定！ ZDNET Japan",
+      "id": "91a65987422683fe",
+      "category": "音楽",
+      "topic": "ライブ・コンサート全般",
+      "emoji": "🎤",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -619,18 +667,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "山場を迎える高市政権マクロ政策 金融政策、財政政策ともに6月こそが重要な分岐点の可能性 野村證券・森田京平",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DZWVTUzRzdHRSei01Skw5NW12RS1mVDJxQXF5NWdYaF9wcW9IN0ZQY1JoRjU0VThPRUl6NDkxbGMzYi1HVnhzLWFKRTlOYnJvNzAyWnR2ei02RE5jWGhZ?oc=5",
-      "source": "野村證券",
-      "published": "2026-12-04T08:00:00+00:00",
-      "summary": "山場を迎える高市政権マクロ政策 金融政策、財政政策ともに6月こそが重要な分岐点の可能性 野村證券・森田京平 野村證券",
-      "id": "6068bbea3d007d41",
-      "category": "経済",
-      "topic": "経済・ビジネス",
-      "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "米津玄師やback numberカバーも飛び出したONEWE、日本公演を観た！　確かな技術に裏打ちされる音楽性の豊かさ",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxRlN6cVh2WnhXYmxMUmlKMHVnaDRqTkZwLVNIMXhMdkM2WWVNQlB1aFRyT2dMSml1RktvX19ZVXByeWV3SmVFdnlrcHF1dGV1eFNlbDBVdVhQZ9IBX0FVX3lxTE94ZklMTThpNUpGZ2tzbkpQY25WcURramhUYjFrTTk3cU1heUxMNVlSNE9YU0U4Q1pNbi10RWxsdm5OektUXzN3bXdEcVo2OVlVa05kMHYwZEVVTzI4dmgw?oc=5",
       "source": "リアルサウンド",
@@ -655,18 +691,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "令和8年12月12日（土曜日）開催「輪の品マルシェ」東京メガイルミ2026-2027",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM2dOUWtGSThPWmpzVnNGaWl5ZHFGOW5NU0tPamxZYnFwYWU3N0ttZ3VHWFk0VUtNMnNPVzY2c1puRHdiREQwOW15TmR1dHBicV9QbjRyQVNWWVVwOTNjeTg5ekNpQmExZTlmM1d4UnRseDZ6a1lmOWRtb0pJZVFQSGVGUTlHUlFVZjNHa0dn?oc=5",
-      "source": "www.city.shinagawa.tokyo.jp",
-      "published": "2026-12-04T02:00:16+00:00",
-      "summary": "令和8年12月12日（土曜日）開催「輪の品マルシェ」東京メガイルミ2026-2027 www.city.shinagawa.tokyo.jp",
-      "id": "09aa939d9f9a8818",
-      "category": "地域",
-      "topic": "地域ニュース 品川",
-      "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "ダナンの武道家が世界プンチャック・シラット選手権に出場。",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QOEc0dDdoNmdpSmxvemdJaTVyd2xReVBDbTJoMFBhTDBIaWtlSmJoWEsyM21XV1E2YVJ6bG93THM0TDRNOEVuN184YWNvbEFvZktmYWtsSTZsX19RX0I5S0VVYkRGcmI2RnNjR3A0TVRnMmZ6c0QxQw?oc=5",
       "source": "Vietnam.vn",
@@ -685,18 +709,6 @@
       "published": "2026-12-03T23:36:38+00:00",
       "summary": "【鎌倉市】Lino Drops Kamakuraが渋谷で桜貝アクセサリーPOPUPを開催、12月11日から 湘南人",
       "id": "61d60215d6e159b4",
-      "category": "地域",
-      "topic": "地域ニュース 鎌倉",
-      "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "【鎌倉市】12月5・6日開催！図書館イベントが無料・申込不要",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tNXpaam41VTRJbXBISUo2MDlZS0pFaEpMNGozWUhyVFVoWGdlZ2M2N2Nobm5rRnNZNHJzamVGNFZuU2p5TkRXYkJTc0xQQ0htNV9vdXVjM3hyTVZDY2lR?oc=5",
-      "source": "選挙ドットコム",
-      "published": "2026-12-03T21:06:03+00:00",
-      "summary": "【鎌倉市】12月5・6日開催！図書館イベントが無料・申込不要 選挙ドットコム",
-      "id": "112787ab2e71e4f1",
       "category": "地域",
       "topic": "地域ニュース 鎌倉",
       "emoji": "📍",
@@ -772,18 +784,6 @@
       "category": "不動産",
       "topic": "道場物件（品川・大田）",
       "emoji": "🏠",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "【2026.12最新版】神戸の『ライブ情報』を総まとめ！ 「ジーライオンアリーナ神戸」など全3会場 ～あいみょん・矢沢永吉・Vaundy・HYなど",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yOHJTV1dxMks1OVhidnJKWUg3WklKek84eXBkdWRiOHBPVTVOeGhQTUY3YW1Fd1JVVnI0RG8xcC1QaTgxWDBzTHpBa0hyTm96TDQybDRLRnN0OVlmV2c?oc=5",
-      "source": "神戸ジャーナル",
-      "published": "2026-12-02T09:10:27+00:00",
-      "summary": "【2026.12最新版】神戸の『ライブ情報』を総まとめ！ 「ジーライオンアリーナ神戸」など全3会場 ～あいみょん・矢沢永吉・Vaundy・HYなど 神戸ジャーナル",
-      "id": "f33dadff3e08f9a9",
-      "category": "音楽",
-      "topic": "推しアーティスト",
-      "emoji": "🎵",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -907,18 +907,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "徳永英明チケット2026｜一般発売・当落・倍率と取り方【COVERS & BEST】",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9WZnY4R3VJc2pWalhVb3FvSUVXTHJWOFZIcUZRdDBxY1VVSDZJS0JFMkNOMFFzY3Nkb1l3UmwydEJPM2JiTy1hRk44VEZWdw?oc=5",
-      "source": "LIGNEA",
-      "published": "2026-11-30T10:00:54+00:00",
-      "summary": "徳永英明チケット2026｜一般発売・当落・倍率と取り方【COVERS & BEST】 LIGNEA",
-      "id": "6d3bf6e602ca1308",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "「しながわみんなの展覧会」開催のお知らせ",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT040WmVBeTdFVkN6d1o3aUxqc1cyQ2wxcm5HNFpXZFlDVndPM3QtS05GMGNQVVRvOGdUM3dia1BIV2dheGdrOGVkS2lBQkJjb0tKOE1NYi03YUNYeFpLeU1YREY3UkExYWlEemlDSkVEWWZoNnBmZFNQRlprWWxvcGF3?oc=5",
       "source": "city.shinagawa.tokyo.jp",
@@ -952,18 +940,6 @@
       "category": "地域",
       "topic": "地域ニュース 品川",
       "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "東京流通センターで自動運転車両による輸送サービス「RaaS（Robovan as a Service）」PoC始動",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50aVEtSzMxdTQ1QVMyVjZqNjZZMU1RNTB1SEdRanlBd2pFUXl6U3dLcWZVM0t1cHRDLXYteUJqLWg0RnBXMmFvTzg1UjlqSlBDUFp2R0Nsa3RyUmVIcWppUGRZb19PTVdEdS05SjE4dw?oc=5",
-      "source": "ニコニコニュース",
-      "published": "2026-11-30T06:30:28+00:00",
-      "summary": "東京流通センターで自動運転車両による輸送サービス「RaaS（Robovan as a Service）」PoC始動 ニコニコニュース",
-      "id": "9b46315ad1514445",
-      "category": "不動産",
-      "topic": "道場物件（品川・大田）",
-      "emoji": "🏠",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -1063,5 +1039,5 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     }
   ],
-  "count": 83
+  "count": 81
 }
