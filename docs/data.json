@@ -1,6 +1,6 @@
 {
   "app_title": "MyNews",
-  "generated_at": "2026-12-07T04:09:26.201302+00:00",
+  "generated_at": "2026-12-07T05:09:48.506315+00:00",
   "categories": [
     "音楽",
     "不動産",
@@ -32,7 +32,7 @@
       "name": "道場物件（鎌倉・湘南）",
       "category": "不動産",
       "emoji": "🏠",
-      "count": 5
+      "count": 4
     },
     {
       "name": "地域ニュース 品川",
@@ -66,6 +66,42 @@
     }
   ],
   "items": [
+    {
+      "title": "OpenAIとAnthropicは、AIによるインターネットセキュリティリスクについて警告を発している。",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdGEzTnhncXhpYkNTZWFFZ0FJQWhhUWxaR1NkZWUxOHJsOGhOQkF4dU5xUXZoS2liNG55UjJGVjNFb0JYcEdTd0pUY3pJYVpELUNLUHJia3pIbzhLb1d0b3NHb1hRajVsMi0xOUpRQVJCZlZvV3lmZl81aXYyeXpZakRaOEpwYl9TTlpxTTBB?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-07T04:56:21+00:00",
+      "summary": "OpenAIとAnthropicは、AIによるインターネットセキュリティリスクについて警告を発している。 Vietnam.vn",
+      "id": "030dcc29bc91bbae",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "SHElikes、生成AI「Claude」を活用したAIで業務自動化を学ぶ「SHElikes未入会者向け｜限定ワークシ",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BaTJ5bDBiUXRlWXFUN0YzNXNhOUxHMFdFa05fN1NsWXFVaUwwMWlLYTNBN2xhbVdoeHhuRGpFSTN0VU5HOU9KTzBySmhUeGo1UXBGNTdrUzVrVHRJYXBmSkVOb1JnNHI0?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-12-07T04:51:31+00:00",
+      "summary": "SHElikes、生成AI「Claude」を活用したAIで業務自動化を学ぶ「SHElikes未入会者向け｜限定ワークシ ニコニコニュース",
+      "id": "4f6636370e3ffcca",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "NSAがGoogle・OpenAI・Anthropicに暗号化の研究を一時停止するよう要請、政府発行のセキュリティクリアランスの義務付けを検討中",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50M2RENmdiNjBBWHlVeFBJZmNYN3lZbVhuUWo5OHhCbUF5QldzMmwtbWp3TFVueVJrUlIySDFGSk9kNmctVzVPNDJVWlVFeW1NQ0ExNVdYaXljaGNUS3lKVDlOd3NHdw?oc=5",
+      "source": "GIGAZINE",
+      "published": "2026-12-07T04:20:00+00:00",
+      "summary": "NSAがGoogle・OpenAI・Anthropicに暗号化の研究を一時停止するよう要請、政府発行のセキュリティクリアランスの義務付けを検討中 GIGAZINE",
+      "id": "d926c5a4ac1c16bd",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
     {
       "title": "タイグエン出身の武道家が、全国スポーツ大会で20個のメダルを獲得した。",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeXNLTmJITlF0X0JPaEx1YW53RGc5OFFVcnFPTHhNcXRCZ2NKeVdSbW91QU1TU3hWVTJVdzlXS3ZITTZLYXlYbU4wOTM3QWRDYUNMbGZQSFprX25RRTd6X3RMU1pjZlB3U3BLY0FhREJVUFB0VWJKalh4RnkyVVdUNWtfdUVkRTJfREQ3d0xHb3NYVVNQbGN6Yi13?oc=5",
@@ -199,47 +235,11 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "OpenAIとAnthropicが既存暗号技術に脆弱性を発見　2027年前半までにポスト量子暗号への移行を加速",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Hd0RxVjFaSVg2akFQdk9jMWVUdlE4VjlSN2htLXhMc1VGa28wRzM0ZU9oSXRWcE5JQ2N6b0JUenpDRW5tYnZBTEZmMVJxU3VoaExQaEZFMklrakVPYUVhVtIBZkFVX3lxTE5yUGlDSC02V0VFeFNiaWFsZ1htTmdUbUhaRUhzYjJWTkRqTVNKZkxjcVpvc1hPT2J3d0drZUQ2dHVBTXVha1NVWXhTU0pWR3dKejJXUmFFa2RBWGVDVG1nM1FjSF84UQ?oc=5",
-      "source": "リアルサウンド",
-      "published": "2026-12-07T02:00:05+00:00",
-      "summary": "OpenAIとAnthropicが既存暗号技術に脆弱性を発見 2027年前半までにポスト量子暗号への移行を加速 リアルサウンド",
-      "id": "02a024a860fba4f7",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "AIが暗号技術の弱点を発見 OpenAIとAnthropicが共同声明（アスキー）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PS2pnVGtDdUtVWlR1NUpnVVZHLUc1dEZOYlVtclZoeFBGODJOQlZEY3M0aS1zT211Wm1KdWxER2wzcU1yTERkc2FmQjNIbzBrR1o0bnFYRXJBNlNPQTdYYUZFWVZuZ1ZlVnd1LS1jajFQQW9qTVYzYXRxNi1KelE?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-07T01:50:00+00:00",
-      "summary": "AIが暗号技術の弱点を発見 OpenAIとAnthropicが共同声明（アスキー） Yahoo!ニュース",
-      "id": "57e2040f3aa67dd6",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "AnthropicとOpenAI、ポスト量子移行を2027年に前倒し",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMzY3dTEyQWhyVk5oUF9IeG96aWxFR29uUTBXTGc4Tk1WWVFRUTFLUUluWDRDRUR5d0pmbDdsWUQteFFYeGVwaXI3bjZHYzdjOFJrRGV5amM2ZVNwUWg1YXZrWWlNNy0xLUNCclVFWE5MajJfVnRzZ1htNzA2QUNPNV9YN2VaSGZaWkRxeHRDcGJDaWM?oc=5",
-      "source": "CoinMarketCap",
-      "published": "2026-12-07T01:08:56+00:00",
-      "summary": "AnthropicとOpenAI、ポスト量子移行を2027年に前倒し CoinMarketCap",
-      "id": "a0785792fe741291",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "Stayway、静岡県島田市へ「補助金クラウド for Gov」を提供。地域企業へ補助金制度を迅速かつ的確に届ける支援体制を構築",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MZWd6QTlTVmZCbUFxaVBhSWozdFJGVmJRQTEwMWtscFVTLUNXRm5hYlRONWxIZzFZdUkxZHl0UVV4bGpyaV9wSXdlbEFtclRvUlRNaU5uc2l5NWtkRVRQZk5ZcnFhVzJOS2c?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-12-06T23:00:02+00:00",
-      "summary": "Stayway、静岡県島田市へ「補助金クラウド for Gov」を提供。地域企業へ補助金制度を迅速かつ的確に届ける支援体制を構築 PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EOGx6dVZjbmJVZmxvTXhNZVk4N2VsSm1JQWNDNmRVWk9IbWJ4RTlmZ3Jja25zQ0Itc3NwMHhlbGV3R19VeDQ3aXlBSDk4TmRSd21zanVPTDFJYm1BVElQbHh3TUp1Q3JJZFNrV2IyYWVuejJiR3NQZw?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-12-07T01:30:21+00:00",
+      "summary": "Stayway、静岡県島田市へ「補助金クラウド for Gov」を提供。地域企業へ補助金制度を迅速かつ的確に届ける支援体制を構築 ニコニコニュース",
       "id": "311715e6ede2c2bd",
       "category": "経済",
       "topic": "経済・ビジネス",
@@ -415,18 +415,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "【茅ヶ崎市】11月30日、茅ヶ崎駅北口のエメロード沿いに3階建ての商業テナントビル「フィル・パーク湘南茅ヶ崎」が完成しました。",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9leWk4SjhWeUdqSUFxTHhSMDdpNEQ4b3pQNWY2MV80OElndngtWE51RWJVOE9jdlFFaW95ZXpjdVlKaXk4Q0Y0eVUxSkRLMUo0ZGx5VjZkM2JXaDV0MWRIM1daWnNTZG9NTUVYMUs3WkdfV3hSZTRERGFla2hPRTA?oc=5",
-      "source": "地域ニュースサイト号外NET",
-      "published": "2026-12-05T21:11:09+00:00",
-      "summary": "【茅ヶ崎市】11月30日、茅ヶ崎駅北口のエメロード沿いに3階建ての商業テナントビル「フィル・パーク湘南茅ヶ崎」が完成しました。 地域ニュースサイト号外NET",
-      "id": "ff367965b933e052",
-      "category": "不動産",
-      "topic": "道場物件（鎌倉・湘南）",
-      "emoji": "🏠",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "SWEET LOVE SHOWER 2026が大盛況のうちに終幕! あいみょん、Creepy Nuts、レミオロメン、アジカン、Vaundyら96組が集結した3日間",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OcXRGUWFaMGxlM3F3eE03bkhuNHZaVGJ2RktjVXl3cmtaRFFkMEVpSTVXSW04UGNSdWQ4SjAwQXUxZzdBNUxrRDZZeG13WG9KQnc?oc=5",
       "source": "Mikiki by TOWER RECORDS",
@@ -451,12 +439,12 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "ここでしか聴けないコラボステージに横浜が燃えた7時間！『東武鉄道 presents ANIMAX MUSIX 2026",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LU0oza0VPMXdOMmlkYzBYcFdlMzZOcXBOWlVZT290VDQwczBiVnY4bWJCU284NTNvQ21YdXFDVTh3czY2OC1jcHoxN2VwX2ZIeDBfR0ROTVItR3ZEOHhDUXZRX1hvNzNM?oc=5",
-      "source": "ニコニコニュース",
-      "published": "2026-12-05T09:00:17+00:00",
-      "summary": "ここでしか聴けないコラボステージに横浜が燃えた7時間！『東武鉄道 presents ANIMAX MUSIX 2026 ニコニコニュース",
-      "id": "0431b9774c945445",
+      "title": "ここでしか聴けないコラボステージに横浜が燃えた7時間！『東武鉄道 presents ANIMAX MUSIX 2026 supported by Lemino』【DAY2】レポート",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmbTRCM1diMzVNdWpJR3Ffc253X1VFcTJ0TEVUWWwyblRNSVQxdGJ2MEc0Zm51V0dreXZKQS1wY1EtNTRaQlhDSXNmeTc1UjTSAVRBVV95cUxQRGVMMUpLOTRreXR1ZlBjX1dtckdRV0JKUDd3aFlETktaSjBDUDlpa3ZaSHlzYUctVHp5RVR1NzdXdVphZGdnZE52UHd4c2FobHNVUzM?oc=5",
+      "source": "エンタメ特化型情報メディア スパイス",
+      "published": "2026-12-05T09:00:00+00:00",
+      "summary": "ここでしか聴けないコラボステージに横浜が燃えた7時間！『東武鉄道 presents ANIMAX MUSIX 2026 supported by Lemino』【DAY2】レポート エンタメ特化型情報メディア スパイス",
+      "id": "e79ad2725926aed8",
       "category": "音楽",
       "topic": "ライブ・コンサート全般",
       "emoji": "🎤",
@@ -1075,5 +1063,5 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     }
   ],
-  "count": 84
+  "count": 83
 }
