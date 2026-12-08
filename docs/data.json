@@ -1,6 +1,6 @@
 {
   "app_title": "MyNews",
-  "generated_at": "2026-12-08T06:44:33.721169+00:00",
+  "generated_at": "2026-12-08T07:44:57.252375+00:00",
   "categories": [
     "音楽",
     "不動産",
@@ -26,7 +26,7 @@
       "name": "道場物件（品川・大田）",
       "category": "不動産",
       "emoji": "🏠",
-      "count": 3
+      "count": 2
     },
     {
       "name": "道場物件（鎌倉・湘南）",
@@ -67,15 +67,39 @@
   ],
   "items": [
     {
-      "title": "Aぇ! group LIVE DVD「Aぇ! group LIVE TOUR 2026 Runway」｜横浜アリーナ公演を収録し、初回盤・通常盤で特典映像が異なる",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4yOURXdUNlaWJDbDcxQTIzX2tFdEhxWGJWeGstUTFKRGZidjh1UWtyTTl5eXJsaVN6OU5kU1RfOFN0dDNIbnc?oc=5",
-      "source": "Dtimes",
-      "published": "2026-12-08T06:39:22+00:00",
-      "summary": "Aぇ! group LIVE DVD「Aぇ! group LIVE TOUR 2026 Runway」｜横浜アリーナ公演を収録し、初回盤・通常盤で特典映像が異なる Dtimes",
-      "id": "c3ea8c1af9a8ac74",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
+      "title": "NEC、「Claude Code」を活用したモダナイゼーションサービスを提供開始",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lQlVtTG1hNWM0Ympwc2l6dW5CMWs1OGpmRUZ5aVZ2Rk5TS01SVkFtWDlJeVQ3UUJPbWItMG5SU2RVbFp3VFpKQTFFZjJVdw?oc=5",
+      "source": "CodeZine",
+      "published": "2026-12-08T07:00:00+00:00",
+      "summary": "NEC、「Claude Code」を活用したモダナイゼーションサービスを提供開始 CodeZine",
+      "id": "fc0add8e6562551c",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "鎌倉に心身を“調律”するホテル「THE GENTLE KAMAKURA」来春誕生 海を望むルーフトップ足湯や地元鮨＆イタリアンも",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FMV9GZFBDWG5SU0ZkLUhzSFhsek90M08wQlFpYzRkd1BQWGh1dlUxTTZqdkNZTXJ0dUhKSUtNU082cDFhVkhFSDZSaDRBMFdFVXhWTHFPZ9IBU0FVX3lxTFA5SFZkbDg4X0U2TmZ5XzQ3Z1BUMFBWV2M3aC1GMXFzTTY0UDdoY0wzVUM3cWlGZlFtT0x1Q1hiMUxXRVViMlBmUnhNRGZ6eUU0UWxr?oc=5",
+      "source": "女子旅プレス",
+      "published": "2026-12-08T06:53:33+00:00",
+      "summary": "鎌倉に心身を“調律”するホテル「THE GENTLE KAMAKURA」来春誕生 海を望むルーフトップ足湯や地元鮨＆イタリアンも 女子旅プレス",
+      "id": "1a2d7f2cbe6a4728",
+      "category": "地域",
+      "topic": "地域ニュース 鎌倉",
+      "emoji": "📍",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "AnthropicおよびOpenAI、楕円曲線暗号に対する「深刻な攻撃手法」を10月に発見か",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iWVA4TEJ1NU1lTVdHSnNiQTNlOXhrbnB1b2RyWUQyWVBHRFRpckk0ckR1NlpKbHhGOW9HSXQ5WjhTRklmM2JuY3A0Sk1ZOGVHdnpiZlliRzRwT0JqUURYb2dQSTVnSDFuZ2puZVZkUHNYd1J1NE9xWmxzVQ?oc=5",
+      "source": "Iolite（アイオライト）",
+      "published": "2026-12-08T06:30:00+00:00",
+      "summary": "AnthropicおよびOpenAI、楕円曲線暗号に対する「深刻な攻撃手法」を10月に発見か Iolite（アイオライト）",
+      "id": "5dc2c7dca66d5f24",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -127,6 +151,30 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "【鎌倉女子大学】マレーシア国民大学との国際交流プログラムを実施－初等教育から高等教育まで、日本とマレーシアの学生が鎌倉で学び合う－",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ieTNSZ0dlUHlvM1J0YmxJcGs0bGpDQjlPQVlqOWQ5RDdzOGZGVUJVOGxRb3ZOYlV1MV9DYUJnMklTbURneUFzLUpZeUthTzJaUDVUWERCS3pIVjVLb2VkR3pzZ3Q?oc=5",
+      "source": "AGARA 紀伊民報",
+      "published": "2026-12-08T05:20:00+00:00",
+      "summary": "【鎌倉女子大学】マレーシア国民大学との国際交流プログラムを実施－初等教育から高等教育まで、日本とマレーシアの学生が鎌倉で学び合う－ AGARA 紀伊民報",
+      "id": "6fdb260fbd67abf9",
+      "category": "地域",
+      "topic": "地域ニュース 鎌倉",
+      "emoji": "📍",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "中小企業の経営支援会社が自社のために作ったAI秘書付き業務管理システム「まるごとAIナビ」を提供開始。第1期先行導入パ",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HUXZaek96ODFUdmVodVY4bzN2YnhBaUpLU0o0NEIwd1ZMMWFoUkdFM1p3Y196d1d4SXlPb281V0hJUnJ0ZEFPZ1hXaWYwVVdSZklkc2xOWmhtbUdxY2o5SXJPbmx4VVRH?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-12-08T05:00:39+00:00",
+      "summary": "中小企業の経営支援会社が自社のために作ったAI秘書付き業務管理システム「まるごとAIナビ」を提供開始。第1期先行導入パ ニコニコニュース",
+      "id": "d5d5853b3c43921d",
+      "category": "経済",
+      "topic": "経済・ビジネス",
+      "emoji": "💹",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "登録者20万人超のYouTuberがClaudeの使い方を講義形式で教える！ 『いちばんやさしいClaudeの教本",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWb19FXzJyNGtzRlRob1BvbFpYR2pYaDlBY1pnUTRyOGJFb2d0MnEweUIyUWYzMFRVSHI1VWtseUZnSTJFS1JEc0Vna1JmTS1xWW0zazFITzJJeV9DbUtNY1k3dnV4X2FVZlJ1cDhhdlo3YVR4Z2stUnFUUQ?oc=5",
       "source": "ニコニコニュース",
@@ -166,7 +214,7 @@
       "title": "NSAが警告する「暗号技術の脆弱性」は楕円曲線暗号で確定か、Anthropicが2026年10月に発見・OpenAIが2026年11月に再現したと関係者が証言",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UYXVTQkd6c1p2TnJaanB4aXRwYlRuT3ZOVV9qQ3Jzc3BzMFRMaUZOSkhwbVA1WGQtWWo1QmZzcGc1X1Z0d3VhTGx2UDNfZGRDeUxCd2RFRFhPU2F6bDBhZjdkb2ZRWjY2Z0wzSllxOWM?oc=5",
       "source": "GIGAZINE",
-      "published": "2026-12-08T03:59:00+00:00",
+      "published": "2026-12-08T03:58:00+00:00",
       "summary": "NSAが警告する「暗号技術の脆弱性」は楕円曲線暗号で確定か、Anthropicが2026年10月に発見・OpenAIが2026年11月に再現したと関係者が証言 GIGAZINE",
       "id": "4873393aa1a36a51",
       "category": "テック",
@@ -235,27 +283,15 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "Anthropic数学者、Claudeを使い「ABC予想」を証明したと主張 証明は未公開",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aQW5uc2w4Zk5iZjRicFU1ZG9xN2diOFgzZG1vV08yQmtFM2Vmb2lZeXBFVndzTHRfaHl6RG9KTl80R1h0ZEV2OXpUelNqa3JENWc?oc=5",
-      "source": "CNET Japan",
-      "published": "2026-12-08T02:59:00+00:00",
-      "summary": "Anthropic数学者、Claudeを使い「ABC予想」を証明したと主張 証明は未公開 CNET Japan",
-      "id": "4f07f94137a00f2c",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDMVlNTXdXVm1wa2FMMHZwdE5obU9EcDdKbGc1TWo0aGhfLWt5Y01XVjh3WXNQWXBuSVRWcnpVdzJKRWstV2VDMGUyaW1ra25rQzdIWGNPbVlMS3RDZVZUNWR5SzJSYmZwSDRxQlM1M0NFWFpneVFiZQ?oc=5",
-      "source": "Infoseek",
-      "published": "2026-12-08T02:51:00+00:00",
-      "summary": "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き Infoseek",
-      "id": "952ee830a8f04c25",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
+      "title": "【補助金採択率が1.5倍に！？】AIに興味のある中小企業の社長へ★士業の専門家が計画書作成を支援",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1temNzNWQ3VFBval9pbkEyS2VFYUl6UGIyN1pZUzRCaDVYWDB1ak9qT3o2Ym9iT1F2cElWcG1DY21hTmp3TnRDQVZiTkEzOExwUDBMTTNaNGtZckRCWkFqUXFvNkllRjE5ZXg1MWx6c2ZUUDA?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-12-08T01:39:26+00:00",
+      "summary": "【補助金採択率が1.5倍に！？】AIに興味のある中小企業の社長へ★士業の専門家が計画書作成を支援 ニコニコニュース",
+      "id": "8b48cda6444fc3c9",
+      "category": "経済",
+      "topic": "経済・ビジネス",
+      "emoji": "💹",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -535,30 +571,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "2027日本経済総予測：長期金利は高市政権の財政運営次第で3％台後半も 稲留克俊",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tUC1tRXVIT0lvS0ptZEh2YmdPUDRpeU1MS1BXdFVXN19kTVBIcDZjbGVCck9YWk1aaTJ4ZmFtY0ExVDE2QWxHbzZHLXd3dVRodzlDQzlpTmdWYUtCRnZfQUM2YnZ5Skc1ZF9RUkRJX1VPUDRiRVRGbzQtYjlWOFE?oc=5",
-      "source": "週刊エコノミスト Online",
-      "published": "2026-12-06T20:02:22+00:00",
-      "summary": "2027日本経済総予測：長期金利は高市政権の財政運営次第で3％台後半も 稲留克俊 週刊エコノミスト Online",
-      "id": "f01f211d0ca489b1",
-      "category": "経済",
-      "topic": "経済・ビジネス",
-      "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "円相場4カ月ぶり161円台 ドル1強、日米「利上げ比べ」が焦点",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YUnp6Y2ZNSWZxOXVvUk5ORTdWSTA1NVpKUUtMeFpaTzJ2RktZQlh6aWt6NWlKRWRkYVU2cUs0UHc0RGZ3aGhYWEtvUnNleFRSenVTRGpSaTYybzdfQi14QWxIRTBhcTdqTDFEUw?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-06T20:00:00+00:00",
-      "summary": "円相場4カ月ぶり161円台 ドル1強、日米「利上げ比べ」が焦点 日本経済新聞",
-      "id": "1d9023fb16d9227c",
-      "category": "経済",
-      "topic": "経済・ビジネス",
-      "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "米津玄師、『劇場版 薬屋のひとりごと 亡妃の秘宝』主題歌「春が灯り」配信リリース",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PTm1MQ1lBOGVWSl9PcjU0QTJqVU1XTUdKNXVMWlIyN3BjNGhDSnNrbGFTSVhYWWRzbVZlQmVxS1V6ZDZuYmN5V0RkbFktQU9HaVRMRGdUMW9OYW9VNEJN?oc=5",
       "source": "エンタメOVO",
@@ -607,18 +619,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "【関東大会準決勝／動画ハイライト】鎌倉インターナショナル 1－1（PK3－2）早大ア式FC",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSRlJZSlVVdDdQOWJDVGxfRDE0THFFZnM3UWNKWkVyRDlUSDZna0U3VlljS0RRcm9VcWp0ZFNjaVp3TWtBQnJPR2lYaGUxNjUzSnVLME1tUXh5anBiWEVZ?oc=5",
-      "source": "tokyofootball.com",
-      "published": "2026-12-05T10:31:25+00:00",
-      "summary": "【関東大会準決勝／動画ハイライト】鎌倉インターナショナル 1－1（PK3－2）早大ア式FC tokyofootball.com",
-      "id": "3f9cacb629cd9230",
-      "category": "地域",
-      "topic": "地域ニュース 鎌倉",
-      "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "SixTONES、全国11都市50公演のアリーナツアー【MILESixTONES】の映像作品が2026年11月音楽ビデオ・セールス首位【SoundScan Japan調べ】（Billboard JAPAN）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02R0JlZzQ4WWU4OVREZjVJaXVnbm9oczJQNTB3ZHYwdjlscGRzWGE1dmxJd2laZ1pIc1NVcXRlMGdhaTRreTEwc20tem14cTZJazloQUhRX0JaVXl5NDlZWUFHRmpMUGF0bVZ2bmwwZFJvdEZBTldZQ3lwTGNMSTA?oc=5",
       "source": "Yahoo!ニュース",
@@ -628,18 +628,6 @@
       "category": "音楽",
       "topic": "ライブ・コンサート全般",
       "emoji": "🎤",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "シュワーボがPK戦制し決勝進出 来季の関東2部へ",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45WnRIUUVTQVFfY0xETmtNWE15VzBjQXh1RGs1cEZKbTJSM3lPTUZXZ0xhUXFZOWVpRlRHNFVJdFZYU1FHM05uNGw0M3dJX2lZMk16SkUtRGR5bmc?oc=5",
-      "source": "東京サッカー [TOKYO FOOTBALL]",
-      "published": "2026-12-05T08:45:34+00:00",
-      "summary": "シュワーボがPK戦制し決勝進出 来季の関東2部へ 東京サッカー [TOKYO FOOTBALL]",
-      "id": "4e09c0999f2881c6",
-      "category": "地域",
-      "topic": "地域ニュース 鎌倉",
-      "emoji": "📍",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -775,18 +763,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "東京流通センター／「TRC祭り2026」を開催",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xR3hsNlFNdXQwSmp0dHQ2TUZ4RUxFaTg5V21fRXlDbEx4NFpXZTc0SnlaZk9UaFF3MEM2WnN1M00yR1JxN3VFck1HRUtHdkRXbnk3ag?oc=5",
-      "source": "ニコニコニュース",
-      "published": "2026-12-03T15:45:29+00:00",
-      "summary": "東京流通センター／「TRC祭り2026」を開催 ニコニコニュース",
-      "id": "f1e1ebc72bffad9c",
-      "category": "不動産",
-      "topic": "道場物件（品川・大田）",
-      "emoji": "🏠",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "SixTONESのライブ倍率・当落2027｜5大ドームツアー「1’MM AHEAD」チケットの取り方・FC先行・一般発売",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zbEp3dFVtcWdxdTd4UkJ4WUdLVmh3bTJUQUIzbXZ2c1pRNFVmTUsxZkxYQU1VQ056Q1hOVTgtcmpRc3ZCaGN5aDlZYS1iZw?oc=5",
       "source": "LIGNEA",
@@ -901,6 +877,18 @@
       "published": "2026-11-30T10:01:48+00:00",
       "summary": "さだまさしのチケット一般発売2026｜「神さまの言うとおり」の取り方・当落・倍率 LIGNEA",
       "id": "d9c36e082c23411b",
+      "category": "音楽",
+      "topic": "ライブ・コンサート全般",
+      "emoji": "🎤",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "INIチケット2026｜一般発売はまだ買える？公式トレード・倍率・取り方",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBJbEFQTHY3aDEySWsydVRQaTdJWjRRZHBtRzFYMGhkWWhGV21PVldfNXhGOGZPRGoyM3NKTXk2LVVkRlNFQU1Z?oc=5",
+      "source": "LIGNEA",
+      "published": "2026-11-30T09:57:44+00:00",
+      "summary": "INIチケット2026｜一般発売はまだ買える？公式トレード・倍率・取り方 LIGNEA",
+      "id": "071ebca6a7ccace1",
       "category": "音楽",
       "topic": "ライブ・コンサート全般",
       "emoji": "🎤",
@@ -1039,5 +1027,5 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     }
   ],
-  "count": 81
+  "count": 80
 }
