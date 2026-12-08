@@ -1,6 +1,6 @@
 {
   "app_title": "MyNews",
-  "generated_at": "2026-12-08T02:03:10.215065+00:00",
+  "generated_at": "2026-12-08T03:04:09.698228+00:00",
   "categories": [
     "音楽",
     "不動産",
@@ -32,7 +32,7 @@
       "name": "道場物件（鎌倉・湘南）",
       "category": "不動産",
       "emoji": "🏠",
-      "count": 4
+      "count": 3
     },
     {
       "name": "地域ニュース 品川",
@@ -66,6 +66,78 @@
     }
   ],
   "items": [
+    {
+      "title": "Anthropic数学者、Claudeを使い「ABC予想」を証明したと主張 証明は未公開",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aQW5uc2w4Zk5iZjRicFU1ZG9xN2diOFgzZG1vV08yQmtFM2Vmb2lZeXBFVndzTHRfaHl6RG9KTl80R1h0ZEV2OXpUelNqa3JENWc?oc=5",
+      "source": "CNET Japan",
+      "published": "2026-12-08T02:59:00+00:00",
+      "summary": "Anthropic数学者、Claudeを使い「ABC予想」を証明したと主張 証明は未公開 CNET Japan",
+      "id": "4f07f94137a00f2c",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き（1/2 ページ） - ITmedia AI＋",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5ZWXZSd2JsczJuMEo5U2dKdk5vNWZpVnVNZGw4U09SOTc4TFRIUWJjUEdMc2JGalZWZ0Vj?oc=5",
+      "source": "Howl.Link",
+      "published": "2026-12-08T02:47:55+00:00",
+      "summary": "AIで「ABC予想」も証明か Anthropicの数学者がXに投稿 リーマン予想に続き（1/2 ページ） - ITmedia AI＋ Howl.Link",
+      "id": "1cad3065ec000250",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Alibabaが動画生成AI「HappyWan」をリリース、最長45秒の動画を作成可能で参照コンテンツは最大70個入力可能",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUZzJuWHB4QU9OeFdXNU5jYzhoV0JRT1ZSV2NPZFFER1ZBb1lkYUhmelAwYVhWcG4tUXFzOHh2elJqT1M5aE8xYWtwTWJBMkpoWUJzTGY1QU1MTkZDaVlYdzAzTkJkQTFiaUdUcFRUb3I0cVBzSUZoLWRfT0c?oc=5",
+      "source": "GIGAZINE",
+      "published": "2026-12-08T02:46:00+00:00",
+      "summary": "Alibabaが動画生成AI「HappyWan」をリリース、最長45秒の動画を作成可能で参照コンテンツは最大70個入力可能 GIGAZINE",
+      "id": "ca0ef607a1312d3f",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Anthropicの数学者が再び震撼弹：Claudeでabc予想など数十の難問を攻略、完全証明は未公開",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzM2xSUVRMOEtYQ2t5dDhkNnk3QXBrYzBrenV5NXJ2bVIyY3lkTGhyTVRKRnpSOGc1YnRvVkhsRmgwd1Q4MC15Y2tpSE5NYjBHOTN4blpmM0taSHlWOEZmWEdmYTdwdlQ0UTVZdmlleVNWdGE0?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-08T02:25:00+00:00",
+      "summary": "Anthropicの数学者が再び震撼弹：Claudeでabc予想など数十の難問を攻略、完全証明は未公開 BigGo ファイナンス",
+      "id": "0283f07b50aa41a4",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "オフィスちゃたに、CxOを目指す人のための対話型コーチングAI「ちゃたにコンパス」をAnthropic社のClaudeで刷新し、無料公開",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80TVV4ZEM3X1pJd09jUFZOYkRhcExFQ2dwMWRKUHdtT0pLd3RBN0kzVXRMZGxYR0R3b3diTkN3cjJLQnFpMmlsV0ZyMGtMNHdVaWxDbEd2b0FiQnZZbG9WdG9rRUVwbzVK?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-12-08T02:00:32+00:00",
+      "summary": "オフィスちゃたに、CxOを目指す人のための対話型コーチングAI「ちゃたにコンパス」をAnthropic社のClaudeで刷新し、無料公開 ニコニコニュース",
+      "id": "3234e9851f006928",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "【補助金採択率が1.5倍に！？】AIに興味のある中小企業の社長へ★士業の専門家が計画書作成を支援",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1temNzNWQ3VFBval9pbkEyS2VFYUl6UGIyN1pZUzRCaDVYWDB1ak9qT3o2Ym9iT1F2cElWcG1DY21hTmp3TnRDQVZiTkEzOExwUDBMTTNaNGtZckRCWkFqUXFvNkllRjE5ZXg1MWx6c2ZUUDA?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-12-08T01:39:26+00:00",
+      "summary": "【補助金採択率が1.5倍に！？】AIに興味のある中小企業の社長へ★士業の専門家が計画書作成を支援 ニコニコニュース",
+      "id": "8b48cda6444fc3c9",
+      "category": "経済",
+      "topic": "経済・ビジネス",
+      "emoji": "💹",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
     {
       "title": "Claude Code 2.1.339でHaiku 5.5をBedrock・Vertex・Foundryに追加",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONl9NZlpnbnQwRTZUUS1tdFFCMFhHYlgwQU1pOEhSd1NFT1Z6YXFPVFhLLU1UZ3RadzNOWTZ3Ylg5Zm0wV2VHblEyVUNUX1ZfZXZrOHBoUE5CTHpTMVk5cHgwWjRGYnJHQzh5QlhYOWZnUk1jX1kyX3BzQzJuZVVRdlc1VV9pODRkcVRkbFBUZnk2d0Zf?oc=5",
@@ -151,84 +223,12 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "Anthropic CEOが暴露した「マフィア的脅迫」— AI安全規制をめぐって投資家が開発元に圧力をかけていた",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wWWNSS1U2MDY5dU8yQ3MxcUpMWG5BQXM2RTBHQ01DMXlIVS1aamZneXV3eDQwNU8wRDZNUjRPSEtiOHRxTEI3OVQzZEVHelM1QmhrM1lyUUdpbXFxMUZMc1I4YlJsTmVIZFgweExR?oc=5",
-      "source": "フリーランスジョブ",
-      "published": "2026-12-07T23:35:04+00:00",
-      "summary": "Anthropic CEOが暴露した「マフィア的脅迫」— AI安全規制をめぐって投資家が開発元に圧力をかけていた フリーランスジョブ",
-      "id": "8a55059b12511e81",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "リサが教える今日の生成AIニュース（12月8日）｜リサ",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE02S0hMODhPeFVVd3N2UDZvN19PT20tOXl4YnlSYXUtU2taMG5wMkh2d0R2OFEtb0ZscGxJ?oc=5",
-      "source": "Howl.Link",
-      "published": "2026-12-07T23:18:51+00:00",
-      "summary": "リサが教える今日の生成AIニュース（12月8日）｜リサ Howl.Link",
-      "id": "9d816ed41aa4bc48",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "事業承継・M&A補助金でM&Aの専門家費用を抑える！YKフューチャーコンサルティングに仲介・FAまで任せて成約すると、さらに補助金の申請支援料が無料に",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CdTUzak1IdEFfNUZQN3pMWnhVNDFWYUdsc3JZWGRZblNoTFlsYnlNWDIzRXRCZHVpY0tFQ2ZQY3NmVU9veFBwdGxhVmlnZzlUYmEtaWxibjRITWlzOUV6RVdZazNYWlR6NEE?oc=5",
       "source": "PR TIMES",
       "published": "2026-12-07T23:00:02+00:00",
       "summary": "事業承継・M&A補助金でM&Aの専門家費用を抑える！YKフューチャーコンサルティングに仲介・FAまで任せて成約すると、さらに補助金の申請支援料が無料に PR TIMES",
       "id": "1d6839872480de5c",
-      "category": "経済",
-      "topic": "経済・ビジネス",
-      "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "全国12自治体がClaudeの業務活用を検証し、活用成果を報告",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpVnc2Qy00UVRQSzZCSzRQUU9DRmxEVnpITWt6MWgzcjlNdkZpelRCM1YtU28yeFNfWHFRRFpUZEZxNG1jbFczc1pxZXNONGZUSXR6S3ZOMGs5VjZsYzZjVHZUa2x5TkZ0Tnc?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-12-07T22:00:02+00:00",
-      "summary": "全国12自治体がClaudeの業務活用を検証し、活用成果を報告 PR TIMES",
-      "id": "96c6780231057d87",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "日程調整「3時間→1時間」に Anthropic日韓“1人広報”が明かすClaude実践術（1/3 ページ）",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53THdvTzJxa0F2M19jLWxtNDE1eFp4VTJzZTFDZWxWVWdKTXNXZDFYbmlmNXZKbDFHU0xGQzg2Zng2aWhKbGw5cUR0UTFyak9Ga2lUcGJ5VTRXVUZtWk1HTV9oQW9QWDdDc3BKTGhadExkQQ?oc=5",
-      "source": "ITmedia",
-      "published": "2026-12-07T22:00:00+00:00",
-      "summary": "日程調整「3時間→1時間」に Anthropic日韓“1人広報”が明かすClaude実践術（1/3 ページ） ITmedia",
-      "id": "501416b677004688",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "日程調整「3時間→1時間」に Anthropic日韓“1人広報”が明かすClaude実践術 (ITmedia AI＋)",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1nTnVDa2h3Q1VvVjQtWTlMTEJWYndaUGdNMDJTSGxyVkNFalQ0M3pnRTNHbGY5QS0xcGlr?oc=5",
-      "source": "Howl.Link",
-      "published": "2026-12-07T22:00:00+00:00",
-      "summary": "日程調整「3時間→1時間」に Anthropic日韓“1人広報”が明かすClaude実践術 (ITmedia AI＋) Howl.Link",
-      "id": "9f088e0b462f33ca",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "検証2026／消費税・支援金法案 来春施行、なお見通せず",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SeDRTMHVNMTZKUkk5UnA4UDJRdFkydkF3ZGtGT2l2R28xLWc1Sk14N2toZ3gzaHIwem4teXFLMHVJUVhpdVoxVGhDcThlYTIxRlRJczZPWEk?oc=5",
-      "source": "日刊工業新聞",
-      "published": "2026-12-07T20:00:00+00:00",
-      "summary": "検証2026／消費税・支援金法案 来春施行、なお見通せず 日刊工業新聞",
-      "id": "e4ad3cf2b371eb1c",
       "category": "経済",
       "topic": "経済・ビジネス",
       "emoji": "💹",
@@ -319,18 +319,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "桑田佳祐×あいみょん「なごり雪」配信開始 ライブアルバム『九段下フォーク・フェスティバル'25』発売カウントダウン企画",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EYXhkYVlWdS1YS19fc0YxWDBGcDBOTTRUM3V4dVdHb09McW1JMXhHUVpfOGNmYUtvNGNWME9XbjBpUDVaTlVZTFpqSFEtVURQWHc?oc=5",
-      "source": "山陽新聞",
-      "published": "2026-12-07T05:18:31+00:00",
-      "summary": "桑田佳祐×あいみょん「なごり雪」配信開始 ライブアルバム『九段下フォーク・フェスティバル'25』発売カウントダウン企画 山陽新聞",
-      "id": "9808c40ab211e96b",
-      "category": "音楽",
-      "topic": "推しアーティスト",
-      "emoji": "🎵",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "日本経済指標【景気動向指数（速報値）】",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAwT0dvTXlFTUlrRDdlNW9ZYU83X1QtTlpVdDBBM2ozdG5SSjFmZ1QzZ1N2Nm03TUh6XzRhdDNGc3VsaGlnQTNETQ?oc=5",
       "source": "みんかぶ FX/為替",
@@ -352,18 +340,6 @@
       "category": "地域",
       "topic": "地域ニュース 鎌倉",
       "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "タイグエン出身の武道家が、全国スポーツ大会で20個のメダルを獲得した。",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeXNLTmJITlF0X0JPaEx1YW53RGc5OFFVcnFPTHhNcXRCZ2NKeVdSbW91QU1TU3hWVTJVdzlXS3ZITTZLYXlYbU4wOTM3QWRDYUNMbGZQSFprX25RRTd6X3RMU1pjZlB3U3BLY0FhREJVUFB0VWJKalh4RnkyVVdUNWtfdUVkRTJfREQ3d0xHb3NYVVNQbGN6Yi13?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-12-07T03:35:04+00:00",
-      "summary": "タイグエン出身の武道家が、全国スポーツ大会で20個のメダルを獲得した。 Vietnam.vn",
-      "id": "e438edbbcfa49d9c",
-      "category": "武道",
-      "topic": "合気道・武道",
-      "emoji": "🥋",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -523,6 +499,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "桑田佳祐×あいみょん「なごり雪」配信開始 ライブアルバム『九段下フォーク・フェスティバル'25』発売カウントダウン企画",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EYXhkYVlWdS1YS19fc0YxWDBGcDBOTTRUM3V4dVdHb09McW1JMXhHUVpfOGNmYUtvNGNWME9XbjBpUDVaTlVZTFpqSFEtVURQWHc?oc=5",
+      "source": "山陽新聞",
+      "published": "2026-12-06T18:48:43+00:00",
+      "summary": "桑田佳祐×あいみょん「なごり雪」配信開始 ライブアルバム『九段下フォーク・フェスティバル'25』発売カウントダウン企画 山陽新聞",
+      "id": "9808c40ab211e96b",
+      "category": "音楽",
+      "topic": "推しアーティスト",
+      "emoji": "🎵",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "米津玄師、『劇場版 薬屋のひとりごと 亡妃の秘宝』主題歌「春が灯り」配信リリース",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PTm1MQ1lBOGVWSl9PcjU0QTJqVU1XTUdKNXVMWlIyN3BjNGhDSnNrbGFTSVhYWWRzbVZlQmVxS1V6ZDZuYmN5V0RkbFktQU9HaVRMRGdUMW9OYW9VNEJN?oc=5",
       "source": "エンタメOVO",
@@ -580,18 +568,6 @@
       "category": "地域",
       "topic": "地域ニュース 鎌倉",
       "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "【あいみょん セトリ】 10th anniversary LIVE 2026「、、、」(てんてんてん)IN 日本武道館 セットリストまとめ",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ud2VpTXdGTjZ5STBuRlFaSEVrbEtBVFJmVGhRODZ4T1BaY2x1S0dPdzZDNWRuNG5Qdk5SZGRENWEtY05CYk5XVld3?oc=5",
-      "source": "もとりょこblog -",
-      "published": "2026-12-05T09:59:49+00:00",
-      "summary": "【あいみょん セトリ】 10th anniversary LIVE 2026「、、、」(てんてんてん)IN 日本武道館 セットリストまとめ もとりょこblog -",
-      "id": "952c4e11748a5792",
-      "category": "音楽",
-      "topic": "推しアーティスト",
-      "emoji": "🎵",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -799,6 +775,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "【2026.12最新版】神戸の『ライブ情報』を総まとめ！ 「ジーライオンアリーナ神戸」など全3会場 ～あいみょん・矢沢永吉・Vaundy・HYなど",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yOHJTV1dxMks1OVhidnJKWUg3WklKek84eXBkdWRiOHBPVTVOeGhQTUY3YW1Fd1JVVnI0RG8xcC1QaTgxWDBzTHpBa0hyTm96TDQybDRLRnN0OVlmV2c?oc=5",
+      "source": "神戸ジャーナル",
+      "published": "2026-12-02T09:10:27+00:00",
+      "summary": "【2026.12最新版】神戸の『ライブ情報』を総まとめ！ 「ジーライオンアリーナ神戸」など全3会場 ～あいみょん・矢沢永吉・Vaundy・HYなど 神戸ジャーナル",
+      "id": "f33dadff3e08f9a9",
+      "category": "音楽",
+      "topic": "推しアーティスト",
+      "emoji": "🎵",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "【茅ヶ崎市】エメロード商店街に「フィル・パーク湘南茅ヶ崎」完成、駅北口徒歩5分の商業テナントビル",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SNXgxd3F6eE8xay02SjN1b1c1U1JnTVA5MjhzOXJZMEFZa21qb3FTLU5JOS1IeDlDQXRiNThRc29ieDFZTVBldDlSTXdtRGE5Vmp6YzhEanJtM1ZyY3p3M1FKaE1LN25nY1E?oc=5",
       "source": "湘南人",
@@ -817,6 +805,18 @@
       "published": "2026-12-02T00:45:30+00:00",
       "summary": "第10回全国スポーツ大会：ダナン武道チームが大成功を収める。 Vietnam.vn",
       "id": "83a6c9adcbbe67f5",
+      "category": "武道",
+      "topic": "合気道・武道",
+      "emoji": "🥋",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "忍者コスプレで当日参加OK！「くの一武道大会 丹波 福知山の段」",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rLXFlQzVlRVVyZFhfTlBDenk4NlVES0lWWjRjRS0weUFWQUtPQnNISUFwOGI1SUZiejNabWVBQndlUHhwZTlhZHZUNWRGVnJkUUw1ZNIBWkFVX3lxTFBLeHVUVnF6dXJiVzlOaXg0RDZXTkc3WGVacm9QS0pCZ1E2N3Frc0IyRE9qcW9jMEg0V0FnVW53cmRfWFpmVTdOLThNbHhxcnBTVDluNG5CQm40QQ?oc=5",
+      "source": "ウォーカープラス",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "忍者コスプレで当日参加OK！「くの一武道大会 丹波 福知山の段」 ウォーカープラス",
+      "id": "1638e8084470e732",
       "category": "武道",
       "topic": "合気道・武道",
       "emoji": "🥋",
@@ -871,18 +871,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "INIチケット2026｜一般発売はまだ買える？公式トレード・倍率・取り方",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBJbEFQTHY3aDEySWsydVRQaTdJWjRRZHBtRzFYMGhkWWhGV21PVldfNXhGOGZPRGoyM3NKTXk2LVVkRlNFQU1Z?oc=5",
-      "source": "LIGNEA",
-      "published": "2026-11-30T09:57:44+00:00",
-      "summary": "INIチケット2026｜一般発売はまだ買える？公式トレード・倍率・取り方 LIGNEA",
-      "id": "071ebca6a7ccace1",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "松山千春のライブ倍率・当落2026｜秋ツアーのチケットの取り方・先行・一般発売",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01QW5EOGZETDZGNENSYXRBMm13RlduV090Si1PYVdWY2VIUk5jZExobl9EVXNCTlJPZ0ljQjlkWkl4OXg1R2kxSDVUbGFxNUlkUlVGdXNFeEg?oc=5",
       "source": "LIGNEA",
@@ -928,6 +916,18 @@
       "category": "地域",
       "topic": "地域ニュース 品川",
       "emoji": "📍",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "『朝井リョウ・加藤千恵 信頼できない語り手』初の番組イベント開催決",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HdkxWOU9HMWtEckhPVko0VVpKQjVOWVBnRDdGbnk0Z3JLWVpkSEVTQUI0QnhHeW52WmNhdWppZUY2ZGhKS3Nva3Q3WFVvTjjSAV9BVV95cUxNeUd1M1NNV01UbkxhdWFJMnZ1NzJTb1RiRXFHazN0QUdYZG5raWZocGxBcGZPM2ZRQW5YeE5kNzFqSmt5RmhqRUppblhKWWRQcm96NEcydU5aUVBzdTFOWQ?oc=5",
+      "source": "ニッポン放送企画書サイト",
+      "published": "2026-11-30T07:19:39+00:00",
+      "summary": "『朝井リョウ・加藤千恵 信頼できない語り手』初の番組イベント開催決 ニッポン放送企画書サイト",
+      "id": "9e206cb8855efaf7",
+      "category": "音楽",
+      "topic": "ライブ・コンサート全般",
+      "emoji": "🎤",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -980,10 +980,10 @@
     },
     {
       "title": "品川区、「しながわボウル」提供店舗拡大",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pQVhXbFBPb2k5dUhSMmgydnlYZ1M5cGJHNzY4aUtQMmlSeXBjM3Q0YWRCd0pxTWpqNjJaS0lFTmtodU9sNEdVZ09aaXdxV05UWmdrRVI4LVFYUUNUbDllM0pScF8xTzBBeUhwVEtXVXlVUQ?oc=5",
-      "source": "Infoseek",
-      "published": "2026-11-27T01:00:00+00:00",
-      "summary": "品川区、「しながわボウル」提供店舗拡大 Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4bjVYbkIyRWZfeHk5N1lReWlxdTdtTHcyQlQ3eWwyZ1UyNW9zWHFvTTFjeVZ3YmptVTZOcHFIOE93WjlDUHlaN0N3MTdJZzBlN2NBSnN0NERSR3NZcUt4Tnd6cVpTRjBhYml3bGxKQXBLUXd0cmt4OEo1Zw?oc=5",
+      "source": "産経ニュース",
+      "published": "2026-11-27T08:00:00+00:00",
+      "summary": "品川区、「しながわボウル」提供店舗拡大 産経ニュース",
       "id": "0526368727fdd3d0",
       "category": "地域",
       "topic": "地域ニュース 品川",
@@ -1013,19 +1013,7 @@
       "topic": "地域ニュース 品川",
       "emoji": "📍",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "阪神、上林を獲得 プロ野球",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qOHR4cmxmNUVmclVFSkJid3pHSWtWb2xDR2E3TWYtWkRWd0NmRjVyemhNRDQyampvNGI4RUdMSkY0MXV4R3pIMm5rYW1VQVU1RTVV?oc=5",
-      "source": "湘南経済新聞",
-      "published": "2026-11-24T02:49:49+00:00",
-      "summary": "阪神、上林を獲得 プロ野球 湘南経済新聞",
-      "id": "659ae674f46c0ceb",
-      "category": "不動産",
-      "topic": "道場物件（鎌倉・湘南）",
-      "emoji": "🏠",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     }
   ],
-  "count": 80
+  "count": 79
 }
