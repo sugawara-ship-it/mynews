@@ -1,6 +1,6 @@
 {
   "app_title": "MyNews",
-  "generated_at": "2026-12-09T01:34:59.169803+00:00",
+  "generated_at": "2026-12-09T06:05:47.462485+00:00",
   "categories": [
     "音楽",
     "不動産",
@@ -32,13 +32,13 @@
       "name": "道場物件（鎌倉・湘南）",
       "category": "不動産",
       "emoji": "🏠",
-      "count": 3
+      "count": 4
     },
     {
       "name": "地域ニュース 品川",
       "category": "地域",
       "emoji": "📍",
-      "count": 10
+      "count": 7
     },
     {
       "name": "地域ニュース 鎌倉",
@@ -67,63 +67,207 @@
   ],
   "items": [
     {
-      "title": "Anthropic、Claudeを使った「暗号解読手法の開発」を禁止",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DZGtRbGtFQ1FWMFZUYzdsN3VyRVhJeUZPQUFLMGs5a3dGU2xuZ29JREhUVkV4ZTVWNDZLZUZmWHRZOU12ZC1tNG1uWVM5WS1UZ3c?oc=5",
-      "source": "CNET Japan",
-      "published": "2026-12-09T00:28:00+00:00",
-      "summary": "Anthropic、Claudeを使った「暗号解読手法の開発」を禁止 CNET Japan",
-      "id": "f896dfa6334f0470",
+      "title": "Anthropic、新たなサイバーセキュリティ対策としてClaudeの暗号解読利用を禁止",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE91NUFFMTktdGZ2cFF1YVo0azkwYXdzQ284RW5NRHNKQmRaR0xkVzdTc29ER2M3bnBHQlJfWk9Yc2xlSlE?oc=5",
+      "source": "NEXTMONEY",
+      "published": "2026-12-09T06:02:33+00:00",
+      "summary": "Anthropic、新たなサイバーセキュリティ対策としてClaudeの暗号解読利用を禁止 NEXTMONEY",
+      "id": "c21d0d7c7f5ae3f3",
       "category": "テック",
       "topic": "テクノロジー・AI",
       "emoji": "🤖",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "【12/10_WEB】第12回：EC事業者のためのAI活用勉強会｜今話題のAIエージェント「Claude Duet」徹底解説！EC業務...",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1Mm00bm9tM0V3alIzcHNodnpFY21wQlRxVlVjSTNJSWVrVUFhTThwMGphMU1WclNFTEEwMFVvc0loQWtoSFZKc0RqTEV1cld5VEtNTTR3?oc=5",
-      "source": "通販通信ECMO",
-      "published": "2026-12-08T23:41:35+00:00",
-      "summary": "【12/10_WEB】第12回：EC事業者のためのAI活用勉強会｜今話題のAIエージェント「Claude Duet」徹底解説！EC業務... 通販通信ECMO",
-      "id": "d5e39ca3b01a437c",
+      "title": "【ChatGPTやClaude等と口座を連携】AIに株の注文を頼んでも、最後は自分で決める？会話で作ってアプリで確かめる新しい流れ",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RQ2xUa1A1WENCT09saVpoYzRrOXpaTUlCMDNCcGNUTU9naWJpT2JJRVNFQTJLeTFtUy1SMXVhTEZOZHZYWnM3MTViQlY?oc=5",
+      "source": "DXマガジン",
+      "published": "2026-12-09T05:37:30+00:00",
+      "summary": "【ChatGPTやClaude等と口座を連携】AIに株の注文を頼んでも、最後は自分で決める？会話で作ってアプリで確かめる新しい流れ DXマガジン",
+      "id": "46546b33491f90fa",
       "category": "テック",
       "topic": "テクノロジー・AI",
       "emoji": "🤖",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "INDUSTRIAL-X、Anthropicの「Cyber Verification Program」で Defense Access の承認を取得",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JRzJPb2xabEZld1NkOFc3bWh1U2lCTVBLN1Zxalo4bTBwZC1EMnRxUjI3aWZqb1Zpb0hDMzJKcWdRbzZyRkc0dGdnZm16aV84ZHBwek5XRHNvMDBVSUxzMW90WGRRbmtoNXc?oc=5",
+      "title": "アンソロピック、Claudeにおける暗号解読利用を禁止（Impress Watch）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMSUxmM2V6WjluM002aEkzSkg1S3d1ellCSmpDbXdHbTR3Q0FJdFFPTV9aQjNQaTRtbVVLa3NsTjFIeDd3Q0ZGV3dIaHZtT2JESDRvSzBpX1p2R1F4ckdtVW1GdUxXaUNDRHdQS2pBX3FucEkwNm9jeHhVWUtEQ28?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-09T05:00:00+00:00",
+      "summary": "アンソロピック、Claudeにおける暗号解読利用を禁止（Impress Watch） Yahoo!ニュース",
+      "id": "bb55e3c47d2f1033",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "プレスリリース：生成AIに「M&A仲介会社のおすすめは？」を144回質問、言及率50%超は7社［2026年11月調査］（PR TIMES）",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jUmtKTnRVUXJaa1FZcGV2czFWWXB1bzAyVHFXNTR5blpMMWJIdDFrN3AwWjRLTHFpZUFMYnNvR09GbW1xNHcwMFBXUzNIYU9XNDVIaktmUjd3WDIyZzZhanpSRHFSdndw?oc=5",
+      "source": "毎日新聞",
+      "published": "2026-12-09T04:53:59+00:00",
+      "summary": "プレスリリース：生成AIに「M&A仲介会社のおすすめは？」を144回質問、言及率50%超は7社［2026年11月調査］（PR TIMES） 毎日新聞",
+      "id": "f2b26c350c3806ba",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "役所広司「自分に『近い役』は一つもない」黒沢清監督とトークイベント／12月13日まで鎌倉で特別展「LIVING IN CINEMA 俳優 役所広司」開催中",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DUy1FR3FCbXpsME5wbDV1YTNMOEhLRmlOWTVJRF9XVmhwUDNrTFl6bEN6Mm1sYjJtc2dTUHFHeU5tSEw1TmpqYXhyWHB6NTlJTEVYMHhFMFBTMHRPSGxIb2txajI?oc=5",
+      "source": "中日新聞Web",
+      "published": "2026-12-09T04:30:03+00:00",
+      "summary": "役所広司「自分に『近い役』は一つもない」黒沢清監督とトークイベント／12月13日まで鎌倉で特別展「LIVING IN CINEMA 俳優 役所広司」開催中 中日新聞Web",
+      "id": "acc661add7e782ac",
+      "category": "地域",
+      "topic": "地域ニュース 鎌倉",
+      "emoji": "📍",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Anthropic、Claudeによる暗号解読手法の開発を禁止 主要3モデルで安全対策を強化",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UVUZNRENfOURFY3JZRUxrYVByc09UUEtFR3g4TEI2X2ZvRmFNTTM1NjIxMHo0S1R4NGhYS05faGwxRkVCN1BkZ3IzWkhKOEdCeWVydGtmVDA4Ukdwd0x5QUVXUDd6d2JHOXNz?oc=5",
+      "source": "NOVAIST",
+      "published": "2026-12-09T04:27:56+00:00",
+      "summary": "Anthropic、Claudeによる暗号解読手法の開発を禁止 主要3モデルで安全対策を強化 NOVAIST",
+      "id": "ab16cb4dd80d0a9c",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "アンソロピックのClaude 広く使われる暗号の解読に利用不可に",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPal9LVFUxUThWRXJ1eHhQMUpzMlJ5NjVOQjl1SDNhUVVkdi1CUExmR0FCOXlBYUxrTTZYU1gyam52ZTN4YVNyY1dQblQ1a2xzclJVZHFfaEJmSDRiTGE5Vk9HLWF2Y0RheXFDTl9PeTJISE9DZHpvRV9jZzEwV09ZTGpIb0U4Q3VnNE9jbi1Rdkh4Yk9MYzF5NTFJY29uaDJjbVBfQXdPV3BwZjZVa2ZkUWFxX2RWeTQ?oc=5",
+      "source": "CoinDesk",
+      "published": "2026-12-09T04:25:00+00:00",
+      "summary": "アンソロピックのClaude 広く使われる暗号の解読に利用不可に CoinDesk",
+      "id": "673e272b8ceef716",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Claude、暗号技術を解読を禁止するよう利用規約を改定",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzM1Z0NzN4WnZ5ckx0UjBPcVZwTUtzREVwZENzWlFJTWdHQWVhSWdad3N6Sk9OOWg2YlNlVHZrSUllSDktN3M5T2Yyem9yM1hMb1JjVjhmTXF1aDNHOEQ5TTM3RQ?oc=5",
+      "source": "株式会社インプレス",
+      "published": "2026-12-09T04:20:20+00:00",
+      "summary": "Claude、暗号技術を解読を禁止するよう利用規約を改定 株式会社インプレス",
+      "id": "56062c06c9518138",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Anthropic、「Claude」で暗号を破る研究を禁止 - AIの数学的能力向上に対応",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aQUxFSWp0V1FVTHdOYWdqSnZNd0dRSmtuZGVJNDJ6LTlPYlFFYVY1RklkR3hBbTVFRTNVQ2RBd2hKbnhLdUtSQjJxclBNNTZCRWxjMFlBc0h5akFWYk9JZ2hHZ1hldlJB?oc=5",
+      "source": "マイナビニュース",
+      "published": "2026-12-09T04:18:07+00:00",
+      "summary": "Anthropic、「Claude」で暗号を破る研究を禁止 - AIの数学的能力向上に対応 マイナビニュース",
+      "id": "3a465d5050ca505d",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "「ギガワタス」がAI連携（MCP）に対応！ Claude・ChatGPTから最大300GBのファイルを送信可能",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Sb3pIY1YyU1F5eWtMaUtrYXZVOTRnT1RubWZ3NkRLSk5OeHBGVWpSUmtsUGdmNUo2SGJ2VXRqd0pIQnZ6SmNuM1dsNVZ0QjlSaFBhNE5Na3hreHU4dG9BeDZybEtjTy1wQVE?oc=5",
+      "source": "AppBank",
+      "published": "2026-12-09T04:09:05+00:00",
+      "summary": "「ギガワタス」がAI連携（MCP）に対応！ Claude・ChatGPTから最大300GBのファイルを送信可能 AppBank",
+      "id": "2ad0f8000ffd351b",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Final Aim、特許庁へクリエイティブ・デザインにおける生成AI活用時の知財リスク最小化における勉強会を開催（PR TIMES）",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44bW53ZzE4Q3ItT0ttX0RsS05QXzMycUlEUlBVYWVMZUdVZUplTHFtRVlKQ0gzTVllZUN1ZEFxVDQ1T2xLNG84MGwyVUZSaWI1R0dtbThnS01TVFBpM3NsTUJySUZTaWRR?oc=5",
+      "source": "毎日新聞",
+      "published": "2026-12-09T03:53:15+00:00",
+      "summary": "Final Aim、特許庁へクリエイティブ・デザインにおける生成AI活用時の知財リスク最小化における勉強会を開催（PR TIMES） 毎日新聞",
+      "id": "b155ceaa128636fc",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Nano Banana 3活用！Gemini Notebook新機能「Comic（コミック）」",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qUHpLdXk0X0gwTUhuTGZGQVhEcS1LbEZtS1A5WmtUVTZUSFg1cHo3aU5ZQ1VieF90MzQ5VGZiMmtPZ2F0ajhmU3ZKN3p5VG5pT2FLSklrTmZlNVlfcUJEaVZfSC1NRnc?oc=5",
+      "source": "Jetstream",
+      "published": "2026-12-09T03:42:43+00:00",
+      "summary": "Nano Banana 3活用！Gemini Notebook新機能「Comic（コミック）」 Jetstream",
+      "id": "daa2318e9129028f",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Anthropic（アンソロピック）がClaudeの規約を改定、耐量子暗号を含む暗号の解読手法の開発を禁止",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kbkstMXJfSU9yWmttaUJ0MUlVQ1pvZlRTanNabTRHNlZhXzVPZm41SmxVcEdCcl9yR2RPY0U5UVJYVnJhWjNqUHU5cl92dWtVZW5jTW1wWjZyX2RWbnFpVExMcjlGYy12Sk54bHlNZFFvQTlvY2E1anJPYw?oc=5",
+      "source": "Iolite（アイオライト）",
+      "published": "2026-12-09T03:34:50+00:00",
+      "summary": "Anthropic（アンソロピック）がClaudeの規約を改定、耐量子暗号を含む暗号の解読手法の開発を禁止 Iolite（アイオライト）",
+      "id": "3eee5e6371d2e918",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "米津玄師のライブツアーに着物で参戦！　グッズを活用した驚きの姿に「すごい」「素敵すぎます！」（1/2） | 女性 ねとらぼ",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZR1JwWFFpUE0zcy1SMjUtWFdwRFp1SjBRMGROOVJwRHhONmFkSlM3Zi1DVF9qQ05BNnphSm1aN0FLczY5UTR0dk1yRmxteWlMZURrbEVDNXhJVElqMXfSAWNBVV95cUxQZnpMcy1KdkxMN0NoVjhCRElfSTBOS3dKWG5GeFJvQTdfd0lSR0JhdkxhRkUtM0ZidUdzTjBlVENRYVZaQUVaZ1kxLTBkLThKa2h1UTJad1A0MTNlSkVTMXVCYW8?oc=5",
+      "source": "ねとらぼ",
+      "published": "2026-12-09T03:30:00+00:00",
+      "summary": "米津玄師のライブツアーに着物で参戦！ グッズを活用した驚きの姿に「すごい」「素敵すぎます！」（1/2） | 女性 ねとらぼ ねとらぼ",
+      "id": "0fcd2bae018cf682",
+      "category": "音楽",
+      "topic": "推しアーティスト",
+      "emoji": "🎵",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "【米津玄師 セトリ】2026 TOUR GHOST全公演セットリストまとめ",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9RRkRBaVhUWElpQVEtRXRwYkxUM28zdEYxbWxMV2JyY29ZVVcxRlRuTXFpOV81RnBSVE9wUTNocjdHbU9CUlBOdEd3?oc=5",
+      "source": "もとりょこblog -",
+      "published": "2026-12-09T02:23:57+00:00",
+      "summary": "【米津玄師 セトリ】2026 TOUR GHOST全公演セットリストまとめ もとりょこblog -",
+      "id": "9d4154d6f40ccc80",
+      "category": "音楽",
+      "topic": "推しアーティスト",
+      "emoji": "🎵",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "鎌倉商工会議所の令和8年度優良小売店舗表彰で印章専門店「鎌倉はんこ」が会頭賞を受賞｜Infoseekニュース",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLWVBZNF9GaUtTYnJMeUpkaVBpeHJEN3gtdGRhcXVyQUVFY3FWb3Juak8tZW95TFJiM1JkdEhKUGo1WnNGMG4wMUhIY011TjI5ZFJDdENndzhORHVjSnRfcQ?oc=5",
+      "source": "Infoseek",
+      "published": "2026-12-09T01:30:00+00:00",
+      "summary": "鎌倉商工会議所の令和8年度優良小売店舗表彰で印章専門店「鎌倉はんこ」が会頭賞を受賞｜Infoseekニュース Infoseek",
+      "id": "c2f64baef777d16b",
+      "category": "地域",
+      "topic": "地域ニュース 鎌倉",
+      "emoji": "📍",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "補助金の制度解説・公募情報・採択事例をまとめて掲載！YKフューチャーコンサルティングが補助金ポータルサイト「補助金情報センター」を開設",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5URm1pVE93aG9LTWwyekNyRmNCTk5pYk5wQWVFZXNFVVppd0hqMlhaOUo4ekpKa2VXd3VFQlJheGx1ZEM2Y2hlcnBhWDhIc1NLU2xZeFhNMVBNTVFkWGkxUTNic2U2eTBWLVE?oc=5",
       "source": "PR TIMES",
-      "published": "2026-12-08T23:30:01+00:00",
-      "summary": "INDUSTRIAL-X、Anthropicの「Cyber Verification Program」で Defense Access の承認を取得 PR TIMES",
-      "id": "0a92532f3b56620b",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "トロント大学の博士課程学生、ClaudeへのプロンプトでNASAのアーカイブから準惑星候補を発見か",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OakVKbThhOTgzSjV4Skg3endjTTE5VlNFajdGUlpVUWJwcWVsM2x1M1Fpal9LUzRPeVFkMW9zTXVBeWhnazE4N0xmYlVQa0ZYdEYtajk0ZGp6ZUxxeElRTlZwTjc1Z1B6MFpkNG1FQ281ZUVD?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-12-08T23:05:00+00:00",
-      "summary": "トロント大学の博士課程学生、ClaudeへのプロンプトでNASAのアーカイブから準惑星候補を発見か BigGo ファイナンス",
-      "id": "053274d6a290bb6f",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "アンソロピック、Claude使った暗号解読手法の開発禁止－AI悪用に対応",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ENHZJZm55eUR1U3ZYT1BSVXNWWEZzZG5RMEtBSy0tOHV6SDZrWEhHR0hyX0QxLUNYeTNwRXR4b2xXSElwT3lPSW5yRzlwZWNEZmZxbjN1MHFDWmlJTXE4SjBJUFN1M3JEcm1OT3BxSm9lUFI1?oc=5",
-      "source": "TBS NEWS DIG",
-      "published": "2026-12-08T23:01:00+00:00",
-      "summary": "アンソロピック、Claude使った暗号解読手法の開発禁止－AI悪用に対応 TBS NEWS DIG",
-      "id": "44b391ac16928a8d",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
+      "published": "2026-12-08T23:00:02+00:00",
+      "summary": "補助金の制度解説・公募情報・採択事例をまとめて掲載！YKフューチャーコンサルティングが補助金ポータルサイト「補助金情報センター」を開設 PR TIMES",
+      "id": "dbf4f8cc0c26664d",
+      "category": "経済",
+      "topic": "経済・ビジネス",
+      "emoji": "💹",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -139,42 +283,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "ChatGPTやClaudeがApple HomeViewで使えるように（iOS 27.3コードから判明）",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMZzM4NllYV1RlVGh5XzJYRW9tdXowbnpfMWVfQmRtS25sTW1pWHBSWWU5Tm1OWGc0QlBHR1NEZkNKNmE5VEdtRml1TFpnM0x3Y1dyOGRVd29VY2p2R19VUW4wSlZ5YlMxMnEzcjU5bFBueEIwWjhpUXUyWnQ?oc=5",
-      "source": "セレクトラ",
-      "published": "2026-12-08T22:45:00+00:00",
-      "summary": "ChatGPTやClaudeがApple HomeViewで使えるように（iOS 27.3コードから判明） セレクトラ",
-      "id": "e0016bcfbeb28299",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "Anthropic、「Claude」での暗号解読を禁止",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xX3BfcHRaYnNoS196V3N4WWJGZVJJZTJNZ2IxNFhLY08xVWZGMGo5VXkyMkZzRFV5MWRUeENWS0hnN0NoN3E0eTlrY094aDBGdWZweW4yR1dzNXZNNW85LWY4OVRKRkNsQ1E?oc=5",
-      "source": "ITmedia",
-      "published": "2026-12-08T22:32:55+00:00",
-      "summary": "Anthropic、「Claude」での暗号解読を禁止 ITmedia",
-      "id": "86a8d073e085ae30",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "Anthropic、クラウドによる暗号解読支援を禁止",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtUGlTdVRvWFExSDFkZnhfNkxVRFVFbHBXM1dENHRWXzl1cHl1Mm9JUEtBMEh0Qmt2RGx4bkNWQkpEeDV5SkhVNnFZNENfa1N3Z3dLV1M0Y2c3UEoxZEF0RW42aGVMU25ZTi0wU3NuM2tTZ0FJNGdN?oc=5",
-      "source": "BeInCrypto",
-      "published": "2026-12-08T22:30:57+00:00",
-      "summary": "Anthropic、クラウドによる暗号解読支援を禁止 BeInCrypto",
-      "id": "f12404339bec36a7",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "70歳俳優 進化続ける 役所広司×黒沢清監督 対談 鎌倉市川喜多映画記念館で特別展",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12UXE4Rmxrb0VKRTZnTjJWbGx6SzFDTERUOVlKS0pENjd5MURBUWg1ZkJ1a3MtWjdkU0xPNGliNWFBdXFRejJtNy1nSXg3b2p4WjQ4?oc=5",
       "source": "東京新聞",
@@ -184,54 +292,6 @@
       "category": "地域",
       "topic": "地域ニュース 鎌倉",
       "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "暗号の弱点を自ら見つけた3日後、Anthropicが同じ研究をClaudeで禁止に",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1QbWVDQWRvQ1U1VjlITXdHRjIwQUZlWDBUSC1GcUpBemViWmVaQVhWRF9zbEh3bU5qSXQ5Z3k1anZzdw?oc=5",
-      "source": "shiritomo",
-      "published": "2026-12-08T22:19:45+00:00",
-      "summary": "暗号の弱点を自ら見つけた3日後、Anthropicが同じ研究をClaudeで禁止に shiritomo",
-      "id": "ce0b8a57afd5a2f8",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "【先進事例】メガバンクはなぜClaudeを選ぶ？金融AIの成否を分ける「業務再設計」の鍵 ｜FinTech Journal",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PMnBXbmc2VjJNelFBS0RLOGM5NEZ3RGtydTVNZ2QyWThvbUtDT2hJZDloRXlsV3RLRVdCampseHRKR1VwQTN3Q1V2TVlEWWJLd2Z3?oc=5",
-      "source": "ビジネス+IT",
-      "published": "2026-12-08T22:00:00+00:00",
-      "summary": "【先進事例】メガバンクはなぜClaudeを選ぶ？金融AIの成否を分ける「業務再設計」の鍵 ｜FinTech Journal ビジネス+IT",
-      "id": "b5c3b1d2014266a1",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "fal、Claude搭載のクリエイティブエージェントをClaude Marketplaceで提供",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcGxJTS1UZTF0ZXpxZHk5RTlXdlN4b25PTm5HSXdzZ0J2MUQwLWdKSmx4TjdwWmhLUW1TZzRXaTBmSVpfa2w4N3pSRlp1eE51QmZtXzBteC1TYmxMd3VVazNvbDZRQlZHcVFnbkRZaVFyNmxIY0M0MUZkYnRQbTZ0eklOLTZhSTIxOUxoTGJXbHU?oc=5",
-      "source": "Unite.AI",
-      "published": "2026-12-08T21:39:06+00:00",
-      "summary": "fal、Claude搭載のクリエイティブエージェントをClaude Marketplaceで提供 Unite.AI",
-      "id": "4bafb858c8688a8e",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "「AnthropicとOpenAIにとって最大の逆風はオープンソースだ」とジェイソン・カラカニス氏が語る。その旗手はNvidiaを走らせる",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMy1jNU9Sd3hvNlFxQUhrTThfSG8zelNYemJzeXI5Sk1HT0RULTVTRjY3VzVQNU5iOGJYQ0drR3czVlJQWEJTN0lNdVl1YlN6cUVobVJxZ2lxMTNJSFFEOTgtS0xaSFpHT0FtZVhnRC12SW5PREwyTW5CX2NTSm9vRHJKM0ViSXlMNEJGMmNyV2NtQ3lJMU1vRm9fMVlMSnhrZVpieW5QbUVYRkpSaERrckxad1ZmZ0lRRWdxc05ZanlpQ0JYenItYWpIV0N6X0dVUS1UTg?oc=5",
-      "source": "TIKR.com",
-      "published": "2026-12-08T21:11:20+00:00",
-      "summary": "「AnthropicとOpenAIにとって最大の逆風はオープンソースだ」とジェイソン・カラカニス氏が語る。その旗手はNvidiaを走らせる TIKR.com",
-      "id": "62135036df7dacae",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -256,6 +316,18 @@
       "category": "音楽",
       "topic": "ライブ・コンサート全般",
       "emoji": "🎤",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "画像2 / 3＞絶景×音楽×ウイスキーで特別な夏を。鎌倉・材木座海岸で「ジョニーウォーカー」主催の音楽イベントが開催",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95NkpMa1VWYURpOEJfWWxkVGktcUdyTGpmUjhWNDZocTctS3ZMOUlMS2xFVUljQXhTYklIc0s4NTNZcy1SUUJCQjZRYUpMS1BBSzZSSEhnSHY5VjVHbG94ZTZqTXR2eU1teW16VWJ3?oc=5",
+      "source": "ウォーカープラス",
+      "published": "2026-12-08T13:56:39+00:00",
+      "summary": "画像2 / 3＞絶景×音楽×ウイスキーで特別な夏を。鎌倉・材木座海岸で「ジョニーウォーカー」主催の音楽イベントが開催 ウォーカープラス",
+      "id": "e2e0502bff87dda6",
+      "category": "地域",
+      "topic": "地域ニュース 鎌倉",
+      "emoji": "📍",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -307,6 +379,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "米津玄師のライブ倍率・チケットの取り方｜2026-2027ライブスケジュールと申込日程",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5WaGRueklPSDA5TGJwVkxKaE1POWU1dFhKa2dZdDlUVDdMYlpRMWk2cFh3NlNwbXlLYVlPU2lYdnhIVkFSNTRxblRn?oc=5",
+      "source": "もとりょこblog -",
+      "published": "2026-12-08T10:00:35+00:00",
+      "summary": "米津玄師のライブ倍率・チケットの取り方｜2026-2027ライブスケジュールと申込日程 もとりょこblog -",
+      "id": "95ee703f6b23af89",
+      "category": "音楽",
+      "topic": "推しアーティスト",
+      "emoji": "🎵",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "【鎌倉市】鎌倉プリンスホテルで冬のハーフブッフェランチを12月26日から開催",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXSnloZmtrUThjX1k0b1FnbXJoSllLOWt5VGhMZVoyb1o4UG1Yd2M5cmRNSXlqQWlZRllrTzM0dkpKb0tQZWQwdTM1TDlKSDREOGdCVEVkRlZ1TnJJRl9Ocmo3emVxMFRwbl82dVlxUlk?oc=5",
       "source": "湘南人",
@@ -355,18 +439,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "激戦を勝ち抜き、悲願の関東リーグ昇格が決定！来季から新たなステージへ",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rTWpNQUFIQUZ1SnEwYXFjZ0pwYnJVNmtIWFFNQ25ieEVZSmJGSnhSem1Ubl9maVlrSktzb245S29zMVZDMVhlTmtpeGlHNTFCdXZ2QURFWi14cnRZTVpOU2lzdnptazhXZWc?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-12-08T07:09:44+00:00",
-      "summary": "激戦を勝ち抜き、悲願の関東リーグ昇格が決定！来季から新たなステージへ PR TIMES",
-      "id": "f6b7c2b264183cdc",
-      "category": "地域",
-      "topic": "地域ニュース 鎌倉",
-      "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "11月の街角景気、2カ月連続で悪化 判断を下方修正",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrdmFMMFhXU0I0T3RidFdBNTZZZ1NaUGZDY19vUER5NEFfRERTTUVhbXJjQTVwTHI0dnRQLUFLS0hSNzFzYkNkOFl0UVdnUXVJcnNYSDZJYzVacnVmQ0R6VFlCdzdUNXo1U3BEOQ?oc=5",
       "source": "日本経済新聞",
@@ -391,48 +463,12 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "【開催報告】子どもたちに音楽を届けるプロジェクト｜東京都世田谷区",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rVTdPRFZiVkJMZkZTbU54d2NFcWQ2TFdQQ3R5TXZ3ZGVwQjhHaFljRVNKT3c4dUU0VVA5T0pEcy1WUDdNNHVXTDk2QmV5b0hBRm1DdHdHS08tNHA2V1hlc1VEQUtSNW5BOEE?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-12-08T06:52:20+00:00",
-      "summary": "【開催報告】子どもたちに音楽を届けるプロジェクト｜東京都世田谷区 PR TIMES",
-      "id": "3ef7f70bc75247be",
-      "category": "経済",
-      "topic": "経済・ビジネス",
-      "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "正念場のREIT、指数6年半ぶり安値 賃料上昇打ち消す金利高",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMbXdOUTdsczl1dlNmT0h6MVJ0a1RvdHhQX1FlNVRVWDhqMk96d2tRSmFORWd4dllSM3Y5aWVMMnVBLW1EM3pkcng1RDVPYmV1cnBqcGJhWUlXUl9mSE56TGRHSUppaEJxWG9nNQ?oc=5",
       "source": "日本経済新聞",
       "published": "2026-12-08T06:34:23+00:00",
       "summary": "正念場のREIT、指数6年半ぶり安値 賃料上昇打ち消す金利高 日本経済新聞",
       "id": "10e9b0416c16c0b7",
-      "category": "経済",
-      "topic": "経済・ビジネス",
-      "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "ジュニア STAR to FESTIVAL 2026 セットリストまとめ",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1DbGc4a1VxdEItaEp4MElCQ291NEprWEJONUVGM2FGd1NVT09TNkpCcnJKTldqMEFTcFk2WmxVaXZhNXNBTG1BaHZB?oc=5",
-      "source": "もとりょこblog -",
-      "published": "2026-12-08T05:51:34+00:00",
-      "summary": "ジュニア STAR to FESTIVAL 2026 セットリストまとめ もとりょこblog -",
-      "id": "7afb3432de1506fb",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "中小企業の経営支援会社が自社のために作ったAI秘書付き業務管理システム「まるごとAIナビ」を提供開始。第1期先行導入パ",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HUXZaek96ODFUdmVodVY4bzN2YnhBaUpLU0o0NEIwd1ZMMWFoUkdFM1p3Y196d1d4SXlPb281V0hJUnJ0ZEFPZ1hXaWYwVVdSZklkc2xOWmhtbUdxY2o5SXJPbmx4VVRH?oc=5",
-      "source": "ニコニコニュース",
-      "published": "2026-12-08T05:00:39+00:00",
-      "summary": "中小企業の経営支援会社が自社のために作ったAI秘書付き業務管理システム「まるごとAIナビ」を提供開始。第1期先行導入パ ニコニコニュース",
-      "id": "d5d5853b3c43921d",
       "category": "経済",
       "topic": "経済・ビジネス",
       "emoji": "💹",
@@ -463,27 +499,15 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "目黒川沿いで「目黒川みんなのイルミネーション2026」",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4bnlSZG93anRic3hCUU1oOGdNUDlDQWZKRERPQ1ZLS2g2VERDN3JxMVgzRzhZVkkyWVNBbW9HVjdWQ3ljY1dET2RRdkM1Umk2Smw0NS1pb3RZSFlXRm0yV3JBdHl3UDh1?oc=5",
-      "source": "ニコニコニュース",
-      "published": "2026-12-08T03:21:24+00:00",
-      "summary": "目黒川沿いで「目黒川みんなのイルミネーション2026」 ニコニコニュース",
-      "id": "15be6b2b2d11b310",
+      "title": "鎌倉市プール更衣室毎年建て替え 訴訟「市長に9421万円請求を」（朝日新聞）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LMUpacnJZck9RT0JpY3Z6RDlIZW1SOGs5SGlxUHMzS2xvYk9SbEVSTWhMaGdLR3NOYkhRNmRWSmFJLTd6bmw1eGVWa2M0MkN5eEhESUF5Z0dYMXJ2OV82bGxKaEZrZ1A2TTcwQl9ybkxBcWNfQjZiWVJqWDRaVzQ?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-08T02:15:00+00:00",
+      "summary": "鎌倉市プール更衣室毎年建て替え 訴訟「市長に9421万円請求を」（朝日新聞） Yahoo!ニュース",
+      "id": "6feb1dee6d09af9c",
       "category": "地域",
-      "topic": "地域ニュース 品川",
+      "topic": "地域ニュース 鎌倉",
       "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "M!LK、アリーナツアーファイナルをU-NEXTで独占生配信！ 見逃し配信も実施",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JTE5IMmRQTEJ1MExNQlBmdlFpUU9MS0FRd201Q0VSNDJxN0pkUTBVZlR5bFFzS0g5TlNmb1diUFVCbUt5b3lISkRyeUNZcDlteFR0aDR3ZThnbl9mRjA2ZQ?oc=5",
-      "source": "Infoseek",
-      "published": "2026-12-08T03:08:11+00:00",
-      "summary": "M!LK、アリーナツアーファイナルをU-NEXTで独占生配信！ 見逃し配信も実施 Infoseek",
-      "id": "9061042a5dbe1701",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -496,6 +520,30 @@
       "category": "経済",
       "topic": "経済・ビジネス",
       "emoji": "💹",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "SWEET LOVE SHOWER 2026が大盛況のうちに終幕! あいみょん、Creepy Nuts、レミオロメン、アジカン、Vaundyら96組が集結した3日間",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OcXRGUWFaMGxlM3F3eE03bkhuNHZaVGJ2RktjVXl3cmtaRFFkMEVpSTVXSW04UGNSdWQ4SjAwQXUxZzdBNUxrRDZZeG13WG9KQnc?oc=5",
+      "source": "Mikiki by TOWER RECORDS",
+      "published": "2026-12-08T01:38:31+00:00",
+      "summary": "SWEET LOVE SHOWER 2026が大盛況のうちに終幕! あいみょん、Creepy Nuts、レミオロメン、アジカン、Vaundyら96組が集結した3日間 Mikiki by TOWER RECORDS",
+      "id": "399dd6c6377ad6f0",
+      "category": "音楽",
+      "topic": "推しアーティスト",
+      "emoji": "🎵",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "目黒川沿いで「目黒川みんなのイルミネーション2026」",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VbFlDbVR6YkFDNVlPZlBVUV9reFhpd3YzTmJ0aGQteGVhRXRqSU1ZSDB2QTZHemFCWFhuVnh3TkpMQjdtbkpfdzRzVWd1aFZkTTJMd1o0WjlLNTJzT013eDROeUZJeWZpY3c?oc=5",
+      "source": "PR TIMES",
+      "published": "2026-12-08T01:00:02+00:00",
+      "summary": "目黒川沿いで「目黒川みんなのイルミネーション2026」 PR TIMES",
+      "id": "15be6b2b2d11b310",
+      "category": "地域",
+      "topic": "地域ニュース 品川",
+      "emoji": "📍",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -535,18 +583,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "【移転】GRC品川イノベーションパークへ、アールビバン",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82R050eTNCMEp4Q3pwbkZueUViYkJHbkR1Z3ZiN3JZZjRlMmlJbW5HVlVQR0JSVTE4azBtMk03SWlZNnRvTnFLN3dqTG5kbXY1eTdFTEhCcUF2a2w0R2doeVdR?oc=5",
-      "source": "日経不動産マーケット情報",
-      "published": "2026-12-07T19:24:50+00:00",
-      "summary": "【移転】GRC品川イノベーションパークへ、アールビバン 日経不動産マーケット情報",
-      "id": "d801ecc7b4cb6590",
-      "category": "地域",
-      "topic": "地域ニュース 品川",
-      "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "鎌倉商工会議所、優良従業員ら称える、72人・４店舗を表彰",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlYUxlNzF6cDRONGVnRmlqLTc0UHdsSlVZRV9VaDUtZFAxTnBNUlZzRnJpZlhZMUxXc1BkaUNsNjUtcFRsdUJZR3ZBSkxhUEF0QW5sVTJmRksxS19RLWFzUlhka3k?oc=5",
       "source": "タウンニュース",
@@ -559,36 +595,12 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "品川区、国際美術展会場と老人ホームをつなぎ、インクルーシブな鑑賞体験を提供",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ITzBsMmNHXzVYQ0I4a2RJTFV5RHF2R19qaHRILXZfdFJ4aTc3ejczTTlDZDhEdnZ4MzhaV1RFYWQzVDZtQjd1T1IwMGZyWEJ4UFVxdTZNNGE2V1lhcWJGelM2YkVwTUph?oc=5",
-      "source": "ニコニコニュース",
-      "published": "2026-12-07T14:21:12+00:00",
-      "summary": "品川区、国際美術展会場と老人ホームをつなぎ、インクルーシブな鑑賞体験を提供 ニコニコニュース",
-      "id": "53edaf165ee3b48f",
-      "category": "地域",
-      "topic": "地域ニュース 品川",
-      "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "無病息災で過ごせると伝えられる『大根だき』 鎌倉時代からの伝統行事 京都・千本釈迦堂で12月8日まで",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qZzg5R29FMy03RFhnb0R2RkUzendBbVRDd1V6U2hTNEl0RkdYSW1jVlp6TTg1UTVuN1RLUmVDdVY0aHBDa28wYUVDRmZFTVF4R2FNY0EtazU3Y3lSTEFkUDJ2Y3hZVnVMbXNaT1BZYndEeVBOZnRwZzh6UXhxWGc?oc=5",
       "source": "Yahoo!ニュース",
       "published": "2026-12-07T09:39:41+00:00",
       "summary": "無病息災で過ごせると伝えられる『大根だき』 鎌倉時代からの伝統行事 京都・千本釈迦堂で12月8日まで Yahoo!ニュース",
       "id": "60e9b1a610d87e90",
-      "category": "地域",
-      "topic": "地域ニュース 鎌倉",
-      "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "【鎌倉プリンスホテル】寒い冬だからこそ味わいたい、心まで温まるごちそう時間「冬のハーフブッフェランチ」開催",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xaUJaYVRsZkgzQmVrZTAxOUxYaGFJd3I2SC1OWGhNRHpORnpycHJNZXF6OTc5NmZsNHBuT2NZUEhxWmNSeVRkcXFicFoxQmUwbVY0cVFiRTEtNURyTW9FZ3ZFZ2x5bDFINFE?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-12-07T08:04:07+00:00",
-      "summary": "【鎌倉プリンスホテル】寒い冬だからこそ味わいたい、心まで温まるごちそう時間「冬のハーフブッフェランチ」開催 PR TIMES",
-      "id": "33e93985d6e0448d",
       "category": "地域",
       "topic": "地域ニュース 鎌倉",
       "emoji": "📍",
@@ -607,6 +619,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "「カードキャプターさくら」限定ショップ横浜開催 オリジナルグッズ＆歴代コスチューム展示に注目、限定ノベルティも",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jVXNhVzNMWDUxaXZJNzF4N2N6MnBOcHlFNWlwQ2N6Y0RUZm03NHlVUXNNSTlQdzdXNVp4TWJvU0FnNWRtWFJXYm9qdURqRE5WOE5fdVhiUdIBU0FVX3lxTFB5Y1JFcGJYQlN0OG9iVVo3Z0FZbk1NOGtrWU5WejVzYjRLRkdaNFZRVFQ5eDgyblJxRUpxSXJDOVdDQWRYZC0zbHRWbGN5ZGVIb0Vv?oc=5",
+      "source": "女子旅プレス",
+      "published": "2026-12-07T06:26:09+00:00",
+      "summary": "「カードキャプターさくら」限定ショップ横浜開催 オリジナルグッズ＆歴代コスチューム展示に注目、限定ノベルティも 女子旅プレス",
+      "id": "5935174450cc7d86",
+      "category": "地域",
+      "topic": "地域ニュース 鎌倉",
+      "emoji": "📍",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "【ニッポンハムグループ工場探訪】手間と時間を惜しまぬハム作り、伝統のおいしさを守り新たな挑戦【鎌倉ハム富岡商会】",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzX3FOQmZUc0FjT19IbGw4N2FBNkh3YldXQUEwZS1JSzZVZkdnMTVfQlI3V25jRll2MzBwUFpSOW11UVNGbWUtQ1JmRGd2NUVoZEo2b0ZFV05TMnEwalN4OUNseFVKM2d0UUgwR3RwZkhxTUllVFBVNHVpMExKVW8?oc=5",
       "source": "Yahoo!ニュース",
@@ -619,15 +643,15 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "“スラダン聖地”に公衆トイレ設置で住民の意見割れる 観光客増加を懸念する声（テレビ朝日系（ANN））",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BYlRXeHBTNTlmd05XalhCT2RETktFYVRMQkI4U3RQQ0RrVk9GcE9UejlBSVlFYnRzX3FhTUFZYWRWaVlUVFZQUDhidW4waE05RE5tZ0gyY2RCTk51NGc2RWliMVFpeXFic3djYlRiZzUwcmViYVBYRC1TZl9wYkE?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-07T04:27:15+00:00",
-      "summary": "“スラダン聖地”に公衆トイレ設置で住民の意見割れる 観光客増加を懸念する声（テレビ朝日系（ANN）） Yahoo!ニュース",
-      "id": "b899bac5c280dfb5",
-      "category": "地域",
-      "topic": "地域ニュース 鎌倉",
-      "emoji": "📍",
+      "title": "日本経済指標【景気動向指数（速報値）】",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAwT0dvTXlFTUlrRDdlNW9ZYU83X1QtTlpVdDBBM2ozdG5SSjFmZ1QzZ1N2Nm03TUh6XzRhdDNGc3VsaGlnQTNETQ?oc=5",
+      "source": "みんかぶ FX/為替",
+      "published": "2026-12-07T05:00:43+00:00",
+      "summary": "日本経済指標【景気動向指数（速報値）】 みんかぶ FX/為替",
+      "id": "9907d7cefbf7dc21",
+      "category": "経済",
+      "topic": "経済・ビジネス",
+      "emoji": "💹",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -640,42 +664,6 @@
       "category": "音楽",
       "topic": "推しアーティスト",
       "emoji": "🎵",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "SWEET LOVE SHOWER 2026が大盛況のうちに終幕! あいみょん、Creepy Nuts、レミオロメン、アジカン、Vaundyら96組が集結した3日間",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OcXRGUWFaMGxlM3F3eE03bkhuNHZaVGJ2RktjVXl3cmtaRFFkMEVpSTVXSW04UGNSdWQ4SjAwQXUxZzdBNUxrRDZZeG13WG9KQnc?oc=5",
-      "source": "Mikiki by TOWER RECORDS",
-      "published": "2026-12-06T22:44:15+00:00",
-      "summary": "SWEET LOVE SHOWER 2026が大盛況のうちに終幕! あいみょん、Creepy Nuts、レミオロメン、アジカン、Vaundyら96組が集結した3日間 Mikiki by TOWER RECORDS",
-      "id": "399dd6c6377ad6f0",
-      "category": "音楽",
-      "topic": "推しアーティスト",
-      "emoji": "🎵",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "ＬＣＣ連覇の守屋美穂に鎌倉涼、西橋奈未、三浦永理…ＱＣ控える強豪集結～尼崎ヴィーナスＳ８日開幕",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jUUFabGt5QTRnM0swZ2c5Ql9Vbi1fNkhZREhEME5lcmJ5STBBYkU5V1I2MnYybkxkREpIdHM0UlZQNXc0QmctSGRQTHN2bnF1N2ZtUVdGNkxteEpDMWhSWHpycFl6YW1rUG5NSTk4Yw?oc=5",
-      "source": "ボートナビ報知",
-      "published": "2026-12-06T22:00:00+00:00",
-      "summary": "ＬＣＣ連覇の守屋美穂に鎌倉涼、西橋奈未、三浦永理…ＱＣ控える強豪集結～尼崎ヴィーナスＳ８日開幕 ボートナビ報知",
-      "id": "224c4fd4bb6b3519",
-      "category": "地域",
-      "topic": "地域ニュース 鎌倉",
-      "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "【鎌倉市】能登半島地震から学ぶ防災と福祉 1月16日に講演会開催・定員80名",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53RU8yV09zalJrUW1YQ0xVZExlOHN6RUU5TExndlFjRVd6QS02QktuRzJGNTF4NGxKRVNWckJvLUY5NkxDLV96RTBYV1NPTVp6c0JadEpXUy1rMFN3eGpn?oc=5",
-      "source": "選挙ドットコム",
-      "published": "2026-12-06T21:21:52+00:00",
-      "summary": "【鎌倉市】能登半島地震から学ぶ防災と福祉 1月16日に講演会開催・定員80名 選挙ドットコム",
-      "id": "bf1b9b21be52351f",
-      "category": "地域",
-      "topic": "地域ニュース 鎌倉",
-      "emoji": "📍",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -715,15 +703,15 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "超ときめき♡宣伝部、最後のワンマンライブは横浜スタジアム2DAYS 全国＆アジアツアーの開催も決定",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wR0h2bTVJeGN6RDA3bTBCRU5rM01xRFVaUnJYemNZeWlxRlc4YXZBZkp4Z0JjeFF1YkY3MnU5LWxjOGlxajNnSnF0blI?oc=5",
-      "source": "ナタリー",
-      "published": "2026-12-06T03:29:00+00:00",
-      "summary": "超ときめき♡宣伝部、最後のワンマンライブは横浜スタジアム2DAYS 全国＆アジアツアーの開催も決定 ナタリー",
-      "id": "12373ae8cbc25570",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
+      "title": "【茅ヶ崎市】11月30日、茅ヶ崎駅北口のエメロード沿いに3階建ての商業テナントビル「フィル・パーク湘南茅ヶ崎」が完成しました。",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9leWk4SjhWeUdqSUFxTHhSMDdpNEQ4b3pQNWY2MV80OElndngtWE51RWJVOE9jdlFFaW95ZXpjdVlKaXk4Q0Y0eVUxSkRLMUo0ZGx5VjZkM2JXaDV0MWRIM1daWnNTZG9NTUVYMUs3WkdfV3hSZTRERGFla2hPRTA?oc=5",
+      "source": "地域ニュースサイト号外NET",
+      "published": "2026-12-05T21:11:09+00:00",
+      "summary": "【茅ヶ崎市】11月30日、茅ヶ崎駅北口のエメロード沿いに3階建ての商業テナントビル「フィル・パーク湘南茅ヶ崎」が完成しました。 地域ニュースサイト号外NET",
+      "id": "ff367965b933e052",
+      "category": "不動産",
+      "topic": "道場物件（鎌倉・湘南）",
+      "emoji": "🏠",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -763,30 +751,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "M!LKのグループ史上最大規模のアリーナツアー「シャカリキレボリューション」ファイナル・横浜アリーナ公演を独占生配信決定！",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxMHBhMmE0Wi1xWW5tUFUzM0FoTDVwZ3U4X0xLclZ1NkxndWxSWUJ1cnRyaUw0ZmRmMGo5ZVU1QUZiRTBlTTFETDlYa2ZLbVQ2dkZ1WkNGNVNOSlFGZDFCaFlOS21XLUthYnc?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-12-05T03:00:02+00:00",
-      "summary": "M!LKのグループ史上最大規模のアリーナツアー「シャカリキレボリューション」ファイナル・横浜アリーナ公演を独占生配信決定！ PR TIMES",
-      "id": "91a65987422683fe",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "M!LKの横浜アリーナ公演、U-NEXTで独占ライブ配信",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiak1TaF9nSDBzYzFHdEVRNmRqaFp3aTR0VnBtSW5idXM0MnZiSGdfRzdva1UwNkZZdEpJUWJqc3BaT0UtZHhn?oc=5",
-      "source": "Dellows News",
-      "published": "2026-12-05T03:00:02+00:00",
-      "summary": "M!LKの横浜アリーナ公演、U-NEXTで独占ライブ配信 Dellows News",
-      "id": "92b539f683e6ae1b",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "米津玄師が「劇場版 薬屋のひとりごと」主題歌「春が灯り」リリース、最終予告映像公開（動画あり）",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsTjhJVjRDNHd2WkIwQjN1RnBNSDdVQ3RqdUFiVklSaUZMdU5NbzRicWtkRk9oTGNaM1VQcV80ZXdjZGtBT3pTZk0ybFg?oc=5",
       "source": "ナタリー",
@@ -799,12 +763,48 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "M!LKのグループ史上最大規模のアリーナツアー「シャカリキレボリューション」ファイナル・横浜アリーナ公演を独占生配信決定！",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1OVHN6WDZNakZsS3p6Yk9seW1zMnhENXpxMUNQNlJudjZMaEpUeVN1N0Nkb3ctSFQ5cjFpb0toMVdzZ0dUVGQycDhvU3Uzd3ZfZWw4?oc=5",
+      "source": "ZDNET Japan",
+      "published": "2026-12-05T03:00:00+00:00",
+      "summary": "M!LKのグループ史上最大規模のアリーナツアー「シャカリキレボリューション」ファイナル・横浜アリーナ公演を独占生配信決定！ ZDNET Japan",
+      "id": "91a65987422683fe",
+      "category": "音楽",
+      "topic": "ライブ・コンサート全般",
+      "emoji": "🎤",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "中川晃教、デビュー25周年記念ライブを東阪で開催 東京公演のチケット一般発売スタート（ぴあ）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWZUdOUnJFVU5RejBPNVJEX2JrRkhWblRIMFMxaTZTNUNRNi1aeS1aR1JBSGhkSlNEOV9HdGZCZXItMmRzMW0tUG8yR2NkaFVhTGgtd2JfMEJrSGNkUUJ6NGtndXYwcnJFZXNTSjNtQk4xUjh3LUxwNGRsOGxZM1k?oc=5",
       "source": "Yahoo!ニュース",
       "published": "2026-12-05T01:03:10+00:00",
       "summary": "中川晃教、デビュー25周年記念ライブを東阪で開催 東京公演のチケット一般発売スタート（ぴあ） Yahoo!ニュース",
       "id": "8e9455542bf56ff8",
+      "category": "音楽",
+      "topic": "ライブ・コンサート全般",
+      "emoji": "🎤",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Uruのライブ倍率・当落2027｜ 「SABA-CANderland」のチケットの取り方・会員限定受付",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5yeFI0MEhqYmcyN0xLSWZadU1hQUZrOXd3Ymszcm5vVjREdDFmTUVDQ2pRb1RZSlJKUFVpRnpQa3hacHNNY0hr?oc=5",
+      "source": "LIGNEA",
+      "published": "2026-12-04T22:11:20+00:00",
+      "summary": "Uruのライブ倍率・当落2027｜ 「SABA-CANderland」のチケットの取り方・会員限定受付 LIGNEA",
+      "id": "f75ff6f521073488",
+      "category": "音楽",
+      "topic": "ライブ・コンサート全般",
+      "emoji": "🎤",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Snow Manのチケット倍率・当落2026・2027｜「ALL SUITE」一般発売と東京・大阪の公式リセール日程",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwNHlOTkFacjRQeS16TkdIQ09RclFsMDhhZWV5M1BITGUwTktLRlM3N0lENXhLaWQwNkZ5T0FkUkpKbm9iREJManZWNjU?oc=5",
+      "source": "LIGNEA",
+      "published": "2026-12-04T13:15:38+00:00",
+      "summary": "Snow Manのチケット倍率・当落2026・2027｜「ALL SUITE」一般発売と東京・大阪の公式リセール日程 LIGNEA",
+      "id": "817f1a1bc69a084c",
       "category": "音楽",
       "topic": "ライブ・コンサート全般",
       "emoji": "🎤",
@@ -823,39 +823,15 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "あいみょん、メジャーデビュー10周年記念日に5年ぶりの日本武道館公演を開催！ 3度目の武道館にして初となるバンドセットでのアニバーサリーライブのレポートが到着",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tQ056TnlWbWRDM0lCNXl1S3lvQ3lSc1JQU0M0RGttRk1CeHkzYzRxTlB3TVkxTXZKdUlGallOaGpuaU9IdjU3eWp3dWs0UnA4M3c?oc=5",
-      "source": "音楽業界総合情報サイト",
-      "published": "2026-12-04T01:45:55+00:00",
-      "summary": "あいみょん、メジャーデビュー10周年記念日に5年ぶりの日本武道館公演を開催！ 3度目の武道館にして初となるバンドセットでのアニバーサリーライブのレポートが到着 音楽業界総合情報サイト",
-      "id": "a3555391b129c0ed",
+      "title": "SixTONESのライブ倍率・当落2027｜5大ドームツアー「1’MM AHEAD」チケットの取り方・FC先行・一般発売",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zbEp3dFVtcWdxdTd4UkJ4WUdLVmh3bTJUQUIzbXZ2c1pRNFVmTUsxZkxYQU1VQ056Q1hOVTgtcmpRc3ZCaGN5aDlZYS1iZw?oc=5",
+      "source": "LIGNEA",
+      "published": "2026-12-03T00:37:39+00:00",
+      "summary": "SixTONESのライブ倍率・当落2027｜5大ドームツアー「1’MM AHEAD」チケットの取り方・FC先行・一般発売 LIGNEA",
+      "id": "44b4a70e8265a90c",
       "category": "音楽",
-      "topic": "推しアーティスト",
-      "emoji": "🎵",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "米津玄師 劇場版『チェンソーマン レゼ篇』主題歌 「IRIS OUT」 Billboard JAPAN 2026年間チャート総合1位 チャート席巻、年間8冠に輝く！",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORG9nWkU2T183ZkdVZ1ZtMlNsclRqVTdZMG1HanVvNS02Y051QnJJRWJZQTVWTXdlTXVUSnFxSHAzRGI3RUcyb0QzU0JxVE1YZlM5R0xwMTMwNTJGQ28tbmk5cGNFM0hyNnlHeGl4cFEwc2J3Tl9SdjUyTk1iQ2ZIMA?oc=5",
-      "source": "USENの音楽情報サイト",
-      "published": "2026-12-04T01:11:05+00:00",
-      "summary": "米津玄師 劇場版『チェンソーマン レゼ篇』主題歌 「IRIS OUT」 Billboard JAPAN 2026年間チャート総合1位 チャート席巻、年間8冠に輝く！ USENの音楽情報サイト",
-      "id": "2c31c7e937adf77e",
-      "category": "音楽",
-      "topic": "推しアーティスト",
-      "emoji": "🎵",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "【ビルボード 2026年 年間Japan Songs】米津玄師「IRIS OUT」が4つの国と地域で日本語楽曲1位、海外ツアー効果に期待（コメントあり）（Billboard JAPAN）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aNzM0WlVyajAyMy1tRjcyaEt1Y2sxVUFlbV9LaFZiSWg4NC1odUlMVjQybWdKVFRFc2otVFpmWTdCSDBLaEFoakZFNENLQjNPSzRRNWlySGZISVhpZ0VDSEl4Nk8wV0F6UkswcTVOaVdhUnNFd3VZMllKeXRzQkE?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-03T19:05:05+00:00",
-      "summary": "【ビルボード 2026年 年間Japan Songs】米津玄師「IRIS OUT」が4つの国と地域で日本語楽曲1位、海外ツアー効果に期待（コメントあり）（Billboard JAPAN） Yahoo!ニュース",
-      "id": "4b8b713b3aa4be77",
-      "category": "音楽",
-      "topic": "推しアーティスト",
-      "emoji": "🎵",
+      "topic": "ライブ・コンサート全般",
+      "emoji": "🎤",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -904,6 +880,18 @@
       "category": "武道",
       "topic": "合気道・武道",
       "emoji": "🥋",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "さだまさしのチケット一般発売2026｜「神さまの言うとおり」の取り方・当落・倍率",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81czU3RWFrdEt3YW5IMks3aWFIdkJWdnJleXVlc3hWbjh6R3BNeUdoaUVhVmhFZzgtdy03dGhub0Q1cjdLRzd6bkRvRnBCMU9BWVE?oc=5",
+      "source": "LIGNEA",
+      "published": "2026-11-30T10:01:48+00:00",
+      "summary": "さだまさしのチケット一般発売2026｜「神さまの言うとおり」の取り方・当落・倍率 LIGNEA",
+      "id": "d9c36e082c23411b",
+      "category": "音楽",
+      "topic": "ライブ・コンサート全般",
+      "emoji": "🎤",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -1013,19 +1001,7 @@
       "topic": "地域ニュース 品川",
       "emoji": "📍",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "【全国一斉街頭演説会@品川区】いよいよ、今週末は国民民主党の全国一斉街頭演説会が開催されます！...",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHdklCQ0ZwRE55ZXFyVXhqanlqZXhvSE9tdlRDZ0FNeGk2SFBqV0FINkwzQUltZVUwM2tsbDFYSDB0RDdQTWdMM2ljdzVLbTVORTJnZUNKR2pfcnpxNUE?oc=5",
-      "source": "選挙ドットコム",
-      "published": "2026-11-26T08:00:00+00:00",
-      "summary": "【全国一斉街頭演説会@品川区】いよいよ、今週末は国民民主党の全国一斉街頭演説会が開催されます！... 選挙ドットコム",
-      "id": "3604e1ba1eb24393",
-      "category": "地域",
-      "topic": "地域ニュース 品川",
-      "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     }
   ],
-  "count": 80
+  "count": 78
 }
