@@ -1,6 +1,6 @@
 {
   "app_title": "MyNews",
-  "generated_at": "2026-12-10T02:54:09.689887+00:00",
+  "generated_at": "2026-12-10T03:55:11.150493+00:00",
   "categories": [
     "音楽",
     "不動産",
@@ -32,7 +32,7 @@
       "name": "道場物件（鎌倉・湘南）",
       "category": "不動産",
       "emoji": "🏠",
-      "count": 5
+      "count": 4
     },
     {
       "name": "地域ニュース 品川",
@@ -66,6 +66,102 @@
     }
   ],
   "items": [
+    {
+      "title": "「2027年のスマホ上での生成AI利用時間は1500億時間を突破」「2027年にスマホ向けアプリストアでリリースされるアプリの総数は670万個」など市場分析企業がスマホ利用実態を予測",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12NVFENnY4czdyV28xaVhLZDFKdFBmOFU3ZjhzMGRnaDByQ0wtNEJPSnhCb09PRFpua29zVHVaVGdSYVpYTXFTVHpMSXlTZGN1UFZxZVRIU2tOZDA5YXJNOVlCTDFQOVVW?oc=5",
+      "source": "GIGAZINE",
+      "published": "2026-12-10T03:35:00+00:00",
+      "summary": "「2027年のスマホ上での生成AI利用時間は1500億時間を突破」「2027年にスマホ向けアプリストアでリリースされるアプリの総数は670万個」など市場分析企業がスマホ利用実態を予測 GIGAZINE",
+      "id": "37e9d8d25f078886",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "米国のNscale、450億ドル規模のAnthropic向け拠点で建設中断 資金調達が停滞",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pU1BHeTFOUjhvajVjVVQwc3FoSVYyVWVUVFpyRVVkb0tIRVVSYzZ4YzlpOEYxQ045UUNEanhaRzFXWk8yME9hUnJLd01HVDBHeEJRUndhOHdESGtMY1VONzZUbG9vc0IxZDlCZ1c3WU5ySmsw?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-10T03:35:00+00:00",
+      "summary": "米国のNscale、450億ドル規模のAnthropic向け拠点で建設中断 資金調達が停滞 BigGo ファイナンス",
+      "id": "e0412f0c241920fb",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "「コスト約23%増」の声も――Anthropicの公式ブログには、その数字の記載なし",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9ObXJVZUtuQVAwN2xwVE9SY1BZcURRSzByT28xRHBfNkhRUndNVVlzenpxQ3VGaXJSYUpCbC1PT2JsUQ?oc=5",
+      "source": "shiritomo",
+      "published": "2026-12-10T03:16:13+00:00",
+      "summary": "「コスト約23%増」の声も――Anthropicの公式ブログには、その数字の記載なし shiritomo",
+      "id": "a834280959621c45",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Rivian、Uber専用の無人ロボタクシー「D2」を2028年に投入へ 車載AIに「Claude」と「GPT-Live」",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jVVlVd3FDaVZKTFJ0ZW5nbWU0SENSelBrWTdvbGY4Sk1sZ2V2MzlLQ193dTRFVFQzZUxiMUdUelBMRmdPMkRCcFJWQ0ZCVGNrbjhCendDcmpKem1Ec0dCQ0s5enNIa2FmNWc?oc=5",
+      "source": "ITmedia",
+      "published": "2026-12-10T02:58:04+00:00",
+      "summary": "Rivian、Uber専用の無人ロボタクシー「D2」を2028年に投入へ 車載AIに「Claude」と「GPT-Live」 ITmedia",
+      "id": "4dad11579674852a",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Linuxの脆弱性によりClaude Coworkでサンドボックスからの脱出が可能に",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83Qzh3SE5XMkNjTjNKMV8wQUIzYV9pdGlKMXFBdXFQeGhGS1pibExsdnhOcVR3R2cyRUVpczlWVkg0MVc4cG43M21SNUlWdk1qOTRWQTVBbzdNYjk3V19mNWhTWXZzcFktV0Y2Uzhn?oc=5",
+      "source": "GIGAZINE",
+      "published": "2026-12-10T02:46:00+00:00",
+      "summary": "Linuxの脆弱性によりClaude Coworkでサンドボックスからの脱出が可能に GIGAZINE",
+      "id": "7581c070059f2cce",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "〝人間に読めない言葉〟をAI自身はどう答えたか Claudeに聞いたニューラリーズの正体（尾藤克之） - エキスパート",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2pScy0wOF9EZl85MkgwX09vUTN4RDRYS2JGSko1TVZ3dlI4QWR6QmpKcGNYb2FLdFFhdEdWZnNNM3N1dlpTTE50azJYRl9rZXhGN25hc21UcFR4Yzg5ZXh0ZnB0M2JmRHY1empTT1YtMU1HR2RDZDdWQTc4X1hUYzRtdXZwdDM2?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-10T02:45:30+00:00",
+      "summary": "〝人間に読めない言葉〟をAI自身はどう答えたか Claudeに聞いたニューラリーズの正体（尾藤克之） - エキスパート Yahoo!ニュース",
+      "id": "44d4b6fe8e8e3336",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "AnthropicがClaudeによる暗号解読を利用規約で禁止 — 自社モデルがECCの弱点を発見したと報告された直後の措置",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qYzBxa202V1RJcWhkcE8tQ2RidVlfbkFySG0xTVQyM3AwUUNpNnZpZWQ5YzJXRUxaXy10TTZzaE1OSG1sTzZJRFJhNS1QRUcwR3E2dDJJZUxlR3hnOGlQUFlXdmdjMnJxV2xHdG5B?oc=5",
+      "source": "ai.freelance-job.com",
+      "published": "2026-12-10T02:38:26+00:00",
+      "summary": "AnthropicがClaudeによる暗号解読を利用規約で禁止 — 自社モデルがECCの弱点を発見したと報告された直後の措置 ai.freelance-job.com",
+      "id": "06c969cce8051ef9",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "ChatGPTアプリの月間利用者1876万人、Claudeは1年で15倍に…ネイバーとカカオは既存サービスにAI統合＝韓国",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nMktxTF9Dd2xFblRqNC1lYlpvZDFJbFgxYTlhUGNrRklRanJ0M3k1YXNJNkhyX0ZoYVNoakNJQm9KeDE4OHB6YTNmSXBJZTBEclhsMlJKaUpUZkJic3FJQVVJVHDSAWpBVV95cUxQVzBYeUJrQXQ0S2duZDI5Y00xTFFxeU9sMWN2c1dpbHJrc3lyWGRaRGpxbU8weXNZRUNjUXBkT3JoU2Z3OUZFUzVlVW95YVFxRHdPc0YwWWFoZEdsVE9lV19jZVNRX21wVDN3?oc=5",
+      "source": "Infoseek",
+      "published": "2026-12-10T02:30:03+00:00",
+      "summary": "ChatGPTアプリの月間利用者1876万人、Claudeは1年で15倍に…ネイバーとカカオは既存サービスにAI統合＝韓国 Infoseek",
+      "id": "296d7774d4f61be5",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
     {
       "title": "NscaleがAnthropicのデータセンター建設を一時停止",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VZlFlWDdsZ2V0b3c4YXQwWXJ3MU1xa0t2RTYzeF9YQW5yTHNCeUtIclZvM2pzZEFBYl9TbHVQZms2WGs3NHhkS3RpSTlRaF9HcDlWNEQwWXNTVVBjOEJGaDdBc1IySDMzakdNSEkxMkE?oc=5",
@@ -139,18 +235,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "Anthropic、Claudeを使った暗号解読手法の開発を禁止 OpenAIと発見した暗号技術の数学的弱点、耐量子暗号への移行加速を促す|セキュリティニュースのセキュリティ対策Lab",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZzdNSzZzeWExS2pXN0o3blhudDdpRzBFNUpWUWlCSjdoRkhSRGZfbVFaaEYzNTFxTGM4VGV2Y1ktc2c3aUdtQmZYWUtEUUE3elg4LTROeHZQUXdvNmh0VjV6Yk5lSVhDSnduVVVpNWc0U0JROF9xcEFVZ0ZHSHo4VWxIUjRUT2hGdTN6Tk91Ry10T1ZLYUZNNnNaWWMybGhGUjhFNzZsQng?oc=5",
-      "source": "合同会社ロケットボーイズ",
-      "published": "2026-12-10T00:00:04+00:00",
-      "summary": "Anthropic、Claudeを使った暗号解読手法の開発を禁止 OpenAIと発見した暗号技術の数学的弱点、耐量子暗号への移行加速を促す|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ",
-      "id": "8bc972c9ec488e05",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "【米津玄師 セトリ】2026 TOUR GHOST全公演セットリストまとめ",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9RRkRBaVhUWElpQVEtRXRwYkxUM28zdEYxbWxMV2JyY29ZVVcxRlRuTXFpOV81RnBSVE9wUTNocjdHbU9CUlBOdEd3?oc=5",
       "source": "もとりょこblog -",
@@ -160,54 +244,6 @@
       "category": "音楽",
       "topic": "推しアーティスト",
       "emoji": "🎵",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "中国政府、AI開発の減速について明言避ける 米AnthropicのCEO発言受け",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB1Rmtsdk1HN1ptMnB4bVFhM29SVDNiNzhhSlhGVzRaNElSeEtNREE1SDctZDg0cTFIVWxJS2xKSllWM3BVT2JrSUxwR0FJR2lqMVE?oc=5",
-      "source": "CNET Japan",
-      "published": "2026-12-09T23:30:00+00:00",
-      "summary": "中国政府、AI開発の減速について明言避ける 米AnthropicのCEO発言受け CNET Japan",
-      "id": "1d39cfbfe0b1e550",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "Anthropic、データのフィルタリングでモデルのまれなミスアラインメントが減少すると確認",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVjVJOFptOGNiRjNZajBTSEJua2w3OTJMQnRTcDhvY3BpZ1ZtZWZpUlBGRFFZRFQyRVdQd0xYUU1NcE1uVEFpWnF1X1c1WlVqWC1XRFkxN0M5cFJtZkNDSDYzdklDSmtzZm4zWm9tdjJYeUhYWGVTeDdIV0o0MGtKLVF0b095bjZ0UlloUkMzSTM?oc=5",
-      "source": "Unite.AI",
-      "published": "2026-12-09T23:19:02+00:00",
-      "summary": "Anthropic、データのフィルタリングでモデルのまれなミスアラインメントが減少すると確認 Unite.AI",
-      "id": "ef3b364536594b03",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "AnthropicやOpenAIらが共同策定 エージェント認可の新標準「WAG」が解決する3つの課題",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00bHl5ZURXcVVQTmFqYUhwa216QWYyZzVDZjN1eUJaTnBOT1VmWWZiNll2ZENyVkZ4ZmhjLXZyZGhINEo4d3cwb19NS1FuMVdEbGx3T1lOaWF3b3VDTF9FTVpvUzczdlk3MFZqVlRiXzQ4QQ?oc=5",
-      "source": "ITmedia",
-      "published": "2026-12-09T23:00:00+00:00",
-      "summary": "AnthropicやOpenAIらが共同策定 エージェント認可の新標準「WAG」が解決する3つの課題 ITmedia",
-      "id": "1ce98cb89566fc05",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "なぜOpenAIとAnthropicは反発するのか？ 米政府、AI企業の暗号研究に制限を検討",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OcXNiMHpVZlNaZzB4SjdEX0RlTGtiT1JvX2xNMUFZQnhMVnEtRElZazlSYll0RGpKMWM2M2JaWlRxUUdrSUlybUFVNU56ZkFlYXZyaHpfaTh3SVF6dWZzSFpUZG9KcFZKZlVhOWRlVHdkV3lu?oc=5",
-      "source": "ITmedia",
-      "published": "2026-12-09T23:00:00+00:00",
-      "summary": "なぜOpenAIとAnthropicは反発するのか？ 米政府、AI企業の暗号研究に制限を検討 ITmedia",
-      "id": "22aeed1ecba29444",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -232,42 +268,6 @@
       "category": "経済",
       "topic": "経済・ビジネス",
       "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "アンドドット、Anthropicの「Mythos（ミュトス）」の利用権を取得し、顧客の脆弱性診断を開始",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mQlE1dTNYdkRCV0dkd0RHWkR2MTgyS0VtT3ZrOHZMeDctMnZTSzEyTC0wOFpxWUxVOUQ3TXo3NEVZb2NBdVJwV0cyWEdXNHdYZVpsRmN0dnNVUjRWMHRIY1dNZlRaX3lRZlE?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-12-09T22:00:01+00:00",
-      "summary": "アンドドット、Anthropicの「Mythos（ミュトス）」の利用権を取得し、顧客の脆弱性診断を開始 PR TIMES",
-      "id": "ee3a3727c45d6a4a",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "AIエージェント、試作は数日なのになぜ本番稼働に時間がかかるのか Anthropicが示す13ステップ",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PQVQtc0Zmb1A5ZVFMU2ZVSDBlTWVRWV9kU3NjREhuZDR3V0tZOTQ4Z0FMQlFRTFNtOFRRaGw1ZXBob3hlSDU0Ykk3NDhDbUYyUTFGNWhJTXF4eFNkNFNWTWhGWFJHd3hEN1NJZ2xKWEdONXpV?oc=5",
-      "source": "ITmedia",
-      "published": "2026-12-09T22:00:00+00:00",
-      "summary": "AIエージェント、試作は数日なのになぜ本番稼働に時間がかかるのか Anthropicが示す13ステップ ITmedia",
-      "id": "9f3a64deab47ac32",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "Anthropic、Messages APIで非同期ツールの一般提供を開始",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdFBiMzB1cHZZN2RVZUhPUEJRSzB3X3dXZDQ2TWQyRnU4T3h1Zk56bC1NSFh6cHNoU3hMNmxLbGlCajZHZ1Yyam0xRno4eFNVd29IOVJLbGNVa3QwTWl1bVA4Qjdpa3Jfa3lyR3dDbWozVWtmekgwQ1VJY0hZLXRaTGlaWnRuUGRqazFuTlowUXE1QkxPV2ww?oc=5",
-      "source": "Unite.AI",
-      "published": "2026-12-09T21:30:05+00:00",
-      "summary": "Anthropic、Messages APIで非同期ツールの一般提供を開始 Unite.AI",
-      "id": "ac8dd0f55e3412c0",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -340,18 +340,6 @@
       "category": "地域",
       "topic": "地域ニュース 品川",
       "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "あいみょんのライブ倍率・チケットの取り方｜2027ライブスケジュールと申込日程",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9qS1p3WkstdmUxaGllT3p5NVBTSGtwRGlmWFAxYnFESlkwX3ppVjllSVRkYURmNGVCU3hCZTkzUm9qbFZVQkdNYUdn?oc=5",
-      "source": "もとりょこblog -",
-      "published": "2026-12-09T11:22:26+00:00",
-      "summary": "あいみょんのライブ倍率・チケットの取り方｜2027ライブスケジュールと申込日程 もとりょこblog -",
-      "id": "c7453796576048c1",
-      "category": "音楽",
-      "topic": "推しアーティスト",
-      "emoji": "🎵",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -607,30 +595,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "【あいみょん セトリ】 10th anniversary LIVE 2026「、、、」(てんてんてん)IN 日本武道館 セットリストまとめ",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ud2VpTXdGTjZ5STBuRlFaSEVrbEtBVFJmVGhRODZ4T1BaY2x1S0dPdzZDNWRuNG5Qdk5SZGRENWEtY05CYk5XVld3?oc=5",
-      "source": "もとりょこblog -",
-      "published": "2026-12-08T09:42:49+00:00",
-      "summary": "【あいみょん セトリ】 10th anniversary LIVE 2026「、、、」(てんてんてん)IN 日本武道館 セットリストまとめ もとりょこblog -",
-      "id": "952c4e11748a5792",
-      "category": "音楽",
-      "topic": "推しアーティスト",
-      "emoji": "🎵",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "あいみょん AIMYON TOUR 2018 -HONEY LADY BABY- セットリストまとめ",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1zdTNrWmRLR3ZOS0hoNklUVFVuZmtsNjNHQm1uX1hFU1FsQTdvXzZvT1JlODFQa3lsY1AtWFhrcWpEcDlpOVNUeVJn?oc=5",
-      "source": "もとりょこblog -",
-      "published": "2026-12-08T09:14:36+00:00",
-      "summary": "あいみょん AIMYON TOUR 2018 -HONEY LADY BABY- セットリストまとめ もとりょこblog -",
-      "id": "d2a2feae9ae3ce66",
-      "category": "音楽",
-      "topic": "推しアーティスト",
-      "emoji": "🎵",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "みずほ定期預金、事業承継なら金利2倍 融資増へ創業者マネー囲い込み",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VekplUER3ejRkSkpBUXlwMzZXSXBENldCSXU5MlE1VGJxUENBa1lGcFNwQmo0V3NUQUZpcVBMZkNZdzVlSTd2U3EzSEZyMFlsTm1EcS01aC16UWZ5Yk1CR3NMNExSZ1ZWTUZCdg?oc=5",
       "source": "日本経済新聞",
@@ -763,6 +727,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "米津玄師、『劇場版 薬屋のひとりごと 亡妃の秘宝』主題歌「春が灯り」配信リリース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PTm1MQ1lBOGVWSl9PcjU0QTJqVU1XTUdKNXVMWlIyN3BjNGhDSnNrbGFTSVhYWWRzbVZlQmVxS1V6ZDZuYmN5V0RkbFktQU9HaVRMRGdUMW9OYW9VNEJN?oc=5",
+      "source": "エンタメOVO",
+      "published": "2026-12-06T13:40:00+00:00",
+      "summary": "米津玄師、『劇場版 薬屋のひとりごと 亡妃の秘宝』主題歌「春が灯り」配信リリース エンタメOVO",
+      "id": "04d207e191cc667e",
+      "category": "音楽",
+      "topic": "推しアーティスト",
+      "emoji": "🎵",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "東急ジルベスターコンサート2026-2027",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FM2pmbW9oMGhYaFduQ3h3dGxKZ1NVSm03SURlb1QxYjVPX19pcTRJSHBBcWt1X1FvZDRhM3dHMjRvN3JiZXVKQzg1V1d3N0cza1BSOUJIMUpheE1GVGw5SmxoNkJVME1iaWVOTg?oc=5",
       "source": "Bunkamura",
@@ -835,6 +811,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "米津玄師が「劇場版 薬屋のひとりごと」主題歌「春が灯り」リリース、最終予告映像公開（動画あり）",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsTjhJVjRDNHd2WkIwQjN1RnBNSDdVQ3RqdUFiVklSaUZMdU5NbzRicWtkRk9oTGNaM1VQcV80ZXdjZGtBT3pTZk0ybFg?oc=5",
+      "source": "ナタリー",
+      "published": "2026-12-05T03:00:00+00:00",
+      "summary": "米津玄師が「劇場版 薬屋のひとりごと」主題歌「春が灯り」リリース、最終予告映像公開（動画あり） ナタリー",
+      "id": "0d9400367e6a295d",
+      "category": "音楽",
+      "topic": "推しアーティスト",
+      "emoji": "🎵",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "M!LKのグループ史上最大規模のアリーナツアー「シャカリキレボリューション」ファイナル・横浜アリーナ公演を独占生配信決定！",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1OVHN6WDZNakZsS3p6Yk9seW1zMnhENXpxMUNQNlJudjZMaEpUeVN1N0Nkb3ctSFQ5cjFpb0toMVdzZ0dUVGQycDhvU3Uzd3ZfZWw4?oc=5",
       "source": "ZDNET Japan",
@@ -883,6 +871,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "12月3日以降にも発売がある、静岡県内で開催予定のライブ・コンサート情報まとめ／2027年4月あいみょん、5月アイナ・ジ・エンドも！",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BZVVFTWZnUElyRWhwYTNNNF9IMEtFbkdHdGZDUlJndk1ETHBCQzJibXdoMWVmakd4MEpFZl95UURvWDJ5OUJ6aS01WDBBYV96b0wyMXZ6VXJyVlNtRHkw?oc=5",
+      "source": "アットエス",
+      "published": "2026-12-04T08:13:00+00:00",
+      "summary": "12月3日以降にも発売がある、静岡県内で開催予定のライブ・コンサート情報まとめ／2027年4月あいみょん、5月アイナ・ジ・エンドも！ アットエス",
+      "id": "5ed5d609d2b4f761",
+      "category": "音楽",
+      "topic": "推しアーティスト",
+      "emoji": "🎵",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "明日10時より一般販売スタート！！ 中川晃教 25th Anniversary Concert 「I Sing」2027年3月6日（土）東京国際フォーラム ホールC",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3eFVvLTItRS1EcDBnRkV5Q2JMRVloSW52cjN6V2pZM3JOLTZTZFpSaDRvTjlFalBlMDZBUl9waTU0WG1lcTBMT0gtLXpuRTJ3dllWODVJTTNxNk5NUjZ0TDZNYy1MVjc4SGc?oc=5",
       "source": "PR TIMES",
@@ -905,18 +905,6 @@
       "topic": "道場物件（鎌倉・湘南）",
       "emoji": "🏠",
       "image": ""
-    },
-    {
-      "title": "【茅ヶ崎市】エメロード商店街に「フィル・パーク湘南茅ヶ崎」完成、駅北口徒歩5分の商業テナントビル",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SNXgxd3F6eE8xay02SjN1b1c1U1JnTVA5MjhzOXJZMEFZa21qb3FTLU5JOS1IeDlDQXRiNThRc29ieDFZTVBldDlSTXdtRGE5Vmp6YzhEanJtM1ZyY3p3M1FKaE1LN25nY1E?oc=5",
-      "source": "湘南人",
-      "published": "2026-12-02T08:56:27+00:00",
-      "summary": "【茅ヶ崎市】エメロード商店街に「フィル・パーク湘南茅ヶ崎」完成、駅北口徒歩5分の商業テナントビル 湘南人",
-      "id": "71f5d47a135bbcec",
-      "category": "不動産",
-      "topic": "道場物件（鎌倉・湘南）",
-      "emoji": "🏠",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
       "title": "第10回全国スポーツ大会：ダナン武道チームが大成功を収める。",
@@ -1063,5 +1051,5 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     }
   ],
-  "count": 83
+  "count": 82
 }
