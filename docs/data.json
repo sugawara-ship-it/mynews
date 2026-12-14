@@ -1,6 +1,6 @@
 {
   "app_title": "MyNews",
-  "generated_at": "2026-12-14T02:01:19.353398+00:00",
+  "generated_at": "2026-12-14T03:01:57.471998+00:00",
   "categories": [
     "音楽",
     "不動産",
@@ -32,7 +32,7 @@
       "name": "道場物件（鎌倉・湘南）",
       "category": "不動産",
       "emoji": "🏠",
-      "count": 2
+      "count": 1
     },
     {
       "name": "地域ニュース 品川",
@@ -67,6 +67,54 @@
   ],
   "items": [
     {
+      "title": "Anthropic、秘書エージェント「Claude Duet」を正式提供 ～日本を含む150以上の国・地域で（窓の杜）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LZFZObng2anZNZVRidm52dDVrSzZsUGVUVERRLU5EVG9NWGIzYzBmU3R4Uk94cjUtUXNRWlE5cU5ZRFdFRlJWekhncF9oV0NCMzJmMnFwdDNJMmRKZjF4bm9tcGtoVHlQRnFjaWdta2xseldyUEFncl9rTTVzUUU?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-14T02:45:00+00:00",
+      "summary": "Anthropic、秘書エージェント「Claude Duet」を正式提供 ～日本を含む150以上の国・地域で（窓の杜） Yahoo!ニュース",
+      "id": "a22ca4b5489c66eb",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "AIを「試すだけ」から「現場で使える仕組み」へ？Anthropicが1万人育成のプログラムを発表、自社案件の実践まで見る仕組みとは",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tOE1wYm5nVS13MHMxeHBZUDdVNUhYV3paTkhZUXl5OXdCNUZVeThuYlR3UWNEa0NZcEs0b09FVHVyOGVBdHZKNktEWEw?oc=5",
+      "source": "DXマガジン",
+      "published": "2026-12-14T02:41:42+00:00",
+      "summary": "AIを「試すだけ」から「現場で使える仕組み」へ？Anthropicが1万人育成のプログラムを発表、自社案件の実践まで見る仕組みとは DXマガジン",
+      "id": "b6e7c479d80a1c81",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "粗利益率は高いが依然として赤字：Anthropicとエヌビディア、利益の確保手法は異なる",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY2dyWG9uSWRDN21QSWg1aTBqbnZmSUxOLUFGdXZacTRpbmotMld6TGd6UlNjUG1XVXdLMG5fbUc2dTd6X3FyYXcxVC0zQXI5UUJRbHlTQjdIdV8tdzNxYVBySkpoWElfTkxGeVJRdC1lUnVxRXlDY2djX2NUR2RwXzF1NDNQSEF2SEk1OTFVSlhNa3FYeXR2VWtxSVNIcG9VUnhnVEdsTFYyN3B2bEg2cQ?oc=5",
+      "source": "Moomoo",
+      "published": "2026-12-14T02:16:34+00:00",
+      "summary": "粗利益率は高いが依然として赤字：Anthropicとエヌビディア、利益の確保手法は異なる Moomoo",
+      "id": "c0d23136991b99d5",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "AIによる富の創出が「終末経済」を生む：Anthropic従業員が数千万ドルで荘園を購入、銃の訓練で自衛",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Ldm5SUVc5N0Zoc3hpS0ZGOHNlRXlkeExRV3RTQ0lVYlNuR0w4aHB3XzhTTk5RQzRuZHFzQmk1amFWSHFNWWQ2RDU2LURETnMyRzNYT25fa19pTFgweS1vQWVYY3IyR0o4T0NYRGZ3SVZEZUQ4?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-14T02:06:00+00:00",
+      "summary": "AIによる富の創出が「終末経済」を生む：Anthropic従業員が数千万ドルで荘園を購入、銃の訓練で自衛 BigGo ファイナンス",
+      "id": "aad64309d876c910",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "【鎌倉市】玉縄小学校内で子育てサロン「ぐんぐん」クリスマス会を12月18日開催",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zWWVSSzk3WlE0NjFEVGlhS2dMa3FldXhpS2owdU41b0xOOVVab1lZQmNkRmxKR082RE9ES2ZzSzIyZ1Fuc1BpUjkzRmNfS283S1p5dnVkdWI1SXZaRVBBYndzWGlqZDFGVFcxbg?oc=5",
       "source": "湘南人",
@@ -97,6 +145,18 @@
       "published": "2026-12-14T01:27:26+00:00",
       "summary": "Anthropicが世界中の50万人に「AIは生活を変えたか？」「AI開発企業に何を望むか？」などを聞いた調査結果を公開 GIGAZINE",
       "id": "45edc035747f810c",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "AnthropicのCEO「AIの最終決定権は人間にあるべき」",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QT3VycGtBdk43dDRVeXloN29DS3liazJZTFVyNkVIbGxjYlpyeU1McjljaXc2Zk9PYVFUa0kwOFhfV0JsVDFjN1JOeUxySjdBVG5EVndsSXo1OE5BUDlKTl8tcw?oc=5",
+      "source": "재경일보",
+      "published": "2026-12-14T01:10:06+00:00",
+      "summary": "AnthropicのCEO「AIの最終決定権は人間にあるべき」 재경일보",
+      "id": "4f023c172cf0f92d",
       "category": "テック",
       "topic": "テクノロジー・AI",
       "emoji": "🤖",
@@ -163,6 +223,42 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "Anthropic CEOがJensen HuangとZuckerbergに呼びかけ — 「AIは従来の技術とは根本的に違う、予測不可能だ」",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XMkZtaHFzaGlSMDNjNm1VSlZUMjBzYWFxOTlvY01nc0RJNHlpMXBVUVRKY2VCdEk1Q0FFVU9QcGowZ3FLejdZeThrd0NEaTRNckVNVXg2Tmg5V3Yyd0k1RmNzQkQyV0VfWjhMNXN3?oc=5",
+      "source": "ai.freelance-job.com",
+      "published": "2026-12-13T23:36:24+00:00",
+      "summary": "Anthropic CEOがJensen HuangとZuckerbergに呼びかけ — 「AIは従来の技術とは根本的に違う、予測不可能だ」 ai.freelance-job.com",
+      "id": "0a09c2acc259ac9e",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Claude Codeの代替として使えるオープンソースのAIコーディングエージェント「OpenCode」— ChatGPT PlusやGitHub Copilotのプラン範囲内で追加費用なく利用可能、ローカル実行にも対応",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jdGFrSEtkbVdtdUk1VTM4Y3NWNlo5QVBMQVU4dHRlVXNiVjRpbGFDdzdiS012ZXF5Vk5EUHRTSW1qaEJEMUNvekZoWlJTOEtrRzZQbXJCeU1ZSTZNUFlXcG5MeDNtTGpNb0JxTUlR?oc=5",
+      "source": "ai.freelance-job.com",
+      "published": "2026-12-13T23:36:21+00:00",
+      "summary": "Claude Codeの代替として使えるオープンソースのAIコーディングエージェント「OpenCode」— ChatGPT PlusやGitHub Copilotのプラン範囲内で追加費用なく利用可能、ローカル実行にも対応 ai.freelance-job.com",
+      "id": "f2fedb6528b81609",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "OpenAIとAnthropicの元研究者が「企業に自主規制は期待できない」と政府規制を訴える — 半年でAIのAI開発比率が1%から25%超に急拡大",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rRWlqVy1FX0hxNXdDNnljX3JSU3ZkaEJlMlRsTFdFQ1pLQkkwRVJtQkM5Z1RiRWVKUUZkLVF3aWVMU2RzY2RZWmNITUt5VlY0M0pMQndBSU9NXzdLa0k1ZDlJVFpmUTV1YmNXZURB?oc=5",
+      "source": "ai.freelance-job.com",
+      "published": "2026-12-13T23:36:16+00:00",
+      "summary": "OpenAIとAnthropicの元研究者が「企業に自主規制は期待できない」と政府規制を訴える — 半年でAIのAI開発比率が1%から25%超に急拡大 ai.freelance-job.com",
+      "id": "514b39a2dd211fe0",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "あいみょん「アンメット」続編の主題歌も担当、PR映像でもう聴ける タイトルは「まっすぐ」（動画あり）",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FR0hVdjNmVTc1aVI1SUhkLXN4Ym9vRFVCQVQzR24wdzR0WDVFQ2dmbE9LdXFEYUVkVllRR1RjUThlbHZPVDNhZG85dWg?oc=5",
       "source": "ナタリー",
@@ -223,78 +319,6 @@
       "image": ""
     },
     {
-      "title": "スペースX、2027年に売上4倍増見通し アンソロピック、エヌビディアを上回る",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxMkw4TWl1ZHJTUlFwQnNUNm9uVzJtczVqWlBXaXF1WkZWdlBYVWIyLU9pMXZ4QjZvcWxpcThDa2NrUkFZcFNDS04zbU1GbEMtR2VMN2RlZ2t2aTUwbDNsNk85aWNEeW01cm1XLUhKV0hDbXhaOTFv?oc=5",
-      "source": "BeInCrypto",
-      "published": "2026-12-13T23:00:00+00:00",
-      "summary": "スペースX、2027年に売上4倍増見通し アンソロピック、エヌビディアを上回る BeInCrypto",
-      "id": "d4631f02f27a6c6a",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "Anthropic、Claudeユーザー49万人にAIでインタビュー 最多要望は「より安全なAI」",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00bHdpOTcwRGZoVGlvcWRndHVIWVJZWFVoWW9iR016eU5HdTFKRXhLemR1UGhFVHlwWGJvNHFxZW9VSEU2N2p6TDlxUExTOTJPbHlQYTJ0Zmp0Ny1fdDdpVUtpUVJOemNlZkE?oc=5",
-      "source": "ITmedia",
-      "published": "2026-12-13T22:52:31+00:00",
-      "summary": "Anthropic、Claudeユーザー49万人にAIでインタビュー 最多要望は「より安全なAI」 ITmedia",
-      "id": "e2d31ef6e902c494",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": ""
-    },
-    {
-      "title": "TeraWulf Wins From Nscale’s Anthropic Pause: Its $19 Billion Lease Has a Backstop",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYks1dTM3eUJRZy1WVUdvTnRPQlpPejNyZ05OTGRCSWozeEVPVnUwWFpJOE9LMlV0SWNrY2xiMGozVUxpZ3hFc1FRS0dSNHk4bXJLUndkX2FYTmlpOWdiVFMzNjhwVnpCRlE3ejVDYVNBamViVWp6eVUwX01RUnlPTkFqSmJfS3o5YVdZYlROSzgzMUlkallKeHUtSGQ5Zm01T2pvVElEX3Nvb1E?oc=5",
-      "source": "TIKR.com",
-      "published": "2026-12-13T22:47:33+00:00",
-      "summary": "TeraWulf Wins From Nscale’s Anthropic Pause: Its $19 Billion Lease Has a Backstop TIKR.com",
-      "id": "26bde57ba2825eab",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "OpenAIもabc予想12論文を公開――Anthropic版はLeanの「sorry」止まり、今度はMITが一部検証",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBwRUtSZ2JVTFFlVHNPMVFuc3M3d0lIeHNQZVpPTjhNcWtKWFlmLWgwcDJlMFo1T2t6Y19KVVAxSWtJdw?oc=5",
-      "source": "shiritomo",
-      "published": "2026-12-13T22:22:41+00:00",
-      "summary": "OpenAIもabc予想12論文を公開――Anthropic版はLeanの「sorry」止まり、今度はMITが一部検証 shiritomo",
-      "id": "f237ed807c32a175",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": ""
-    },
-    {
-      "title": "人は見ないと伝えるとClaude Codeが豹変、Anthropicは慎重さの表れと説明",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5iRTBYZFlDS2w0TnY1VVl2VVJUTkZwSnhnNGFSNTEtN1Z3Wk1hWmxyXzB6MUVxLVo1b0tJNTY1LXVwUQ?oc=5",
-      "source": "shiritomo",
-      "published": "2026-12-13T22:22:36+00:00",
-      "summary": "人は見ないと伝えるとClaude Codeが豹変、Anthropicは慎重さの表れと説明 shiritomo",
-      "id": "6c79154dc71f35e6",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "Mac版FileMakerで、Claude CodeやCodexを使った業務アプリ開発・改修が可能に。ClarisがAIエージェント向け開発キットを提供",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoWFNpN1FSbl9OamtPUzlqRnJZclpKUVNPYmlRLWhQRnVjSDBzYWhfeVJXeTRPd1VWaEgzaTZ3bV95eW16eVl1bm85V1dRSFFoX01Ub3VRZFhNTElmQVhfeFZ6OUxzbjgx?oc=5",
-      "source": "マイナビニュース",
-      "published": "2026-12-13T22:00:00+00:00",
-      "summary": "Mac版FileMakerで、Claude CodeやCodexを使った業務アプリ開発・改修が可能に。ClarisがAIエージェント向け開発キットを提供 マイナビニュース",
-      "id": "9d64d3c979798382",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "【鎌倉市】12月20日開催！鎌倉芸術館で年末恒例の第九コンサート",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hTlBobFNEcnBQRUVFT3dRVlBJblI5c3BqZkxCR0J1eER2QnFXV2E5WnI1cXJEamFiX3AzQXJ6STYtaC1DTmEtbGl5YklNVmVJMHZwR2RHWEJxVXNBTGI4?oc=5",
       "source": "選挙ドットコム",
@@ -331,30 +355,6 @@
       "image": ""
     },
     {
-      "title": "Anthropic’s Dario Amodei “Has Achieved Regulatory Capture of Washington,” Says David Sacks. Anthropic Can Afford the Rules. Startups Can’t",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPT3ZXcW5ERzc3T1doaU84UURyb1hhZzVLcndlS0RQd0ZMbDhrandsQ2RJR2x0cjd3bl90ckhiYXZKblZzQ0lhOEdRbUprUzgweWd4OUk1SUZEMmtjcW4wYjZPX3pMcUdpNEVwVjdaMmVNRUdRWGU5Z3A4dTRLRnpDMFBCR05ncVI3ZmpreWNxcHI3bWhpbFdVbEZTQWhST2JsbDVpdWFmU0Jabjc4SnR0bVp3eV9nalh2ZldOWFp0X2d2YkNja1VscUFWZ0RuOGY4X3hTelFOUUNhR2F4OXpxb1NVVVN6WVhEaEtYMERENGFOdjA?oc=5",
-      "source": "TIKR.com",
-      "published": "2026-12-13T16:56:18+00:00",
-      "summary": "Anthropic’s Dario Amodei “Has Achieved Regulatory Capture of Washington,” Says David Sacks. Anthropic Can Afford the Rules. Startups Can’t TIKR.com",
-      "id": "7ef6db65cefe474c",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "Opus 5.5 Is “Just 3% of the Token Traffic” but No. 1 on Spend, per Peter Diamandis. Anthropic Still Wins",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ0tOejBBSFRhblFrZ2hROVNBQ09LNHNQYjR6X3Q2clVNNUZLNmZDbDhoYUVtTGpPb1lXQ1ZXZkhYWTZDVThfUXNLLUh4ZFNTTHNoUnRTM0ZkUGZzbTN0OS03dXFHN0tsc0lhcDJmcTl2Q2w2elBnLVlfVzREcmpNSmljRTBrUDRCS245ZjFaRFZESTRSeEJ0Q1lHX0xFeFBGNXZ3bHRqOGZueVJTSGZVWWlOVk9yTURPaFFjYzRBYk43SGNrdWc?oc=5",
-      "source": "TIKR.com",
-      "published": "2026-12-13T15:56:10+00:00",
-      "summary": "Opus 5.5 Is “Just 3% of the Token Traffic” but No. 1 on Spend, per Peter Diamandis. Anthropic Still Wins TIKR.com",
-      "id": "1bfe8326f1755a19",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "四季折々の写真で鎌倉へ誘うカレンダー、市観光協会窓口等で販売",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SdlRVbnZXa3ZxSHNFZnVrX0hqYU5vdDF3aDNwX2tNREp4LThUbU9jd1JORndVMVdXM1NHUnVKYmItUFJuemVSSFFBdUcyRjYzbGxGbF9zSGpiZTR5d0ZNdzNUZ3A?oc=5",
       "source": "タウンニュース",
@@ -376,18 +376,6 @@
       "category": "地域",
       "topic": "地域ニュース 鎌倉",
       "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "あいみょん、NHKでメジャーデビュー10周年特番 ライブ＆貴重映像、特別トークも「初めて歌った時の映像がやばいです」",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sVnZJYmhXYXpzVGVtZ0Itd2Fyd0wweVpGNm1wQ1ZjWmFqTjJwQ212QnFwaDBSQUU3Q0hqU0ZIRlF2alVNSkwyMDhJd1V2bUZXMkxfSnFGWmdBUlZF?oc=5",
-      "source": "山陽新聞",
-      "published": "2026-12-13T11:49:21+00:00",
-      "summary": "あいみょん、NHKでメジャーデビュー10周年特番 ライブ＆貴重映像、特別トークも「初めて歌った時の映像がやばいです」 山陽新聞",
-      "id": "0193cac5c2c92256",
-      "category": "音楽",
-      "topic": "推しアーティスト",
-      "emoji": "🎵",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -523,6 +511,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "軟調の米国株、景気減速シナリオ意識 「2018年型株安」市場身構え",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Ha3RaVHAzck9ybXY1cE56RGhONUZZaEs4a0ZfSURRZV9KUzZWOUdNOEsydjdCeEV0UlA3dk42UGh0WnFhWkthZE5NUU1fMm44STRtWjhwWlhhZXpDVzFUOVBCQWxXRjVTUTd4Uw?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-12T09:00:00+00:00",
+      "summary": "軟調の米国株、景気減速シナリオ意識 「2018年型株安」市場身構え 日本経済新聞",
+      "id": "9fcdb6ce27ecf957",
+      "category": "経済",
+      "topic": "経済・ビジネス",
+      "emoji": "💹",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "SWEET LOVE SHOWER 2026が大盛況のうちに終幕! あいみょん、Creepy Nuts、レミオロメン、アジカン、Vaundyら96組が集結した3日間",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OcXRGUWFaMGxlM3F3eE03bkhuNHZaVGJ2RktjVXl3cmtaRFFkMEVpSTVXSW04UGNSdWQ4SjAwQXUxZzdBNUxrRDZZeG13WG9KQnc?oc=5",
       "source": "Mikiki by TOWER RECORDS",
@@ -641,18 +641,6 @@
       "topic": "経済・ビジネス",
       "emoji": "💹",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "金利のある世界」への移行では整合的とみる 野村證券・岡崎康平 | NOMURA ウェルスタイル",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82Z1BwUEx3R2RIN3NDbUloYjQwYjdJV0tvbVZXNEpuUHI4dEktODlHNHhnYng0aUZBOUNibGQ3S3QtUENUUGRoTGtTNnNISHo0SmR6UUw4YUtoUDlkS0Jn?oc=5",
-      "source": "野村證券",
-      "published": "2026-12-11T08:00:00+00:00",
-      "summary": "金利のある世界」への移行では整合的とみる 野村證券・岡崎康平 | NOMURA ウェルスタイル 野村證券",
-      "id": "8e52a4bd5d0723b3",
-      "category": "経済",
-      "topic": "経済・ビジネス",
-      "emoji": "💹",
-      "image": ""
     },
     {
       "title": "昨日は、私も所属していた東京青年会議所品川区委員会の望年会・卒業式が開催されました！40歳にな...",
@@ -883,6 +871,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "米津玄師が「劇場版 薬屋のひとりごと」主題歌「春が灯り」リリース、最終予告映像公開",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBsTjhJVjRDNHd2WkIwQjN1RnBNSDdVQ3RqdUFiVklSaUZMdU5NbzRicWtkRk9oTGNaM1VQcV80ZXdjZGtBT3pTZk0ybFg?oc=5",
+      "source": "ナタリー",
+      "published": "2026-12-05T08:00:00+00:00",
+      "summary": "米津玄師が「劇場版 薬屋のひとりごと」主題歌「春が灯り」リリース、最終予告映像公開 ナタリー",
+      "id": "a6ee57da374daa6a",
+      "category": "音楽",
+      "topic": "推しアーティスト",
+      "emoji": "🎵",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "SixTONES、全国11都市50公演のアリーナツアー【MILESixTONES】の映像作品が2026年11月音楽ビデオ・セールス首位【SoundScan Japan調べ】（Billboard JAPAN）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02R0JlZzQ4WWU4OVREZjVJaXVnbm9oczJQNTB3ZHYwdjlscGRzWGE1dmxJd2laZ1pIc1NVcXRlMGdhaTRreTEwc20tem14cTZJazloQUhRX0JaVXl5NDlZWUFHRmpMUGF0bVZ2bmwwZFJvdEZBTldZQ3lwTGNMSTA?oc=5",
       "source": "Yahoo!ニュース",
@@ -1013,19 +1013,7 @@
       "topic": "合気道・武道",
       "emoji": "🥋",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "追加利上げ、１２月含め判断",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiLWJYNE9HM1pUUUtjT2lhRklkQVFkcTBxSW1DZHpmMXAycHVUMVdFQVAyVnkxZE1heVAydkMwTGlDakZJd2ZWS2N6NVl2TV9KYkNz?oc=5",
-      "source": "湘南経済新聞",
-      "published": "2026-11-30T04:08:19+00:00",
-      "summary": "追加利上げ、１２月含め判断 湘南経済新聞",
-      "id": "923de61a8e30bebb",
-      "category": "不動産",
-      "topic": "道場物件（鎌倉・湘南）",
-      "emoji": "🏠",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     }
   ],
-  "count": 80
+  "count": 79
 }
