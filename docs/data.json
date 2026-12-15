@@ -1,6 +1,6 @@
 {
   "app_title": "MyNews",
-  "generated_at": "2026-12-15T16:09:42.706272+00:00",
+  "generated_at": "2026-12-15T17:10:13.834516+00:00",
   "categories": [
     "音楽",
     "不動産",
@@ -38,7 +38,7 @@
       "name": "地域ニュース 品川",
       "category": "地域",
       "emoji": "📍",
-      "count": 5
+      "count": 4
     },
     {
       "name": "地域ニュース 鎌倉",
@@ -66,6 +66,18 @@
     }
   ],
   "items": [
+    {
+      "title": "PostHogが攻撃を受け、OpenAI・Google・AnthropicのAPIキー329件が流出",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMlJHLUk0enJrNjFHV3dvSTFuM1VhUGx0MS1CYWJJZGRkbldZRjJrdU9EWkRUV04yU0lNZHhBNlFlM1pidVdXMEtIT2R5NzZqc2dQbUIwckR3X2hhOXJsYUhmaEZ5N2tDclJPd1ZwVERxWlg4czJXWkI3eGZqNUxfZmdFTkY1QW9mSHJIVg?oc=5",
+      "source": "Pasquale Pillitteri",
+      "published": "2026-12-15T16:30:52+00:00",
+      "summary": "PostHogが攻撃を受け、OpenAI・Google・AnthropicのAPIキー329件が流出 Pasquale Pillitteri",
+      "id": "f74e867d4d3a3e49",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
     {
       "title": "「今後10年以内にAIが全人類を殺す確率は10％を超えるのか？」という疑問にAnthropicのダリオ・アモデイCEOが回答",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45X1MzSzNfY1VfRDM3djFGdERGVU55cU9WYjlhTmd1VlBEYmZheHl2enk4aG54ems2R1ZBMHRxdThRVElCYUpaOHd3OHFNWFlZMXhWUExNYUJ5U1pFbEc1RWM0R3J0cllxMzVxeXA5QU45SThrNnFZa2hOUkE?oc=5",
@@ -109,30 +121,6 @@
       "published": "2026-12-15T14:10:02+00:00",
       "summary": "KDDIアイレット、「Claude Partner Network」リセラープログラムにローンチパートナーとして参画 Infoseek",
       "id": "a7c09b3322536e3a",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "Power Education「Claude活用研修」｜Microsoft 365で学ぶ3Step",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82UHU3RVJGX0VVTEJESlJkNzhHdzlLRWNzeUpibVFGMzlzMW00M0hkenVqc0UzQkkzMFBsSXU0TEV1anBIYnJUSWFCb0NEeU1OeF84SlFLaGpQVU5QNG5Z?oc=5",
-      "source": "ライブドアニュース",
-      "published": "2026-12-15T13:03:15+00:00",
-      "summary": "Power Education「Claude活用研修」｜Microsoft 365で学ぶ3Step ライブドアニュース",
-      "id": "f1a71e69290dded7",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "Power Education「Claude活用研修」｜Microsoft 365で学ぶ3Step (2026年12月15日掲載)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15VV80a29CSmJrYUJpQURFS2djaFRhQ3VPUS0wUXh6ck9jYXVwcTVMUm05RkYwam1uYnBkbVdYa3ozWmdnZUljdC1YM1FvYWl5aThUNnlWT1FTMHEzYVE?oc=5",
-      "source": "ライブドアニュース",
-      "published": "2026-12-15T13:03:15+00:00",
-      "summary": "Power Education「Claude活用研修」｜Microsoft 365で学ぶ3Step (2026年12月15日掲載) ライブドアニュース",
-      "id": "012eca0a266a71e8",
       "category": "テック",
       "topic": "テクノロジー・AI",
       "emoji": "🤖",
@@ -265,6 +253,18 @@
       "published": "2026-12-15T09:25:00+00:00",
       "summary": "DeepSeekの新モデル、価格はClaudeの33分の1 AI自ら演算子を書いてNvidiaに追走 BigGo ファイナンス",
       "id": "aed3d1cb0ff1e794",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "プレスリリース：日立の営業部門は、生成AI「活用率100%」をどう実現したのか。日立製作所のAIアンバサダー・大山友和氏が「組織で使いこなす」具体策を特別講演＜イプロスAI 2027 冬・1/28・聴講無料＞（PR TIMES）",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55eWtJbmRadTI3WEphZVE2dkNJNjhIVHRjQWhyQ0trTDNaOFAySEZuZzFaR0tXTEwtZFNtUEpvalIwZ0dnWjltZzNaRkdJWlBZdHZGVWs0V2lCN1JhVkVCbDBJV3QyM1NF?oc=5",
+      "source": "毎日新聞",
+      "published": "2026-12-15T09:23:14+00:00",
+      "summary": "プレスリリース：日立の営業部門は、生成AI「活用率100%」をどう実現したのか。日立製作所のAIアンバサダー・大山友和氏が「組織で使いこなす」具体策を特別講演＜イプロスAI 2027 冬・1/28・聴講無料＞（PR TIMES） 毎日新聞",
+      "id": "12b035d9b004143a",
       "category": "テック",
       "topic": "テクノロジー・AI",
       "emoji": "🤖",
@@ -583,18 +583,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "米津玄師「薬屋のひとりごと」主題歌MV公開、本編ネタバレ含むフルアニメーション映像（動画あり）",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYR0swMkNjT2tSelVoUXhucG82ZXRySEdWaGpyaWVKUExEalpoN19CMzJZdUpHUUNIa01LX3RnYklVWmNzYlNlWGV6Zjg?oc=5",
-      "source": "ナタリー",
-      "published": "2026-12-14T11:00:00+00:00",
-      "summary": "米津玄師「薬屋のひとりごと」主題歌MV公開、本編ネタバレ含むフルアニメーション映像（動画あり） ナタリー",
-      "id": "1a6406b9abee5991",
-      "category": "音楽",
-      "topic": "推しアーティスト",
-      "emoji": "🎵",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "東京・品川区 防災行政無線で誤報 「立会川が警戒水位を超えました」区が公式Xでお詫び（ABEMA TIMES）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Pa1RlXy1WOTBfTWxsS1E0ZVo0YVo2M1NsYjR3TVNMRktRYi1ISnVhb2Z5Z0FDMzBPcFkwX19ONDNibTJFb3lrOENFbWctWHhXRUtldXBtNGhudzN5TEhIdnlnN0dZa0hHWVBTZDY1bUFhWTN3UFZEZnlKOXVXd2s?oc=5",
       "source": "Yahoo!ニュース",
@@ -604,6 +592,18 @@
       "category": "地域",
       "topic": "地域ニュース 品川",
       "emoji": "📍",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "【若者支援、中小企業支援、訪問介護支援の条例が否決😭】本日、板橋区議会第四回定例会が閉会しました。",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPcjdtQTVkWmd5RVJWXzlyUm1ZUFFkTVdzakh0ZmxDMHlSQkRvV3JJc3F0ektxZnRMZGQ4cXJXUUxxWkRuM1dpREVwblRwVWRZeGk1RHN5VTlNZ3M2VXc?oc=5",
+      "source": "選挙ドットコム",
+      "published": "2026-12-14T08:23:07+00:00",
+      "summary": "【若者支援、中小企業支援、訪問介護支援の条例が否決😭】本日、板橋区議会第四回定例会が閉会しました。 選挙ドットコム",
+      "id": "a8e8c133411ad8b7",
+      "category": "経済",
+      "topic": "経済・ビジネス",
+      "emoji": "💹",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -799,6 +799,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "米津玄師 JUNKツアー2025 全公演セットリストまとめ",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1veXZzQm9vM2xKYVMxZW9JZFM2aUxpUFlmWDhTMUVJOHRnN3d6UVhBeU9fTW8ycGJqUjVHeFp3VkExNEZsWmlkUFN3?oc=5",
+      "source": "もとりょこblog -",
+      "published": "2026-12-12T14:04:11+00:00",
+      "summary": "米津玄師 JUNKツアー2025 全公演セットリストまとめ もとりょこblog -",
+      "id": "993b1e40e75e65db",
+      "category": "音楽",
+      "topic": "推しアーティスト",
+      "emoji": "🎵",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "ダナン・ペンチャック・シラットは、2026年の世界選手権で金メダルを獲得することを目指している。",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQXpoMG9LbEpvTDdhZUxKdnRLdE9iTWVhYTg5bHhuRjJfWEJFeENIVmdGWmJXblAxTUkxNkpXeUhTTDFsUXoyTHRkV0xxT1FBVzM4MzZnMF9GVDZPMXJDUUllT0JralJYSnZ4aGlNWjdXclJCYWtmTjVJdXVyTHpDRXRGRW03RnJTX0ZQN3Y5TTI?oc=5",
       "source": "Vietnam.vn",
@@ -847,27 +859,15 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "日銀会合後、原油高で日本経済・日本株はどうなるか 注目材料と当面シナリオ 野村證券ストラテジストが解説",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCUVRqMUR2MWRMbFZkbDRsUjNQdnpPZXdWOW1LR3FGTUZZcFFPakNEUElXN1ZGMVRHSjhvcUY5TXJVbGxIRVR2dFNUM1B6b1BwazZiSWRJUURZNWdvbnlv?oc=5",
-      "source": "野村證券",
-      "published": "2026-12-11T08:00:00+00:00",
-      "summary": "日銀会合後、原油高で日本経済・日本株はどうなるか 注目材料と当面シナリオ 野村證券ストラテジストが解説 野村證券",
-      "id": "f8f2c60d67acffd4",
-      "category": "経済",
-      "topic": "経済・ビジネス",
-      "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "昨日は、私も所属していた東京青年会議所品川区委員会の望年会・卒業式が開催されました！40歳にな...",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RenAwQTVXQ2pfMVB4d29KMTdYLUN1M2h2M1lfNWZROUFTVmVUbzFWdDRlaGlYWGxhRnJTSE9wcVd2YWltU0JxWmExT0luRjRJT3ZaU3NkQWpWLTJ2WGc?oc=5",
-      "source": "選挙ドットコム",
-      "published": "2026-12-11T04:37:32+00:00",
-      "summary": "昨日は、私も所属していた東京青年会議所品川区委員会の望年会・卒業式が開催されました！40歳にな... 選挙ドットコム",
-      "id": "e7e627a8c7459897",
-      "category": "地域",
-      "topic": "地域ニュース 品川",
-      "emoji": "📍",
+      "title": "【ライブレポ】モーニング娘。'26 小田さくら、横浜アリーナで卒業公演「超 Heartful 11 コスモス」開催 全33曲と和洋折衷の卒業ドレスで15年の活動に幕",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CS2lXQjVZQUQyNERfdXhscFhHdEV2bmVncEZsa1pENENoVTBJazlEOGx1TWRSUjZvQXRjZjh0bjB5d05KVHgwRU9XVQ?oc=5",
+      "source": "日刊エンタメクリップ",
+      "published": "2026-12-11T14:11:00+00:00",
+      "summary": "【ライブレポ】モーニング娘。'26 小田さくら、横浜アリーナで卒業公演「超 Heartful 11 コスモス」開催 全33曲と和洋折衷の卒業ドレスで15年の活動に幕 日刊エンタメクリップ",
+      "id": "15cfeed36c66f94c",
+      "category": "音楽",
+      "topic": "ライブ・コンサート全般",
+      "emoji": "🎤",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -919,6 +919,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "Hey! Say! JUMP JUMPdate!横浜アリーナ全公演セットリストまとめ",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE83UEVpQ0NzQVZsSUNsa2VCR0lCWmdPNmhuZ1NoYnlSMmdPQURneS1yQ2cyT19rYkJObGlLMWptZlY0cm94WW44Zmp3?oc=5",
+      "source": "もとりょこblog -",
+      "published": "2026-12-09T05:26:42+00:00",
+      "summary": "Hey! Say! JUMP JUMPdate!横浜アリーナ全公演セットリストまとめ もとりょこblog -",
+      "id": "868554e5882a043b",
+      "category": "音楽",
+      "topic": "ライブ・コンサート全般",
+      "emoji": "🎤",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "テンポス梅田店12月14日オープン。JR東西線・北新地駅から徒歩1分、梅田駅前の好立地に出店",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93RUhZVW1VRU14YmdUYUZONHBPbVQtb0NUUk5HYXhiano1UGllQnRTZjdKRmlJclJ6SGtpT1JXUG5Dai1IbF9UVTdoRDhWem5UX1ZxSkhJME0?oc=5",
       "source": "東奥日報社",
@@ -967,30 +979,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "横浜アリーナ公演を収録し、初回盤・通常盤で特典映像が異なる！Aぇ! group LIVE DVD「Aぇ! group LIVE TOUR 2026 Runway」 (2026年12月8日掲載)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50V1ZpX2QzR1otQ1ZVUlR6dWJLZTE5UndRcnFDV3pORXJyZUF1RGhDR0lRbllnSkdsQ2NybGg2N3BXbTRZS0NPQTVaRzZOdVBsY3FYUjdqWHBzTWIwVnc?oc=5",
-      "source": "ライブドアニュース",
-      "published": "2026-12-08T06:37:15+00:00",
-      "summary": "横浜アリーナ公演を収録し、初回盤・通常盤で特典映像が異なる！Aぇ! group LIVE DVD「Aぇ! group LIVE TOUR 2026 Runway」 (2026年12月8日掲載) ライブドアニュース",
-      "id": "e9b4bdcf949c9ee9",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "ユーミン（松任谷由実）のライブ倍率・当落2026｜「THE WORMHOLE TOUR」の一般発売・公式トレード",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QWU9naUtDUGFSYmN1dno2TWVpejM3RnRoc2RfeVRNaFFJb1NpYWQxdEhQRGhabWVCVzhvTzdUOHhja0U4SHR4MW9fYw?oc=5",
-      "source": "LIGNEA",
-      "published": "2026-12-07T22:11:04+00:00",
-      "summary": "ユーミン（松任谷由実）のライブ倍率・当落2026｜「THE WORMHOLE TOUR」の一般発売・公式トレード LIGNEA",
-      "id": "59b6f43cc700de93",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "厚別区青少年武道大会",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HZl8xV1dOWFc0VlpuS0FFa1M5THlNT1cwbzJpeVFiZktucks4c0dEajRBSjJ6d0NGYnlsenVSNER4d3JLRGZ3ZmdkZzJKQ0dsT29NSXA1bGs0OU1CTWtfNUFvbTg?oc=5",
       "source": "札幌市",
@@ -1003,5 +991,5 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     }
   ],
-  "count": 78
+  "count": 77
 }
