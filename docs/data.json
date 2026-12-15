@@ -1,6 +1,6 @@
 {
   "app_title": "MyNews",
-  "generated_at": "2026-12-15T13:08:20.925780+00:00",
+  "generated_at": "2026-12-15T14:08:49.276262+00:00",
   "categories": [
     "音楽",
     "不動産",
@@ -26,7 +26,7 @@
       "name": "道場物件（品川・大田）",
       "category": "不動産",
       "emoji": "🏠",
-      "count": 1
+      "count": 2
     },
     {
       "name": "道場物件（鎌倉・湘南）",
@@ -38,7 +38,7 @@
       "name": "地域ニュース 品川",
       "category": "地域",
       "emoji": "📍",
-      "count": 6
+      "count": 5
     },
     {
       "name": "地域ニュース 鎌倉",
@@ -163,6 +163,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "DeepSeekの新モデル、価格はClaudeの33分の1 AI自ら演算子を書いてNvidiaに追走",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XMldiWTlaYW9sNnZybVpZT25icjcxek1DQ3U5MGUtenlMUWctQmI0UE1vVkVkQmtQakQ2VURoZE80RzlyM2Y4cDZnY1dYY1dCN0hyeE14R05kbWtZZFpldVFLQWc0dVdPVzBpUlVsNHctVTFI?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-15T09:25:00+00:00",
+      "summary": "DeepSeekの新モデル、価格はClaudeの33分の1 AI自ら演算子を書いてNvidiaに追走 BigGo ファイナンス",
+      "id": "aed3d1cb0ff1e794",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "Anthropic、最強の内部モデルの展開を一時停止：能力が基準を10ポイント超過、不正率は最大59%",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rMU1EU2hiWms1MjdYTmtYeGFuQldrMC1wTVFkMFlYQXdvVWtUYktBQVpUYzA0Q3F6SHBISVVyWm9saF9Bcks4bExMZWRIWFllZzdweUdsNXgtbE9RWVB6bWxTNWxsVWRCUEdpLUNnLWh5SVRK?oc=5",
       "source": "BigGo ファイナンス",
@@ -265,18 +277,6 @@
       "published": "2026-12-15T08:55:03+00:00",
       "summary": "iPhoneとAndroid向けClaudeのウィジェット機能が登場、プロンプトひとつで作成 Pasquale Pillitteri",
       "id": "bbf605852094782a",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "NEC、Claude Partner Networkの正規リセラーとして、Claudeの提供から業務への定着までを一貫して支援",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55T0wyYVQyeXJhdDVBa085V1plOFhpTTgwenBDNUJXT3BsTXhQZFpFZVFyaHVZcUlGajBuWkUzNnExQmZpUVEzV3FHYWtJbmkxZ1pReVVfV01saWpaNzFwVWowS3lWY0dTTGtfNjNKd0RrZmZobXRUNVk1UQ?oc=5",
-      "source": "ニコニコニュース",
-      "published": "2026-12-15T08:48:23+00:00",
-      "summary": "NEC、Claude Partner Networkの正規リセラーとして、Claudeの提供から業務への定着までを一貫して支援 ニコニコニュース",
-      "id": "f6b0e1af5dd0db94",
       "category": "テック",
       "topic": "テクノロジー・AI",
       "emoji": "🤖",
@@ -400,18 +400,6 @@
       "category": "経済",
       "topic": "経済・ビジネス",
       "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "（東京）品川区勝島１丁目で体液かけ　１２月１４日",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaXA0ZzVlMVFldlJGb1B5R2ROY3JQNy1hb0NuLTdqSnVBQk50Y3pBa1prdGFMNy1Oa0FDYXRoaVI0bTItVWl4X2VnbC1WWXN3MzVuRG9qajV5MG1NdlluR2Qxb004anBMeTRjZ3NLYlMxanJ0blFnY1R5emhvUzlHQi1QUTNtYk9XTklreEg2Q1U0ajlSQXRhWU93WC3SAaIBQVVfeXFMTVZpZ3V1MGdyM2VqUHVqb2ZHNGF3SEpLc0s2TGFtVEVmb1Rjb3Zpc3Z5aTNfTnRJQjdHcFoxQmpQcVAwNTlGaE1PWmdhdmZZZTNBbUFRWm90YnFzdWtBUkNUQzJrVy1ITDhRMUkyMFNTS19WV3RORVVPSGh6c0dVNzdya1FDMGVYR3RiVDA5Q1AzNTgzbmZEamRLYUQxcXRjaE9n?oc=5",
-      "source": "ｄメニューニュース",
-      "published": "2026-12-15T02:31:00+00:00",
-      "summary": "（東京）品川区勝島１丁目で体液かけ １２月１４日 ｄメニューニュース",
-      "id": "586530db05c9279d",
-      "category": "地域",
-      "topic": "地域ニュース 品川",
-      "emoji": "📍",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -595,6 +583,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "【若者支援、中小企業支援、訪問介護支援の条例が否決😭】本日、板橋区議会第四回定例会が閉会しました。",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPcjdtQTVkWmd5RVJWXzlyUm1ZUFFkTVdzakh0ZmxDMHlSQkRvV3JJc3F0ektxZnRMZGQ4cXJXUUxxWkRuM1dpREVwblRwVWRZeGk1RHN5VTlNZ3M2VXc?oc=5",
+      "source": "選挙ドットコム",
+      "published": "2026-12-14T08:23:07+00:00",
+      "summary": "【若者支援、中小企業支援、訪問介護支援の条例が否決😭】本日、板橋区議会第四回定例会が閉会しました。 選挙ドットコム",
+      "id": "a8e8c133411ad8b7",
+      "category": "経済",
+      "topic": "経済・ビジネス",
+      "emoji": "💹",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "東京都、民生委員・児童委員を雇用する事業者に1人10万円の協力金！12月16日から申請受付",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rcElnbGdDZWhEeFR0eS12NmFQckpuSmRxVDljTWxfb2FaQm1jUzJhaTVJdE5TeDVna0JfM0otREJfclExZmhhcTJBNE02eXJyenN2RA?oc=5",
       "source": "創業手帳株式会社",
@@ -721,18 +721,6 @@
       "published": "2026-12-13T19:35:00+00:00",
       "summary": "【大図解で一目瞭然】27年“金利ある世界”が経済と暮らしに与える影響「9大ポイント」を徹底解説！利息は増、ローン負担も増、格差拡大… ダイヤモンド・オンライン",
       "id": "cb6f75b03a2d096a",
-      "category": "経済",
-      "topic": "経済・ビジネス",
-      "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "長期金利2.5%台「骨太ショック」前に 海外勢、高市財政へ懸念後退？",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ka0RhYXJvN3VvamRZNElvNGpXUGlQRWFSWlp1VGFSaGgwZ1BFQ0VnaXFPb21idko0R2lrb3ZoOWFnQzZ5alcwVDNSaVo1dWxHRmRLRmNMcUxCLWlpaXZVdUU5eXB0YzhqYVBXag?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-13T19:30:00+00:00",
-      "summary": "長期金利2.5%台「骨太ショック」前に 海外勢、高市財政へ懸念後退？ 日本経済新聞",
-      "id": "7081d808e8cd8259",
       "category": "経済",
       "topic": "経済・ビジネス",
       "emoji": "💹",
@@ -931,6 +919,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "テンポス梅田店12月14日オープン。JR東西線・北新地駅から徒歩1分、梅田駅前の好立地に出店",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93RUhZVW1VRU14YmdUYUZONHBPbVQtb0NUUk5HYXhiano1UGllQnRTZjdKRmlJclJ6SGtpT1JXUG5Dai1IbF9UVTdoRDhWem5UX1ZxSkhJME0?oc=5",
+      "source": "東奥日報社",
+      "published": "2026-12-09T04:39:40+00:00",
+      "summary": "テンポス梅田店12月14日オープン。JR東西線・北新地駅から徒歩1分、梅田駅前の好立地に出店 東奥日報社",
+      "id": "60d3b90f5a95047c",
+      "category": "不動産",
+      "topic": "道場物件（品川・大田）",
+      "emoji": "🏠",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "武道に打ち込む選手に和菓子をお届け 明日香野が「RF武道空手道中国地区大会」に参加",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UZ1FndW54bjQ5OGxpN3NnX3RHb2Q4Z0tFUGxMMFdRdE44cFVTV2hsTHh3WG9YeFB2RVBwNUM2N0tFc0xRTGFlWUtJV1pidThVMk9z?oc=5",
       "source": "ドリームニュース",
@@ -967,12 +967,12 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "ユーミン（松任谷由実）のライブ倍率・当落2026｜「THE WORMHOLE TOUR」の一般発売・公式トレード",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QWU9naUtDUGFSYmN1dno2TWVpejM3RnRoc2RfeVRNaFFJb1NpYWQxdEhQRGhabWVCVzhvTzdUOHhja0U4SHR4MW9fYw?oc=5",
+      "title": "松田聖子のライブ倍率・当落｜ コンサートチケットの取り方・先行情報",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxMGVqNHlRNHRWdERyZE1EWXVKT1pwazgxRDl4Q19HSzBtbHl0bGs5UWN2dDBiRjllM1FlX1Z1YnlTZ29KR2pUWmJzajVYa0FVU0Iw?oc=5",
       "source": "LIGNEA",
-      "published": "2026-12-07T22:11:04+00:00",
-      "summary": "ユーミン（松任谷由実）のライブ倍率・当落2026｜「THE WORMHOLE TOUR」の一般発売・公式トレード LIGNEA",
-      "id": "59b6f43cc700de93",
+      "published": "2026-12-07T22:09:43+00:00",
+      "summary": "松田聖子のライブ倍率・当落｜ コンサートチケットの取り方・先行情報 LIGNEA",
+      "id": "74ad3e6d46169d73",
       "category": "音楽",
       "topic": "ライブ・コンサート全般",
       "emoji": "🎤",
