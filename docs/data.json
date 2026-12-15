@@ -1,6 +1,6 @@
 {
   "app_title": "MyNews",
-  "generated_at": "2026-12-15T15:09:16.302757+00:00",
+  "generated_at": "2026-12-15T16:09:42.706272+00:00",
   "categories": [
     "音楽",
     "不動産",
@@ -38,7 +38,7 @@
       "name": "地域ニュース 品川",
       "category": "地域",
       "emoji": "📍",
-      "count": 4
+      "count": 5
     },
     {
       "name": "地域ニュース 鎌倉",
@@ -67,6 +67,18 @@
   ],
   "items": [
     {
+      "title": "「今後10年以内にAIが全人類を殺す確率は10％を超えるのか？」という疑問にAnthropicのダリオ・アモデイCEOが回答",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45X1MzSzNfY1VfRDM3djFGdERGVU55cU9WYjlhTmd1VlBEYmZheHl2enk4aG54ems2R1ZBMHRxdThRVElCYUpaOHd3OHFNWFlZMXhWUExNYUJ5U1pFbEc1RWM0R3J0cllxMzVxeXA5QU45SThrNnFZa2hOUkE?oc=5",
+      "source": "GIGAZINE",
+      "published": "2026-12-15T15:27:06+00:00",
+      "summary": "「今後10年以内にAIが全人類を殺す確率は10％を超えるのか？」という疑問にAnthropicのダリオ・アモデイCEOが回答 GIGAZINE",
+      "id": "1da498547cdea77f",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "あいみょん、新アルバムより2週連続で先行配信「オレンジジュース」と「コアラ抱っこしたい」",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE52cWJDR0NUeVZKOW1XcldXazNaMUhxQUhHc05DRkFOMXZYQ2h2dXBhVk16U2o1TjU1R25rUGNxYUY4ckRSM2tvdnpYZ3Q?oc=5",
       "source": "ナタリー",
@@ -76,6 +88,18 @@
       "category": "音楽",
       "topic": "推しアーティスト",
       "emoji": "🎵",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "腰越未来共創組合 街の記憶を１００年先へ 「今昔写真展」開催中",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51UEtmN0hKZC16ZHlXNElPUXpoa0tjMTVhWThENUpMTUZJMmtRMGJSZnBOTVU2bVRxUDJTZWRfN1JDeXdSYldWaGR3Qkd0UkF0REVJWlp3MXBsWmlPb3VDNlRNX04?oc=5",
+      "source": "タウンニュース",
+      "published": "2026-12-15T15:00:00+00:00",
+      "summary": "腰越未来共創組合 街の記憶を１００年先へ 「今昔写真展」開催中 タウンニュース",
+      "id": "3d29351e9d968892",
+      "category": "地域",
+      "topic": "地域ニュース 鎌倉",
+      "emoji": "📍",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -91,24 +115,36 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "Anthropic経済指数：AIで上位層の生産性が6ポイント加速、恩恵は賃金に届かず",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DUF9maFNwY2NCc0tsaXNCRzlfbmxnUUFya2NBZkxXaDgxaDBEWGVLOFJ5OF9Zbm1QQTNyMzJLSjlnZ1VGWDJVTEh6eVNnUGFiNTVTUFlBX01LWjloUlRiU2tnaVJ2VFRBYk4za25CaEtWMl95?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-12-15T12:55:00+00:00",
-      "summary": "Anthropic経済指数：AIで上位層の生産性が6ポイント加速、恩恵は賃金に届かず BigGo ファイナンス",
-      "id": "f2295eddb2e4ab7c",
+      "title": "Power Education「Claude活用研修」｜Microsoft 365で学ぶ3Step",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82UHU3RVJGX0VVTEJESlJkNzhHdzlLRWNzeUpibVFGMzlzMW00M0hkenVqc0UzQkkzMFBsSXU0TEV1anBIYnJUSWFCb0NEeU1OeF84SlFLaGpQVU5QNG5Z?oc=5",
+      "source": "ライブドアニュース",
+      "published": "2026-12-15T13:03:15+00:00",
+      "summary": "Power Education「Claude活用研修」｜Microsoft 365で学ぶ3Step ライブドアニュース",
+      "id": "f1a71e69290dded7",
       "category": "テック",
       "topic": "テクノロジー・AI",
       "emoji": "🤖",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "「今後10年以内にAIが全人類を殺す確率は10％を超えるのか？」という疑問にAnthropicのダリオ・アモデイCEOが回答",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45X1MzSzNfY1VfRDM3djFGdERGVU55cU9WYjlhTmd1VlBEYmZheHl2enk4aG54ems2R1ZBMHRxdThRVElCYUpaOHd3OHFNWFlZMXhWUExNYUJ5U1pFbEc1RWM0R3J0cllxMzVxeXA5QU45SThrNnFZa2hOUkE?oc=5",
-      "source": "GIGAZINE",
-      "published": "2026-12-15T12:25:21+00:00",
-      "summary": "「今後10年以内にAIが全人類を殺す確率は10％を超えるのか？」という疑問にAnthropicのダリオ・アモデイCEOが回答 GIGAZINE",
-      "id": "1da498547cdea77f",
+      "title": "Power Education「Claude活用研修」｜Microsoft 365で学ぶ3Step (2026年12月15日掲載)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15VV80a29CSmJrYUJpQURFS2djaFRhQ3VPUS0wUXh6ck9jYXVwcTVMUm05RkYwam1uYnBkbVdYa3ozWmdnZUljdC1YM1FvYWl5aThUNnlWT1FTMHEzYVE?oc=5",
+      "source": "ライブドアニュース",
+      "published": "2026-12-15T13:03:15+00:00",
+      "summary": "Power Education「Claude活用研修」｜Microsoft 365で学ぶ3Step (2026年12月15日掲載) ライブドアニュース",
+      "id": "012eca0a266a71e8",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Anthropic経済指数：AIで上位層の生産性が6ポイント加速、恩恵は賃金に届かず",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DUF9maFNwY2NCc0tsaXNCRzlfbmxnUUFya2NBZkxXaDgxaDBEWGVLOFJ5OF9Zbm1QQTNyMzJLSjlnZ1VGWDJVTEh6eVNnUGFiNTVTUFlBX01LWjloUlRiU2tnaVJ2VFRBYk4za25CaEtWMl95?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-15T12:55:00+00:00",
+      "summary": "Anthropic経済指数：AIで上位層の生産性が6ポイント加速、恩恵は賃金に届かず BigGo ファイナンス",
+      "id": "f2295eddb2e4ab7c",
       "category": "テック",
       "topic": "テクノロジー・AI",
       "emoji": "🤖",
@@ -145,18 +181,6 @@
       "published": "2026-12-15T10:46:54+00:00",
       "summary": "NEC、Claudeの正規リセラーに―導入から業務定着まで支援 Infoseek",
       "id": "1f85e5b20658ba5c",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "ダリオ・アモデイ氏、重要な決断の前に愛馬へ相談すると明かす：「驚くほど効果的」",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOUs4MVh0YWNwNmhDem1xOHNDa2tRRUY4LXFKMHdQaF9OOHFROVBzWUU4d1pqMEItU29LYWhRNGxoek40STNicG5IYnRwZlV5THF5X0FmTWJqbldSSkk3cXhBeXZPeFpGWFBsX3cxa3NBYjgtYlpYSGJURGNYSW1KUWtndGhORmpvcnpObEhyUDJPLTFhcV9FbVN1Ym1YYm5WMmhQd0hZWU0?oc=5",
-      "source": "Informat.ro",
-      "published": "2026-12-15T10:38:11+00:00",
-      "summary": "ダリオ・アモデイ氏、重要な決断の前に愛馬へ相談すると明かす：「驚くほど効果的」 Informat.ro",
-      "id": "0b89aadcadbcba37",
       "category": "テック",
       "topic": "テクノロジー・AI",
       "emoji": "🤖",
@@ -223,18 +247,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "DeepSeekの新モデル、価格はClaudeの33分の1 AI自ら演算子を書いてNvidiaに追走",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XMldiWTlaYW9sNnZybVpZT25icjcxek1DQ3U5MGUtenlMUWctQmI0UE1vVkVkQmtQakQ2VURoZE80RzlyM2Y4cDZnY1dYY1dCN0hyeE14R05kbWtZZFpldVFLQWc0dVdPVzBpUlVsNHctVTFI?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-12-15T09:25:00+00:00",
-      "summary": "DeepSeekの新モデル、価格はClaudeの33分の1 AI自ら演算子を書いてNvidiaに追走 BigGo ファイナンス",
-      "id": "aed3d1cb0ff1e794",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "Anthropic、最強の内部モデルの展開を一時停止：能力が基準を10ポイント超過、不正率は最大59%",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rMU1EU2hiWms1MjdYTmtYeGFuQldrMC1wTVFkMFlYQXdvVWtUYktBQVpUYzA0Q3F6SHBISVVyWm9saF9Bcks4bExMZWRIWFllZzdweUdsNXgtbE9RWVB6bWxTNWxsVWRCUEdpLUNnLWh5SVRK?oc=5",
       "source": "BigGo ファイナンス",
@@ -247,12 +259,12 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "Anthropic、大規模なClaudeエージェントチームで研究が加速すると判明",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUElwRXRHQ3pyZXdkWUFiU1doVTJXOVA4UTJpRVZ4NWNxc2VQOTdTeEhwMm96Z1VQVUd1V3FGOFBhRXNJQmNLcHh1OTQzZzRTSnhPV18ySEhhQzZzdVJ2X3JsczNpeGZkSVlyX2tpOUJ4TXRoRzRaaE02ZEtlMmVJSTljU1Nlb254c1lDeg?oc=5",
-      "source": "Unite.AI",
-      "published": "2026-12-15T09:18:03+00:00",
-      "summary": "Anthropic、大規模なClaudeエージェントチームで研究が加速すると判明 Unite.AI",
-      "id": "488299d15924662b",
+      "title": "DeepSeekの新モデル、価格はClaudeの33分の1 AI自ら演算子を書いてNvidiaに追走",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XMldiWTlaYW9sNnZybVpZT25icjcxek1DQ3U5MGUtenlMUWctQmI0UE1vVkVkQmtQakQ2VURoZE80RzlyM2Y4cDZnY1dYY1dCN0hyeE14R05kbWtZZFpldVFLQWc0dVdPVzBpUlVsNHctVTFI?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-15T09:25:00+00:00",
+      "summary": "DeepSeekの新モデル、価格はClaudeの33分の1 AI自ら演算子を書いてNvidiaに追走 BigGo ファイナンス",
+      "id": "aed3d1cb0ff1e794",
       "category": "テック",
       "topic": "テクノロジー・AI",
       "emoji": "🤖",
@@ -535,18 +547,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "【鎌倉市】由比ガ浜公会堂でSmilefug CRISTMAS PARTY、12月15日に開催",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JTXEtWWZiMjE0eHZKTEZWQWE3OS0tVXlYUkF6a1lwNlpjdUE1SWVTOWg4NWU1RWM5WDdxUzNrYUtueURZcW5SSGQzSTNnNTZjaDl0c3Z4a2dMa3hsOGFucno0SGxUV1BpQmZXV0k0NA?oc=5",
-      "source": "湘南人",
-      "published": "2026-12-14T20:56:27+00:00",
-      "summary": "【鎌倉市】由比ガ浜公会堂でSmilefug CRISTMAS PARTY、12月15日に開催 湘南人",
-      "id": "59ed4ae5709a09f6",
-      "category": "地域",
-      "topic": "地域ニュース 鎌倉",
-      "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "品川区制80周年記念セレモニー～しながわ80年のハーモニー～（募集締切：1月31日）｜品川区公式ウェブサイト",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS180RFk3eFplNVQySW1LaDYtN05UXzVpVVFPZnBkSFF1V29vT2tYWF90aXlOMlB4dTRURkplSU45RFV2dEZUTGtRcHpybUZzaUlueThtQ29aUkRRTXRSZEx1Ym5hUzFzOEE3VlF3WDZ5RDFGU0lzcTljczRlNHlZUzhn?oc=5",
       "source": "city.shinagawa.tokyo.jp",
@@ -751,6 +751,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "あいみょん、NHKでメジャーデビュー10周年特番 ライブ＆貴重映像、特別トークも「初めて歌った時の映像がやばいです」",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sVnZJYmhXYXpzVGVtZ0Itd2Fyd0wweVpGNm1wQ1ZjWmFqTjJwQ212QnFwaDBSQUU3Q0hqU0ZIRlF2alVNSkwyMDhJd1V2bUZXMkxfSnFGWmdBUlZF?oc=5",
+      "source": "山陽新聞",
+      "published": "2026-12-13T11:49:21+00:00",
+      "summary": "あいみょん、NHKでメジャーデビュー10周年特番 ライブ＆貴重映像、特別トークも「初めて歌った時の映像がやばいです」 山陽新聞",
+      "id": "0193cac5c2c92256",
+      "category": "音楽",
+      "topic": "推しアーティスト",
+      "emoji": "🎵",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "米津玄師、自身最大規模のワールドツアー開催決定 世界11都市14公演で約20万人動員へ",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ucHFXTHNnTjNMVW1QRkxXaDJQbXJTZjdfWjJELTRlNWFicU9YRjZyWW9EVmJaa1hmdUhjRjRCYkRQZ0I0YWV6NTNzakc0dGhQcy1jcUZra2p6MmNHeWl5eGIwUG1CcnA0?oc=5",
       "source": "山陽新聞",
@@ -781,18 +793,6 @@
       "published": "2026-12-13T00:48:43+00:00",
       "summary": "米津玄師、「アイネクライネ」が自身11作目となるミリオンポイントを達成【オリコンランキング】 山陽新聞",
       "id": "f547e6d4363c30b7",
-      "category": "音楽",
-      "topic": "推しアーティスト",
-      "emoji": "🎵",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "米津玄師 JUNKツアー2025 全公演セットリストまとめ",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1veXZzQm9vM2xKYVMxZW9JZFM2aUxpUFlmWDhTMUVJOHRnN3d6UVhBeU9fTW8ycGJqUjVHeFp3VkExNEZsWmlkUFN3?oc=5",
-      "source": "もとりょこblog -",
-      "published": "2026-12-12T14:04:11+00:00",
-      "summary": "米津玄師 JUNKツアー2025 全公演セットリストまとめ もとりょこblog -",
-      "id": "993b1e40e75e65db",
       "category": "音楽",
       "topic": "推しアーティスト",
       "emoji": "🎵",
@@ -847,18 +847,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "【ライブレポ】モーニング娘。'26 小田さくら、横浜アリーナで卒業公演「超 Heartful 11 コスモス」開催 全33曲と和洋折衷の卒業ドレスで15年の活動に幕",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CS2lXQjVZQUQyNERfdXhscFhHdEV2bmVncEZsa1pENENoVTBJazlEOGx1TWRSUjZvQXRjZjh0bjB5d05KVHgwRU9XVQ?oc=5",
-      "source": "日刊エンタメクリップ",
-      "published": "2026-12-11T14:11:00+00:00",
-      "summary": "【ライブレポ】モーニング娘。'26 小田さくら、横浜アリーナで卒業公演「超 Heartful 11 コスモス」開催 全33曲と和洋折衷の卒業ドレスで15年の活動に幕 日刊エンタメクリップ",
-      "id": "15cfeed36c66f94c",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "日銀会合後、原油高で日本経済・日本株はどうなるか 注目材料と当面シナリオ 野村證券ストラテジストが解説",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBCUVRqMUR2MWRMbFZkbDRsUjNQdnpPZXdWOW1LR3FGTUZZcFFPakNEUElXN1ZGMVRHSjhvcUY5TXJVbGxIRVR2dFNUM1B6b1BwazZiSWRJUURZNWdvbnlv?oc=5",
       "source": "野村證券",
@@ -868,6 +856,18 @@
       "category": "経済",
       "topic": "経済・ビジネス",
       "emoji": "💹",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "昨日は、私も所属していた東京青年会議所品川区委員会の望年会・卒業式が開催されました！40歳にな...",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RenAwQTVXQ2pfMVB4d29KMTdYLUN1M2h2M1lfNWZROUFTVmVUbzFWdDRlaGlYWGxhRnJTSE9wcVd2YWltU0JxWmExT0luRjRJT3ZaU3NkQWpWLTJ2WGc?oc=5",
+      "source": "選挙ドットコム",
+      "published": "2026-12-11T04:37:32+00:00",
+      "summary": "昨日は、私も所属していた東京青年会議所品川区委員会の望年会・卒業式が開催されました！40歳にな... 選挙ドットコム",
+      "id": "e7e627a8c7459897",
+      "category": "地域",
+      "topic": "地域ニュース 品川",
+      "emoji": "📍",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -967,6 +967,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "横浜アリーナ公演を収録し、初回盤・通常盤で特典映像が異なる！Aぇ! group LIVE DVD「Aぇ! group LIVE TOUR 2026 Runway」 (2026年12月8日掲載)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50V1ZpX2QzR1otQ1ZVUlR6dWJLZTE5UndRcnFDV3pORXJyZUF1RGhDR0lRbllnSkdsQ2NybGg2N3BXbTRZS0NPQTVaRzZOdVBsY3FYUjdqWHBzTWIwVnc?oc=5",
+      "source": "ライブドアニュース",
+      "published": "2026-12-08T06:37:15+00:00",
+      "summary": "横浜アリーナ公演を収録し、初回盤・通常盤で特典映像が異なる！Aぇ! group LIVE DVD「Aぇ! group LIVE TOUR 2026 Runway」 (2026年12月8日掲載) ライブドアニュース",
+      "id": "e9b4bdcf949c9ee9",
+      "category": "音楽",
+      "topic": "ライブ・コンサート全般",
+      "emoji": "🎤",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "ユーミン（松任谷由実）のライブ倍率・当落2026｜「THE WORMHOLE TOUR」の一般発売・公式トレード",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QWU9naUtDUGFSYmN1dno2TWVpejM3RnRoc2RfeVRNaFFJb1NpYWQxdEhQRGhabWVCVzhvTzdUOHhja0U4SHR4MW9fYw?oc=5",
       "source": "LIGNEA",
@@ -991,5 +1003,5 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     }
   ],
-  "count": 77
+  "count": 78
 }
