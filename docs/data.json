@@ -1,6 +1,6 @@
 {
   "app_title": "MyNews",
-  "generated_at": "2026-12-15T19:52:37.823942+00:00",
+  "generated_at": "2026-12-15T21:28:16.688615+00:00",
   "categories": [
     "音楽",
     "不動産",
@@ -38,7 +38,7 @@
       "name": "地域ニュース 品川",
       "category": "地域",
       "emoji": "📍",
-      "count": 4
+      "count": 5
     },
     {
       "name": "地域ニュース 鎌倉",
@@ -50,7 +50,7 @@
       "name": "合気道・武道",
       "category": "武道",
       "emoji": "🥋",
-      "count": 11
+      "count": 10
     },
     {
       "name": "経済・ビジネス",
@@ -66,6 +66,30 @@
     }
   ],
   "items": [
+    {
+      "title": "「今後10年以内にAIが全人類を殺す確率は10％を超えるのか？」という疑問にAnthropicのダリオ・アモデイCEOが回答",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45X1MzSzNfY1VfRDM3djFGdERGVU55cU9WYjlhTmd1VlBEYmZheHl2enk4aG54ems2R1ZBMHRxdThRVElCYUpaOHd3OHFNWFlZMXhWUExNYUJ5U1pFbEc1RWM0R3J0cllxMzVxeXA5QU45SThrNnFZa2hOUkE?oc=5",
+      "source": "GIGAZINE",
+      "published": "2026-12-15T21:27:55+00:00",
+      "summary": "「今後10年以内にAIが全人類を殺す確率は10％を超えるのか？」という疑問にAnthropicのダリオ・アモデイCEOが回答 GIGAZINE",
+      "id": "1da498547cdea77f",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "景気拡大見通し「来年前半までは」 せいしん経済講演会",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JV1NLM1JmamhmUWVISG44UkZuTkEtSTVKZERlOURqQklhMkJKNzZ3cjE3eTlwTXRfSmRTMTJwQVNQZ1NmalFOWEl5VnpGZw?oc=5",
+      "source": "静岡新聞DIGITAL",
+      "published": "2026-12-15T20:00:00+00:00",
+      "summary": "景気拡大見通し「来年前半までは」 せいしん経済講演会 静岡新聞DIGITAL",
+      "id": "73dd998abd9699a3",
+      "category": "経済",
+      "topic": "経済・ビジネス",
+      "emoji": "💹",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
     {
       "title": "日銀“12月利上げ後”は「27年4月か7月」で中立金利実現!?物価目標は柔軟化の可能性",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1YNDBvdFRQZndxeUNRUkZRTXhUd25pTlVVeTRsSFNYQ0tqV3hRRU1vWDRvV0JvWUtKalJ5VV8wYU5QQ0tYaXBRSXlWM3g?oc=5",
@@ -91,12 +115,12 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "「今後10年以内にAIが全人類を殺す確率は10％を超えるのか？」という疑問にAnthropicのダリオ・アモデイCEOが回答",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45X1MzSzNfY1VfRDM3djFGdERGVU55cU9WYjlhTmd1VlBEYmZheHl2enk4aG54ems2R1ZBMHRxdThRVElCYUpaOHd3OHFNWFlZMXhWUExNYUJ5U1pFbEc1RWM0R3J0cllxMzVxeXA5QU45SThrNnFZa2hOUkE?oc=5",
-      "source": "GIGAZINE",
-      "published": "2026-12-15T18:26:39+00:00",
-      "summary": "「今後10年以内にAIが全人類を殺す確率は10％を超えるのか？」という疑問にAnthropicのダリオ・アモデイCEOが回答 GIGAZINE",
-      "id": "1da498547cdea77f",
+      "title": "Anthropic、ClaudeでSalesforceの一般提供を開始",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS2RVZGJnZUdMX0IwREt6a0NCcmhNeTdmVlJmQWRtNlB4dzNHMTM5dGExU0lqSkcxaDBYdWRkaHFVX0ZKZ3FsZkVwUC13eGlaTlFzMWNwQmowSnhDWTRjcHA3azhDcTlqeWtaWllIdzZ0TTFhVDlDLTcya0I0enBBRkNseHhNYkJ1MWljc2RTNA?oc=5",
+      "source": "Unite.AI",
+      "published": "2026-12-15T18:28:03+00:00",
+      "summary": "Anthropic、ClaudeでSalesforceの一般提供を開始 Unite.AI",
+      "id": "720583a04cbda2b5",
       "category": "テック",
       "topic": "テクノロジー・AI",
       "emoji": "🤖",
@@ -127,6 +151,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "Windows 11のフォトが刷新。使えなくなったインポートをClaudeで作り直す",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JVjJoaDl3N2RpSWw4ZXExUGp4WVZVZTVESXFxV3M3eVNaN3Y4MmhPQjFhWkRZSlNwRHExZWNwZlpZeE1sMmMtOEpWUQ?oc=5",
+      "source": "https://dreamseed.blog/",
+      "published": "2026-12-15T15:00:15+00:00",
+      "summary": "Windows 11のフォトが刷新。使えなくなったインポートをClaudeで作り直す https://dreamseed.blog/",
+      "id": "df447364dfab039e",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "あいみょん、新アルバムより2週連続で先行配信「オレンジジュース」と「コアラ抱っこしたい」",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE52cWJDR0NUeVZKOW1XcldXazNaMUhxQUhHc05DRkFOMXZYQ2h2dXBhVk16U2o1TjU1R25rUGNxYUY4ckRSM2tvdnpYZ3Q?oc=5",
       "source": "ナタリー",
@@ -148,6 +184,18 @@
       "category": "地域",
       "topic": "地域ニュース 鎌倉",
       "emoji": "📍",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "30日間、毎日1本。MetAI、「30日連続プレスリリース」を完走。代表がAIと一緒に原稿と画像を制作し、仕上げと入稿には自社の「Shuire」「プレスポン」を活用",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHRU5NczZjMW1JTTdLa1ZHZDhCMzRPNV9Ub3JkbEE4VjZWWXpCU2o5bE94Smhfa0p4b3VkdXJyck9QSDRqRjE5WURqakZXOWROdlJlQmJJT09vVFU0RU51Z3B1UEJCTTltWlE?oc=5",
+      "source": "PR TIMES",
+      "published": "2026-12-15T14:40:02+00:00",
+      "summary": "30日間、毎日1本。MetAI、「30日連続プレスリリース」を完走。代表がAIと一緒に原稿と画像を制作し、仕上げと入稿には自社の「Shuire」「プレスポン」を活用 PR TIMES",
+      "id": "7f33f008e3e0130f",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -259,42 +307,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "NRI、生成AI「Claude」正規代理店に 全社導入を支援",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9maDVKZ1dLUTQyeDEtNzItUVhVWndLX3hqbHFMMzZpZlhrS05iQWdyRWZBbV9IRU0tVzFSNkx0azlWTkREYVdjOFpzcVdJYnh1Z3JLUy0taTh6SE5oR3VCMnhTLWJ1aml6NFNKTw?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-15T09:36:52+00:00",
-      "summary": "NRI、生成AI「Claude」正規代理店に 全社導入を支援 日本経済新聞",
-      "id": "64458d496bf591b0",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "AnthropicのClaude Code、MetabaseにMCPサーバー経由で接続可能に データ分析でターミナル設定不要",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QcTdhSU5laGU3WGxUSkp6dHhYR0hXbWxsTEE1cERHdjZwUDdodVprRUF0QldNaGpWSnVMeFJGem5JMzRleW9zUFlocXFteEdTV2Fuc2F5YXJDU1k0OGJ1cFNCdVZMeE5yR1k5QWF1aG9SNjk3?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-12-15T09:25:00+00:00",
-      "summary": "AnthropicのClaude Code、MetabaseにMCPサーバー経由で接続可能に データ分析でターミナル設定不要 BigGo ファイナンス",
-      "id": "39380f5a86461bbb",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "Anthropic、最強の内部モデルの展開を一時停止：能力が基準を10ポイント超過、不正率は最大59%",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rMU1EU2hiWms1MjdYTmtYeGFuQldrMC1wTVFkMFlYQXdvVWtUYktBQVpUYzA0Q3F6SHBISVVyWm9saF9Bcks4bExMZWRIWFllZzdweUdsNXgtbE9RWVB6bWxTNWxsVWRCUEdpLUNnLWh5SVRK?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-12-15T09:25:00+00:00",
-      "summary": "Anthropic、最強の内部モデルの展開を一時停止：能力が基準を10ポイント超過、不正率は最大59% BigGo ファイナンス",
-      "id": "bb085bc193e29936",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "SWEET LOVE SHOWER 2026が大盛況のうちに終幕! あいみょん、Creepy Nuts、レミオロメン、アジカン、Vaundyら96組が集結した3日間",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OcXRGUWFaMGxlM3F3eE03bkhuNHZaVGJ2RktjVXl3cmtaRFFkMEVpSTVXSW04UGNSdWQ4SjAwQXUxZzdBNUxrRDZZeG13WG9KQnc?oc=5",
       "source": "Mikiki by TOWER RECORDS",
@@ -373,6 +385,18 @@
       "published": "2026-12-15T08:44:06+00:00",
       "summary": "若者支援・介護の現場＆処遇改善支援・中小企業支援の条例 否決 選挙ドットコム",
       "id": "54aefb12197bdcf8",
+      "category": "経済",
+      "topic": "経済・ビジネス",
+      "emoji": "💹",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "外為17時 円相場、3日続落 一時162円台前半 米利上げ継続を意識",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55RzRSM1cwcENlQlJmS0JYQVlqX3ZDdy1OT1dVM095cXpXdU4tSzNIdDNDWENYWkNSQTFiZ0U0ZkI5b0VKeThZOXdUTXBKZHN5RF9FT1RSOHlIQS1nTkZ3UVliNWI4ZDhKRjl0Vg?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-15T08:25:41+00:00",
+      "summary": "外為17時 円相場、3日続落 一時162円台前半 米利上げ継続を意識 日本経済新聞",
+      "id": "2d82cba1036a448c",
       "category": "経済",
       "topic": "経済・ビジネス",
       "emoji": "💹",
@@ -460,18 +484,6 @@
       "category": "経済",
       "topic": "経済・ビジネス",
       "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "GLAY アリーナツアー2027年公演分アップグレードシート受付開始｜GLAY公式サイト",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01UnJHRUZkWjFrN3JVaVJjYTF2d3pOclBOc2Y5ZndpbVhldE9ZVkRBXzBZcjNFa1hGWEw4R05CX0RValZrc2JabE90N09mYXdiNnc?oc=5",
-      "source": "GLAY公式サイト",
-      "published": "2026-12-15T03:02:22+00:00",
-      "summary": "GLAY アリーナツアー2027年公演分アップグレードシート受付開始｜GLAY公式サイト GLAY公式サイト",
-      "id": "f547c02c5acc6a71",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -727,30 +739,6 @@
       "image": ""
     },
     {
-      "title": "【大図解で一目瞭然】27年“金利ある世界”が経済と暮らしに与える影響「9大ポイント」を徹底解説！利息は増、ローン負担も増、格差拡大…",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9SaTJJODZMQnFuWi1xT3ZzRUtzRWR6NWIyWUFTZENSak05dTVmQlRNaC1mYkFOeDRab3Z1YWdWRXNTeWVqbnZjem10UVA?oc=5",
-      "source": "ダイヤモンド・オンライン",
-      "published": "2026-12-13T19:35:00+00:00",
-      "summary": "【大図解で一目瞭然】27年“金利ある世界”が経済と暮らしに与える影響「9大ポイント」を徹底解説！利息は増、ローン負担も増、格差拡大… ダイヤモンド・オンライン",
-      "id": "cb6f75b03a2d096a",
-      "category": "経済",
-      "topic": "経済・ビジネス",
-      "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "長期金利2.5%台「骨太ショック」前に 海外勢、高市財政へ懸念後退？",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ka0RhYXJvN3VvamRZNElvNGpXUGlQRWFSWlp1VGFSaGgwZ1BFQ0VnaXFPb21idko0R2lrb3ZoOWFnQzZ5alcwVDNSaVo1dWxHRmRLRmNMcUxCLWlpaXZVdUU5eXB0YzhqYVBXag?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-13T19:30:00+00:00",
-      "summary": "長期金利2.5%台「骨太ショック」前に 海外勢、高市財政へ懸念後退？ 日本経済新聞",
-      "id": "7081d808e8cd8259",
-      "category": "経済",
-      "topic": "経済・ビジネス",
-      "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "[お知らせ] 『BTS WORLD TOUR 'ARIRANG' IN JAPA",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yd1FEVS11b0lZaEl5bzJUY2RuTWdQdHZiQ3EwZHdBdXdVNGFFQ2F1QWQ5N256c2NKYnNoVGRiRUlVdVBKZ1d0R2p1bFNwcHg2UkFj?oc=5",
       "source": "Weverse",
@@ -808,18 +796,6 @@
       "category": "音楽",
       "topic": "推しアーティスト",
       "emoji": "🎵",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "ダナン・ペンチャック・シラットは、2026年の世界選手権で金メダルを獲得することを目指している。",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQXpoMG9LbEpvTDdhZUxKdnRLdE9iTWVhYTg5bHhuRjJfWEJFeENIVmdGWmJXblAxTUkxNkpXeUhTTDFsUXoyTHRkV0xxT1FBVzM4MzZnMF9GVDZPMXJDUUllT0JralJYSnZ4aGlNWjdXclJCYWtmTjVJdXVyTHpDRXRGRW03RnJTX0ZQN3Y5TTI?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-12-12T12:19:16+00:00",
-      "summary": "ダナン・ペンチャック・シラットは、2026年の世界選手権で金メダルを獲得することを目指している。 Vietnam.vn",
-      "id": "893c8f9d8f851296",
-      "category": "武道",
-      "topic": "合気道・武道",
-      "emoji": "🥋",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -973,6 +949,30 @@
       "published": "2026-12-08T06:39:22+00:00",
       "summary": "横浜アリーナ公演を収録し、初回盤・通常盤で特典映像が異なる！Aぇ! group LIVE DVD「Aぇ! group LIVE TOUR 2026 Runway」 Dtimes",
       "id": "af14d7ff984f3dd8",
+      "category": "音楽",
+      "topic": "ライブ・コンサート全般",
+      "emoji": "🎤",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "目黒川沿いで「目黒川みんなのイルミネーション2026」",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VbFlDbVR6YkFDNVlPZlBVUV9reFhpd3YzTmJ0aGQteGVhRXRqSU1ZSDB2QTZHemFCWFhuVnh3TkpMQjdtbkpfdzRzVWd1aFZkTTJMd1o0WjlLNTJzT013eDROeUZJeWZpY3c?oc=5",
+      "source": "PR TIMES",
+      "published": "2026-12-08T01:00:02+00:00",
+      "summary": "目黒川沿いで「目黒川みんなのイルミネーション2026」 PR TIMES",
+      "id": "15be6b2b2d11b310",
+      "category": "地域",
+      "topic": "地域ニュース 品川",
+      "emoji": "📍",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "ユーミン（松任谷由実）のライブ倍率・当落2026｜「THE WORMHOLE TOUR」の一般発売・公式トレード",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QWU9naUtDUGFSYmN1dno2TWVpejM3RnRoc2RfeVRNaFFJb1NpYWQxdEhQRGhabWVCVzhvTzdUOHhja0U4SHR4MW9fYw?oc=5",
+      "source": "LIGNEA",
+      "published": "2026-12-07T22:11:04+00:00",
+      "summary": "ユーミン（松任谷由実）のライブ倍率・当落2026｜「THE WORMHOLE TOUR」の一般発売・公式トレード LIGNEA",
+      "id": "59b6f43cc700de93",
       "category": "音楽",
       "topic": "ライブ・コンサート全般",
       "emoji": "🎤",
