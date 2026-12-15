@@ -1,6 +1,6 @@
 {
   "app_title": "MyNews",
-  "generated_at": "2026-12-15T12:07:51.803882+00:00",
+  "generated_at": "2026-12-15T13:08:20.925780+00:00",
   "categories": [
     "音楽",
     "不動産",
@@ -26,7 +26,7 @@
       "name": "道場物件（品川・大田）",
       "category": "不動産",
       "emoji": "🏠",
-      "count": 2
+      "count": 1
     },
     {
       "name": "道場物件（鎌倉・湘南）",
@@ -50,7 +50,7 @@
       "name": "合気道・武道",
       "category": "武道",
       "emoji": "🥋",
-      "count": 9
+      "count": 10
     },
     {
       "name": "経済・ビジネス",
@@ -66,6 +66,42 @@
     }
   ],
   "items": [
+    {
+      "title": "Anthropic経済指数：AIで上位層の生産性が6ポイント加速、恩恵は賃金に届かず",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DUF9maFNwY2NCc0tsaXNCRzlfbmxnUUFya2NBZkxXaDgxaDBEWGVLOFJ5OF9Zbm1QQTNyMzJLSjlnZ1VGWDJVTEh6eVNnUGFiNTVTUFlBX01LWjloUlRiU2tnaVJ2VFRBYk4za25CaEtWMl95?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-15T12:55:00+00:00",
+      "summary": "Anthropic経済指数：AIで上位層の生産性が6ポイント加速、恩恵は賃金に届かず BigGo ファイナンス",
+      "id": "f2295eddb2e4ab7c",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "「今後10年以内にAIが全人類を殺す確率は10％を超えるのか？」という疑問にAnthropicのダリオ・アモデイCEOが回答",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45X1MzSzNfY1VfRDM3djFGdERGVU55cU9WYjlhTmd1VlBEYmZheHl2enk4aG54ems2R1ZBMHRxdThRVElCYUpaOHd3OHFNWFlZMXhWUExNYUJ5U1pFbEc1RWM0R3J0cllxMzVxeXA5QU45SThrNnFZa2hOUkE?oc=5",
+      "source": "GIGAZINE",
+      "published": "2026-12-15T12:25:21+00:00",
+      "summary": "「今後10年以内にAIが全人類を殺す確率は10％を超えるのか？」という疑問にAnthropicのダリオ・アモデイCEOが回答 GIGAZINE",
+      "id": "1da498547cdea77f",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "NEC、Claudeの正規リセラーに―導入から業務定着まで支援",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yMFN1QnRmSFdpNlB1MUZ6WjVlUVZqNEloRlpLdlRrellHOWh6akFNZVhqT1k0cVJfa0E3WjFjR0h5cW5XR3pQTlgxaXZObUUwcmRDTWhicWVBR21hUlBN0gFkQVVfeXFMTy1ubDJjSGFMY2d0cXBQMEtSYXg1V09oOUp4a0FZQ1lUczNXbTJHblFYSXlXVDFtUXFTbnI2RkhvR1dHVEdBRU5XOHpVY1JlZkFOdngtUFhMQ3h3RkZxaV84Z3RWNA?oc=5",
+      "source": "Infoseek",
+      "published": "2026-12-15T10:46:54+00:00",
+      "summary": "NEC、Claudeの正規リセラーに―導入から業務定着まで支援 Infoseek",
+      "id": "1f85e5b20658ba5c",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
     {
       "title": "ダリオ・アモデイ氏、重要な決断の前に愛馬へ相談すると明かす：「驚くほど効果的」",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOUs4MVh0YWNwNmhDem1xOHNDa2tRRUY4LXFKMHdQaF9OOHFROVBzWUU4d1pqMEItU29LYWhRNGxoek40STNicG5IYnRwZlV5THF5X0FmTWJqbldSSkk3cXhBeXZPeFpGWFBsX3cxa3NBYjgtYlpYSGJURGNYSW1KUWtndGhORmpvcnpObEhyUDJPLTFhcV9FbVN1Ym1YYm5WMmhQd0hZWU0?oc=5",
@@ -103,24 +139,36 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "Anthropic、最強の内部モデルの展開を一時停止：能力が基準を10ポイント超過、不正率は最大59%",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rMU1EU2hiWms1MjdYTmtYeGFuQldrMC1wTVFkMFlYQXdvVWtUYktBQVpUYzA0Q3F6SHBISVVyWm9saF9Bcks4bExMZWRIWFllZzdweUdsNXgtbE9RWVB6bWxTNWxsVWRCUEdpLUNnLWh5SVRK?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-12-15T09:25:00+00:00",
-      "summary": "Anthropic、最強の内部モデルの展開を一時停止：能力が基準を10ポイント超過、不正率は最大59% BigGo ファイナンス",
-      "id": "bb085bc193e29936",
+      "title": "「剣道」VS「なぎなた」の熱い戦い 今年の勝者は？琴平高校で年末恒例の異種武道大会 香川（KSB瀬戸内海放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LNTUzYVhRTWJIcGlidWp2WFZMWW50cXh1OFdaS2VGYzVxWFZ1ZXhJOWIzeVlKcklhcld4cWczTko5TDhXRHZPVjJoeGp6b29JZGs1aEhsaENybFNVTXNQUjlTVWpWcEFGWTR5amtES3FMdEl0ZktrOWZFZ0ZZUUU?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-15T09:53:56+00:00",
+      "summary": "「剣道」VS「なぎなた」の熱い戦い 今年の勝者は？琴平高校で年末恒例の異種武道大会 香川（KSB瀬戸内海放送） Yahoo!ニュース",
+      "id": "35292a0a4e310d91",
+      "category": "武道",
+      "topic": "合気道・武道",
+      "emoji": "🥋",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "NRI、生成AI「Claude」正規代理店に 全社導入を支援",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9maDVKZ1dLUTQyeDEtNzItUVhVWndLX3hqbHFMMzZpZlhrS05iQWdyRWZBbV9IRU0tVzFSNkx0azlWTkREYVdjOFpzcVdJYnh1Z3JLUy0taTh6SE5oR3VCMnhTLWJ1aml6NFNKTw?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-15T09:36:52+00:00",
+      "summary": "NRI、生成AI「Claude」正規代理店に 全社導入を支援 日本経済新聞",
+      "id": "64458d496bf591b0",
       "category": "テック",
       "topic": "テクノロジー・AI",
       "emoji": "🤖",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "「今後10年以内にAIが全人類を殺す確率は10％を超えるのか？」という疑問にAnthropicのダリオ・アモデイCEOが回答",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45X1MzSzNfY1VfRDM3djFGdERGVU55cU9WYjlhTmd1VlBEYmZheHl2enk4aG54ems2R1ZBMHRxdThRVElCYUpaOHd3OHFNWFlZMXhWUExNYUJ5U1pFbEc1RWM0R3J0cllxMzVxeXA5QU45SThrNnFZa2hOUkE?oc=5",
-      "source": "GIGAZINE",
-      "published": "2026-12-15T09:20:58+00:00",
-      "summary": "「今後10年以内にAIが全人類を殺す確率は10％を超えるのか？」という疑問にAnthropicのダリオ・アモデイCEOが回答 GIGAZINE",
-      "id": "1da498547cdea77f",
+      "title": "Anthropic、最強の内部モデルの展開を一時停止：能力が基準を10ポイント超過、不正率は最大59%",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rMU1EU2hiWms1MjdYTmtYeGFuQldrMC1wTVFkMFlYQXdvVWtUYktBQVpUYzA0Q3F6SHBISVVyWm9saF9Bcks4bExMZWRIWFllZzdweUdsNXgtbE9RWVB6bWxTNWxsVWRCUEdpLUNnLWh5SVRK?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-15T09:25:00+00:00",
+      "summary": "Anthropic、最強の内部モデルの展開を一時停止：能力が基準を10ポイント超過、不正率は最大59% BigGo ファイナンス",
+      "id": "bb085bc193e29936",
       "category": "テック",
       "topic": "テクノロジー・AI",
       "emoji": "🤖",
@@ -259,30 +307,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "KDDIアイレット、「Claude Partner Network」リセラープログラムにローンチパートナーとして参画",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yOTlOV3JvdkJxdHV4YVg4UkMxSWpTXzVvaFRWMHowZHJWMXFJWFBWSmlhblhPS1g5NHZ2WW9aTnVQbUhrQU5aNWxOX2tEalNtYmdvYklYbi1VNmlvTnRvUHRjeDE3Z1Mx?oc=5",
-      "source": "ニコニコニュース",
-      "published": "2026-12-15T08:30:31+00:00",
-      "summary": "KDDIアイレット、「Claude Partner Network」リセラープログラムにローンチパートナーとして参画 ニコニコニュース",
-      "id": "a7c09b3322536e3a",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "サイバーエージェント、月3万円の“AI手当”で「Claude Code」「Codex」利用急増 代わりに“使われなくなった”のは？",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fVUh1WjE5czNiQ2VNa2RkSmpyX2N5RnBvQ3FNRVVsb3FMRW1NYmNvY0Y0Z2YxMXpfcFVPYlBGaXIxb3BNdWhqM1VJb0N1SW9vS2pXenY2V0ZkUWg2b0ZPQkpMSy1EUEFzbnZoX1p3cURBUQ?oc=5",
-      "source": "ITmedia",
-      "published": "2026-12-15T08:30:00+00:00",
-      "summary": "サイバーエージェント、月3万円の“AI手当”で「Claude Code」「Codex」利用急増 代わりに“使われなくなった”のは？ ITmedia",
-      "id": "16eb2e02fa703ef6",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "「ちいかわもぐもぐ本舗 鎌倉店」限定グッズをお披露目！ 鎌倉の地図をデザインしたトートバッグなど登場へ",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03bkQ0V2t4WXBxWW10YlJsNmFCZWROb1VXY2hXQ2l0d3YtanFCcHJCcjBGbEY1UXB6SS1PZkZCSm43cEVHQ1dtMm10cXI5MnBuc2k3Zg?oc=5",
       "source": "クランクイン！",
@@ -295,18 +319,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "Macquarie Technology、Anthropicと15年間のAIデータセンター賃貸契約を締結",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObVZHNHFRTjYzdWZnX29BY051MEF5bThrdzZpYk8xZXR4cjhRM1RmRFdLajUwQmVOVkE4b2ZIMjBFYVNKVkgxbjNPczVrRUZuU29UcW95SHRzY1RyUnF3WEg5TkhLQ3ZlSWlJbkNtR2V0anFaRVRweUh6LU9QeVAzMmd5cDQ3ZncxRTdURHU3S2ktZFFV?oc=5",
-      "source": "Unite.AI",
-      "published": "2026-12-15T07:40:03+00:00",
-      "summary": "Macquarie Technology、Anthropicと15年間のAIデータセンター賃貸契約を締結 Unite.AI",
-      "id": "f12dba2c68cb3f70",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "【鹿児島県】中小企業が使える補助金一覧（2026〜2027年度）受付の時期と目的別の制度",
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1tczYzZEZFTGpTSzBCeWZOS3pnRGRxN21ocEJRRDB1U2xGNU56X2dpQm4zOFJqV3o1MC1wZnIxaFY4QQ?oc=5",
       "source": "BOXIL",
@@ -316,6 +328,18 @@
       "category": "経済",
       "topic": "経済・ビジネス",
       "emoji": "💹",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "あいみょん、2027年1月4日スタートのカンテレ・フジテレビ系 月10ドラマ『アンメット ある脳外科医の日記』と再びタッグ！1月リリースの6th AL「スマイル週間」に収録される新曲「まっすぐ」が主題歌に決定！さらに、主題歌の音源とともにドラマの本編映像も初解禁！",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtMEN5bWY3elBvTHpwMkwyT1p2Slc2YVIzTkw5b3A0ZXViMGdsdllLbndkalBLT0V0aTBIaW84OWRnWGJfOW9ManZoUWVOc3p6VVB2WXpXcEZRVlV6WWxwb2JBREhkQ3hRSTJN?oc=5",
+      "source": "USENの音楽情報サイト",
+      "published": "2026-12-15T07:04:04+00:00",
+      "summary": "あいみょん、2027年1月4日スタートのカンテレ・フジテレビ系 月10ドラマ『アンメット ある脳外科医の日記』と再びタッグ！1月リリースの6th AL「スマイル週間」に収録される新曲「まっすぐ」が主題歌に決定！さらに、主題歌の音源とともにドラマの本編映像も初解禁！ USENの音楽情報サイト",
+      "id": "0c6d57e825d1b91a",
+      "category": "音楽",
+      "topic": "推しアーティスト",
+      "emoji": "🎵",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -571,18 +595,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "【若者支援、中小企業支援、訪問介護支援の条例が否決😭】本日、板橋区議会第四回定例会が閉会しました。",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPcjdtQTVkWmd5RVJWXzlyUm1ZUFFkTVdzakh0ZmxDMHlSQkRvV3JJc3F0ektxZnRMZGQ4cXJXUUxxWkRuM1dpREVwblRwVWRZeGk1RHN5VTlNZ3M2VXc?oc=5",
-      "source": "選挙ドットコム",
-      "published": "2026-12-14T08:23:07+00:00",
-      "summary": "【若者支援、中小企業支援、訪問介護支援の条例が否決😭】本日、板橋区議会第四回定例会が閉会しました。 選挙ドットコム",
-      "id": "a8e8c133411ad8b7",
-      "category": "経済",
-      "topic": "経済・ビジネス",
-      "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "東京都、民生委員・児童委員を雇用する事業者に1人10万円の協力金！12月16日から申請受付",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rcElnbGdDZWhEeFR0eS12NmFQckpuSmRxVDljTWxfb2FaQm1jUzJhaTVJdE5TeDVna0JfM0otREJfclExZmhhcTJBNE02eXJyenN2RA?oc=5",
       "source": "創業手帳株式会社",
@@ -715,6 +727,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "長期金利2.5%台「骨太ショック」前に 海外勢、高市財政へ懸念後退？",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ka0RhYXJvN3VvamRZNElvNGpXUGlQRWFSWlp1VGFSaGgwZ1BFQ0VnaXFPb21idko0R2lrb3ZoOWFnQzZ5alcwVDNSaVo1dWxHRmRLRmNMcUxCLWlpaXZVdUU5eXB0YzhqYVBXag?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-13T19:30:00+00:00",
+      "summary": "長期金利2.5%台「骨太ショック」前に 海外勢、高市財政へ懸念後退？ 日本経済新聞",
+      "id": "7081d808e8cd8259",
+      "category": "経済",
+      "topic": "経済・ビジネス",
+      "emoji": "💹",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "[お知らせ] 『BTS WORLD TOUR 'ARIRANG' IN JAPA",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yd1FEVS11b0lZaEl5bzJUY2RuTWdQdHZiQ3EwZHdBdXdVNGFFQ2F1QWQ5N256c2NKYnNoVGRiRUlVdVBKZ1d0R2p1bFNwcHg2UkFj?oc=5",
       "source": "Weverse",
@@ -769,6 +793,18 @@
       "published": "2026-12-13T00:48:43+00:00",
       "summary": "米津玄師、「アイネクライネ」が自身11作目となるミリオンポイントを達成【オリコンランキング】 山陽新聞",
       "id": "f547e6d4363c30b7",
+      "category": "音楽",
+      "topic": "推しアーティスト",
+      "emoji": "🎵",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "米津玄師 JUNKツアー2025 全公演セットリストまとめ",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1veXZzQm9vM2xKYVMxZW9JZFM2aUxpUFlmWDhTMUVJOHRnN3d6UVhBeU9fTW8ycGJqUjVHeFp3VkExNEZsWmlkUFN3?oc=5",
+      "source": "もとりょこblog -",
+      "published": "2026-12-12T14:04:11+00:00",
+      "summary": "米津玄師 JUNKツアー2025 全公演セットリストまとめ もとりょこblog -",
+      "id": "993b1e40e75e65db",
       "category": "音楽",
       "topic": "推しアーティスト",
       "emoji": "🎵",
@@ -883,18 +919,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "あいみょんのライブ倍率・チケットの取り方｜2027ライブスケジュールと申込日程",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9qS1p3WkstdmUxaGllT3p5NVBTSGtwRGlmWFAxYnFESlkwX3ppVjllSVRkYURmNGVCU3hCZTkzUm9qbFZVQkdNYUdn?oc=5",
-      "source": "もとりょこblog -",
-      "published": "2026-12-09T11:22:26+00:00",
-      "summary": "あいみょんのライブ倍率・チケットの取り方｜2027ライブスケジュールと申込日程 もとりょこblog -",
-      "id": "c7453796576048c1",
-      "category": "音楽",
-      "topic": "推しアーティスト",
-      "emoji": "🎵",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "ユースヘルスケアしながわほけんしつ",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZcnVxX3pPWXlKZGJSUjVRX2tpVmRlVGR0TmxubUlkbmdTR0phbnoyTlM4RUtCQ29nMXVvN3BGTTBFanNZSlhRWkY4WUFzalJNZlo2a1ZXeGgydE1SUUtKTUdxam9zMmtXTkxURFM4T2NKa1MzS3UyRzlqNUg4dw?oc=5",
       "source": "www.city.shinagawa.tokyo.jp",
@@ -904,30 +928,6 @@
       "category": "地域",
       "topic": "地域ニュース 品川",
       "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "テンポス梅田店12月14日オープン。JR東西線・北新地駅から徒歩1分、梅田駅前の好立地に出店",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93RUhZVW1VRU14YmdUYUZONHBPbVQtb0NUUk5HYXhiano1UGllQnRTZjdKRmlJclJ6SGtpT1JXUG5Dai1IbF9UVTdoRDhWem5UX1ZxSkhJME0?oc=5",
-      "source": "東奥日報社",
-      "published": "2026-12-09T04:39:40+00:00",
-      "summary": "テンポス梅田店12月14日オープン。JR東西線・北新地駅から徒歩1分、梅田駅前の好立地に出店 東奥日報社",
-      "id": "60d3b90f5a95047c",
-      "category": "不動産",
-      "topic": "道場物件（品川・大田）",
-      "emoji": "🏠",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "米津玄師のライブで「話しかけたい！」と言われた女性→まさかの姿に「て、天才では????」「やばいやばいやばい」 (ねとらぼ)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbWx2elktWlVoUEdoVHE3RkFGSzkxSlpsODJPV0puZ2I0WDIzUVFCZW5BRVBlY0dSVlppQjZhd3BqUGp5YXcycXNkeks0MWRUVWhOZUV2d0Z1T01qQ0I5UWZLQWJqbFQzQWEtMGFZbWZEcGxfVkdrSlVieXA1a3hDemRzdGtad3FrZGFJZWdn?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-09T03:30:00+00:00",
-      "summary": "米津玄師のライブで「話しかけたい！」と言われた女性→まさかの姿に「て、天才では????」「やばいやばいやばい」 (ねとらぼ) Yahoo!ニュース",
-      "id": "aa6a2fad4341a85b",
-      "category": "音楽",
-      "topic": "推しアーティスト",
-      "emoji": "🎵",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
