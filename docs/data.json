@@ -1,6 +1,6 @@
 {
   "app_title": "MyNews",
-  "generated_at": "2026-12-17T02:36:25.037934+00:00",
+  "generated_at": "2026-12-17T05:19:58.496683+00:00",
   "categories": [
     "音楽",
     "不動産",
@@ -67,12 +67,192 @@
   ],
   "items": [
     {
+      "title": "東京都、サイバーセキュリティ対策に最大700万円を助成！助成率も2/3に引き上げ",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GQjBaMDl1bUE3aWZtTGdTMnB2bXBxV3pma1YxTWZRck5fVjB0ZENtNVZ5Qkg2U1ZFQmgxdDc4ellWam1rMlhLU3VOZlNGV0ZDN2djY1lXM29xekpQdDQw?oc=5",
+      "source": "創業手帳株式会社",
+      "published": "2026-12-17T05:10:16+00:00",
+      "summary": "東京都、サイバーセキュリティ対策に最大700万円を助成！助成率も2/3に引き上げ 創業手帳株式会社",
+      "id": "d1e12257236d6f95",
+      "category": "経済",
+      "topic": "経済・ビジネス",
+      "emoji": "💹",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "英中銀、連続利上げの公算 政策金利4.25%に",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wa0FYdlZzdFB1VlhnbUFFNXV5Vm82U1lUekVJX3BNaE5oWWg5V1ladHQ2V2hfcFVBaVFGeE00TnpwSVR4ejBVejNNR1lqS2dGajV5YmZrRC03Vi1nb1ZPSi00ODl6SXZTX2pDbA?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-17T04:49:26+00:00",
+      "summary": "英中銀、連続利上げの公算 政策金利4.25%に 日本経済新聞",
+      "id": "c62c2e4e35cb83fd",
+      "category": "経済",
+      "topic": "経済・ビジネス",
+      "emoji": "💹",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "1457万行のLean証明がすべて検証通過、Anthropicは「コード難読化」で数学者から連名の疑問視",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MZ1NGeHlLV2dZR0lFVkd5Yl9vMDlUVVhranFtSVJDY2pRQnJQWWg0djhFOVVtUDRHY1pGZ0tfTi04OUY2eGx6Q09mWXg5c3BKR2E5YzQyZ3NIMmtKZWdSSjlzWEQzVV9QSXRXTjJmZm1Sb3pN?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-17T04:35:00+00:00",
+      "summary": "1457万行のLean証明がすべて検証通過、Anthropicは「コード難読化」で数学者から連名の疑問視 BigGo ファイナンス",
+      "id": "a6c4f10fde1fafb0",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "ChatGPT・Claude・Geminiの利用者は何に不満を持っているのか？Xの投稿約4.9万件を分類した調査レポートを公開",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45U0VzZG5Lb2RpNlQ4Y0l0ODg3TEJLODEwekNKcTkwUllfYkJ0cjdrYjdnUlR4QklycUg5c25tNkpYWExvZElvbUh3LV82UVAtaU1MUFNYQU5kY3QyLUZfdzk0eC0yUFVJYkdDbUxCdFRvU0VmY3daLU8xZw?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-12-17T04:33:20+00:00",
+      "summary": "ChatGPT・Claude・Geminiの利用者は何に不満を持っているのか？Xの投稿約4.9万件を分類した調査レポートを公開 ニコニコニュース",
+      "id": "4955e73c3b3099fa",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "AIO/LLMO分析・対策ツール「AKARUMI」、ChatGPT・ClaudeなどのAIと接続する「MCPサーバー」の正式提供を開始｜課題抽出・施策立案からサイトへの施策実装までをAI上でつなぎこみ",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4cGNCMjNEMVBqS1NCOEtwT1IwTk96X0dQV0c3QXFwQ3EySFlwd0RHUklCZVd5WDlxOGN6bmpMbkVMSkpsdFgyY29WNXRKNm11Q1FQemtmcDJYd2t5V3NoX2hFYVkwWnB6TGN3UzJzYzl5cnhVclE?oc=5",
+      "source": "Excite エキサイト",
+      "published": "2026-12-17T04:15:00+00:00",
+      "summary": "AIO/LLMO分析・対策ツール「AKARUMI」、ChatGPT・ClaudeなどのAIと接続する「MCPサーバー」の正式提供を開始｜課題抽出・施策立案からサイトへの施策実装までをAI上でつなぎこみ Excite エキサイト",
+      "id": "ae50624f81ad6a0c",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Mercorがハッカー攻撃を受け、Anthropicが提携を一時停止、AI訓練データのサプライチェーンに再び懸念",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hbHBuOFFZdlhsOXdNaENlMFgzYmI0M2pCWUZRUGZuSGctY3N4cmVwdFVYQ2ZHNDdGZDU3Y2c3YXJLWHByZDYxOTV4ckVhRS1LZ3M4UlR4Wmk5UWlCdWZiMFotN1J2SzVLSFF3UXNoV1BzZno3?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-17T03:55:00+00:00",
+      "summary": "Mercorがハッカー攻撃を受け、Anthropicが提携を一時停止、AI訓練データのサプライチェーンに再び懸念 BigGo ファイナンス",
+      "id": "ede5736d293a7385",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "アンソロピック、Claudeのアカウントで外部サービスにログインできる機能をベータ提供",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QdEhXNUU2eFpoSkZoRXl6TjJOWmNQSm02TjFhUHRadkNuMHB3N05pYi10UWZZMU1SMVJhcVNhNmdyY0dXUUhxSWJJcEk3S2J4ekFZ?oc=5",
+      "source": "ビジネス+IT",
+      "published": "2026-12-17T03:45:00+00:00",
+      "summary": "アンソロピック、Claudeのアカウントで外部サービスにログインできる機能をベータ提供 ビジネス+IT",
+      "id": "8c18b48caaa83055",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "米津玄師や星野源もコンサートを行ったフォートナイト。今度はBABYMETALが登場（武者良太） - エキスパート",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSVNMSUVBMV9PNkdZTHpoVjRza1BJN2JqS2FQNDVrbF9fR1V1R09rSTdza19BS0tNZmtaQ2dXWVBBZ0UyZ0g0RU43NXdUY3o5LUxlYjdmT1Y3VzEycGluX3NTTEE2dVJycDNzLXdESWhRR19XemV4S1o0dEdVYVRKVXoxTGRpM0VM?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-17T03:26:55+00:00",
+      "summary": "米津玄師や星野源もコンサートを行ったフォートナイト。今度はBABYMETALが登場（武者良太） - エキスパート Yahoo!ニュース",
+      "id": "8de1f45ee0566b48",
+      "category": "音楽",
+      "topic": "推しアーティスト",
+      "emoji": "🎵",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Salesforce in Claudeが正式提供―見積もり・注文に対応、操作の確認は両製品で設定",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aN3lNUGs3alU2Z0JPVFFfSHRZcDlfcm1lSHJDLXdvNDdRN1Y0LVpuUjVTcEMtV1JlT2w5amEwaFI2UmRuMkltWEhSVlBZOGF6NWM5X195dU5ZdzJTVFM1OEpKSdIBaEFVX3lxTE8ySHlueFdSaTBJMmQwVDh4SkRiRERwRVBtMnJpVHZpamZGdW1ielZ6R3k3bU9nNzlScktsVWJpQkJNWW9VeExDNkEzOHI4NzNkaS14cmIxNVdZTXNXSWpWZXNDNUhOdC00?oc=5",
+      "source": "財経新聞",
+      "published": "2026-12-17T03:26:44+00:00",
+      "summary": "Salesforce in Claudeが正式提供―見積もり・注文に対応、操作の確認は両製品で設定 財経新聞",
+      "id": "437d6b13db6adb6d",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "AIがその場でInstagramカルーセルを生成する新機能を提供開始、複数ページのデザインもセットで再利用可能に",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83NnV1RWEta1BQLWFaN2ZtWHhMdkdQVkJUZHJuc3E1MXUyN05tWi15alRFMmVIazM0cnVYRDJjWHl4d3dadTZQdFNhMkpELUN5NlJ4UGZyOWxjSnNMRl91c0NRTGNKX0ZiQVlSb2NOalBOZTZO?oc=5",
+      "source": "Excite エキサイト",
+      "published": "2026-12-17T03:15:00+00:00",
+      "summary": "AIがその場でInstagramカルーセルを生成する新機能を提供開始、複数ページのデザインもセットで再利用可能に Excite エキサイト",
+      "id": "bd5fd70f060d083d",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "米津玄師が語る、創作の原動力──「どうしてそうなんだろう？」ということを考え続ける",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBiWklpY3JrOGVFUTdJMVhZZ2VmQUxoQVhqUFBPVlUtMHhDWFVWaDI1N0VYUC1JX0EyUXo3NHhrQklPRDRlZm9QMWhPQWFNYkxyMEc0aFh4ejNvNS1XTUM4cVlCM19WSXBEMEFmaFR1N2liUUZW?oc=5",
+      "source": "Vogue Japan",
+      "published": "2026-12-17T03:00:00+00:00",
+      "summary": "米津玄師が語る、創作の原動力──「どうしてそうなんだろう？」ということを考え続ける Vogue Japan",
+      "id": "d763dc1994505f37",
+      "category": "音楽",
+      "topic": "推しアーティスト",
+      "emoji": "🎵",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "米4州がOpenAI・Google・Anthropicら主要AI企業を提訴 — 「制御不能」と自社幹部が公言した発言を訴状の証拠に使う異例の構図",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00UTFRNWV1XzlsWENyVjJFYjcyU3NMVU1VaC0zeFdEUG9laHBENzJ6SkdsTkVILXJ1Mm13d2E5eC1JWWg5WjdmczlkcHJWQUNZNjViLTlBc2lTSU54WVVCMFJPVURYYzk5Smw1Q2tn?oc=5",
+      "source": "ai.freelance-job.com",
+      "published": "2026-12-17T02:38:09+00:00",
+      "summary": "米4州がOpenAI・Google・Anthropicら主要AI企業を提訴 — 「制御不能」と自社幹部が公言した発言を訴状の証拠に使う異例の構図 ai.freelance-job.com",
+      "id": "3775df1f7a9c9c89",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "【海外記事紹介】「安全第一」のAnthropicが安全基準を満たせずバーを下げてリリースした — 元内部研究員が宣誓供述書で告発",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHWndicDN5bkFucUxHMF9vME93LVl0TmlTd2gybWVBMExnaEgzb3ZOQ0pVUUJ5cl9DaHBYemdOX1VKbjJ5cEFEQ29ocEFFT3Bsd3pxeFVFaW5aUm1rYmFJcWFZdDRWS3UwZ2JkMjZ3?oc=5",
+      "source": "ai.freelance-job.com",
+      "published": "2026-12-17T02:38:02+00:00",
+      "summary": "【海外記事紹介】「安全第一」のAnthropicが安全基準を満たせずバーを下げてリリースした — 元内部研究員が宣誓供述書で告発 ai.freelance-job.com",
+      "id": "772cc957e2dad2c1",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "Metaが動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」をリリース",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0SjkwU0djUHZGWHQyOFFXUy1hSXVsbXRMb3lpOHhCZUtVblFVMjBXWUM3Nm5BSDZkc3dXNEJBeUdka2hJNHJQMmVnX2dKREJRaTM0WVloaUkyR3NzYm5PX0hOMWJNdUZFOVBIMXFR?oc=5",
-      "source": "au Webポータル",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oS3ZqNnlEUXdRRkZQTWxSX3RQcXFuY0FQV1BCRHNldEdVU0FSNHZkTEF6NmxxbEdNdXJsMV9DblY3TG1HQ1hSOElpQjQ0TTAwQldqaXBUUWo1bUpHRUxRN25B?oc=5",
+      "source": "GIGAZINE",
       "published": "2026-12-17T02:19:00+00:00",
-      "summary": "Metaが動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」をリリース au Webポータル",
+      "summary": "Metaが動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」をリリース GIGAZINE",
       "id": "84d7ac7ce015b03b",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "「生成AI大賞2026」受賞結果を発表グランプリはONESTRUCTION株式会社、他７団体が受賞",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VZmlWd2hFbnBrWWdmTlB0SW9jb0M2czl3b2M1Sjk2WG1ubS1HWml5RTVQckotM2hQQXlnTFNQWFlYcmdkamV6ekQ4enJEeUJHZGdjTGI4dzVtMy1UN2gwOXdLczNLOENmanc?oc=5",
+      "source": "PR TIMES",
+      "published": "2026-12-17T02:00:03+00:00",
+      "summary": "「生成AI大賞2026」受賞結果を発表グランプリはONESTRUCTION株式会社、他７団体が受賞 PR TIMES",
+      "id": "d8f867773ebbd128",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "「ベテランに聞かないと進まない」を解消へ―chai+、熟練者の判断基準を共有する新機能「AIエキスパート」を提供開始",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xR3lWOW9OWlNMYXE3d2JJMmVJS0xOQlQ3ZVo0czJJdmVaZEx6QVdYZUFmSm9aN19sS3pJOG1oMkxUTk4xZ2JvanpQWHo0djBDTi0xb1MxVUxzYW5WaUZVcGxyYlJnTnJlckE?oc=5",
+      "source": "PR TIMES",
+      "published": "2026-12-17T02:00:03+00:00",
+      "summary": "「ベテランに聞かないと進まない」を解消へ―chai+、熟練者の判断基準を共有する新機能「AIエキスパート」を提供開始 PR TIMES",
+      "id": "10a91b650f26c526",
       "category": "テック",
       "topic": "テクノロジー・AI",
       "emoji": "🤖",
@@ -88,138 +268,6 @@
       "category": "地域",
       "topic": "地域ニュース 鎌倉",
       "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "Anthropic、社内でAIエージェント約4万3000体が同時稼働",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWmxmbnprWjZ4RUNwcmViV2ZPdE5BMDdPdEE3bnJTcFMyT21CUmhPdWZhaVNhUjd6WTk0bFhzUzB1aDFhaEMycno0SlJJcjgzb3JhVmR3WnF6S1RIamN2b1V0ODJteTNkcnJleUNpNk1SQUllT0xSZXBvamhGSDNQc21ld1dUeU5xSFNKX0RUc1V3djhGWmxnQU1zUXpKb0wzb3o2blpxdE0?oc=5",
-      "source": "디지털투데이",
-      "published": "2026-12-17T01:42:05+00:00",
-      "summary": "Anthropic、社内でAIエージェント約4万3000体が同時稼働 디지털투데이",
-      "id": "2b028a22ee6b60f1",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "Anthropic、AI普及の雇用影響を分析 生産性向上も失業率・賃金への影響は限定的",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSjhtZk9aNHFPRWRvdXBsS2Z5V01hNDJDcXJJRnRpdzU4ZzV0SDY3QkJIRmNsQUNCZE1MeGFiZHJpZkdZYjBTYXc1aWxWTTRIRlBIRDNZOFFUaktoeTZoR1JqWlpiT0ZqNngtTjBiR0ZoRlRPUXNIbEhxZ3JOem9hVEF1TDNTSHlUQ3dQVk05cHR1TG5GcndFcmJjdDZRTWdYRmg4RHVVYWQ5b0kwVi1ITTRVU2M4RWxaaDJHajYzMm05RWttS2tJ?oc=5",
-      "source": "디지털투데이",
-      "published": "2026-12-17T01:41:33+00:00",
-      "summary": "Anthropic、AI普及の雇用影響を分析 生産性向上も失業率・賃金への影響は限定的 디지털투데이",
-      "id": "942d907cd1a8629b",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "Claude Code、音声会話が可能に。APIキーなどを隠す「配信モード」も",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nS050a1RjWDJIYmlTRlRDMnZMelVOcHZCZ19HUTFiZThqa25OeFhOdjVQeUJzVG44WWhlS05lWUxrc2NkYzN6bjZKTXNCYk1LR3RfdWx3c2NsaklfVWF1aGh3cw?oc=5",
-      "source": "PC Watch",
-      "published": "2026-12-17T01:33:05+00:00",
-      "summary": "Claude Code、音声会話が可能に。APIキーなどを隠す「配信モード」も PC Watch",
-      "id": "67b53710f587e98c",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "4つの州の司法長官がAlphabet・Anthropic・Google・OpenAI・Meta・SpaceX・Alibaba・DeepSeek・Moonshot AI・Z.aiを相手に訴訟を提起、最先端AIを規制するための法律は既に存在すると主張",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUENieWQzdEFFYmxGay10UFk1WmVFb00yTlFtOS1kQjRsTHY3YWxqdHN4NGhkUkJROFRXV3pKOEI4bWJsV1RBNF9SeEVyZEl2dnRYR29NWWVsV0UtcWlKUDVUX1VVV3AyZmd6MmFmcXVaUlhLM19BYzlkTG16QVl6M05HQTJxZw?oc=5",
-      "source": "GIGAZINE",
-      "published": "2026-12-17T01:33:00+00:00",
-      "summary": "4つの州の司法長官がAlphabet・Anthropic・Google・OpenAI・Meta・SpaceX・Alibaba・DeepSeek・Moonshot AI・Z.aiを相手に訴訟を提起、最先端AIを規制するための法律は既に存在すると主張 GIGAZINE",
-      "id": "90bd47f398f5bda1",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "1/19 オンライン開催：【EC×Claude実践道場】Claudeに任せたEC運営、１か月でどう変わった？ AIの波に乗り遅れないための次の一手",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lWm8zRE1MSGZYUDBxcVp5U2hsSUdGUC13ZXVMX0EwNS13NlRlX09mSHM0dm9QRGszMnRJNm1fY0NWV1FkNl9jTklOM2ZKdjNUd1h6TnpHcw?oc=5",
-      "source": "コマースピック",
-      "published": "2026-12-17T01:00:35+00:00",
-      "summary": "1/19 オンライン開催：【EC×Claude実践道場】Claudeに任せたEC運営、１か月でどう変わった？ AIの波に乗り遅れないための次の一手 コマースピック",
-      "id": "f04dd8e03aec7caf",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "複雑な売り方に強い販売管理「Scalebase」、新機能「AI帳票」をリリース。データからAIが帳票を作成し、修正も言葉で頼むだけ",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqVDNhcVE2MmxzVnZWTkVMQWNwMUZ5QTU1dTZHR2pEWUcydkpfeVdoTUltQmJzakhETlNuclk0RDhWeC1UbzV3ZVNxNllBc2VlNXhWZWp2Xy05bkJjVzVQOGhLdUYwYW4tTVE?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-12-17T01:00:02+00:00",
-      "summary": "複雑な売り方に強い販売管理「Scalebase」、新機能「AI帳票」をリリース。データからAIが帳票を作成し、修正も言葉で頼むだけ PR TIMES",
-      "id": "b5615aec0d8eb4eb",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "サイオステクノロジー、クラウドワークフロー「グルージェントフロー」で新機能「モデル作成支援」を提供開始",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYcVFZVUMtR0RLdTk0N3V6anhmMUZvUWJ5UVNwTWg1dzFlYmRibkF4aWN3cThiM0FkckhwZ1JjNTQxb2hzWHo0QjFqbzYtTzJQZlBWZHBXSmZpVHQ1VUkxTVhrZnV5SkpoU0E?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-12-17T01:00:02+00:00",
-      "summary": "サイオステクノロジー、クラウドワークフロー「グルージェントフロー」で新機能「モデル作成支援」を提供開始 PR TIMES",
-      "id": "fada1cf31154ab96",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "AnthropicとArmが統一インターフェース規格を共同推進、AIエージェントが産業用ロボットやセンサーを直接操作へ",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41TzEzUURtMXhoZkR6dnRqTUFRU09NLUtZYkpUQ1pYRzBHXzY1NlZnVkRqalJHbS0yQkFpX3lnRlZxMFNDWkMzbERjdnMtSEtaMHlMRGVRN0llRlUtNkI2djZFbjNzbHp2X2JpZ084NV9ERHUz?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-12-17T00:35:00+00:00",
-      "summary": "AnthropicとArmが統一インターフェース規格を共同推進、AIエージェントが産業用ロボットやセンサーを直接操作へ BigGo ファイナンス",
-      "id": "2c1f524d54a871e8",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "Power Education「Claude活用研修」｜Microsoft 365連携で組織のAI定着を学ぶ実践研修 (2026年12月17日掲載)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40V2hMd0d4UkdPUDcxeDFlWkstd1BDZWYxMF8yWUhXZjkxMUk1V0NVLWM2MXhPUmRRMUg3cXRqaXhIT3djOWQxN2QwaWlVQjgwbXpSMWRHZUFQYWpLMGc?oc=5",
-      "source": "ライブドアニュース",
-      "published": "2026-12-16T23:53:49+00:00",
-      "summary": "Power Education「Claude活用研修」｜Microsoft 365連携で組織のAI定着を学ぶ実践研修 (2026年12月17日掲載) ライブドアニュース",
-      "id": "adba6f1287c1c09c",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "SpaceXとAnthropicが調達額の大半を占拠した2026年IPO市場 — 「兆ドル規模の上場」が現実になった年、他の新規上場企業は明暗が分かれる",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBczJUS0FPWFlfVWZaZW1ZM1RKR0VDbXRrZzhKRENDX1dybFlSNl8xbU95VWdzRElHSWlHam90amt2OHhrQlphRUZDS0hNbWZyZVFXY0R1ZUhDTzl0YUZPQWtFeVMxTHVGRU53Wk1B?oc=5",
-      "source": "ai.freelance-job.com",
-      "published": "2026-12-16T23:38:00+00:00",
-      "summary": "SpaceXとAnthropicが調達額の大半を占拠した2026年IPO市場 — 「兆ドル規模の上場」が現実になった年、他の新規上場企業は明暗が分かれる ai.freelance-job.com",
-      "id": "12673baa22d1bbc5",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "AnthropicがAI開発者への「外部監査員の常駐義務化」を提言 — 自己申告では信用できない時代の安全保証とは",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vc3BQMEtBVVNuUUZUVTloVmd2THBBeTFocjNHXzZoQzgtSHdQUURQU0pMOWNlQTZwVkhzZXhINDQ1Vm9ZWXR3SEk4dl9HeUloYThwel9ERWc4V1ljXzVSdkN4R2ZoUHgzbTAtSWJB?oc=5",
-      "source": "ai.freelance-job.com",
-      "published": "2026-12-16T23:37:58+00:00",
-      "summary": "AnthropicがAI開発者への「外部監査員の常駐義務化」を提言 — 自己申告では信用できない時代の安全保証とは ai.freelance-job.com",
-      "id": "5af9ede0ab601eb3",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -331,6 +379,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "補助金・支援制度を紹介する業種別のチラシを公開しました",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zSE9HTXpSLWtRdHFlaUR5dUJ3NEd5eXlNNUNxc1R0eURtS3ZkVVBXT2FIVEFodEpPOUNGQ3AtM3Z5WW5HcFJpWmt4aWNvYmNwS2RRbzBlbmY?oc=5",
+      "source": "中小企業庁 ミラサポplus",
+      "published": "2026-12-16T06:04:02+00:00",
+      "summary": "補助金・支援制度を紹介する業種別のチラシを公開しました 中小企業庁 ミラサポplus",
+      "id": "64442d364ec08a32",
+      "category": "経済",
+      "topic": "経済・ビジネス",
+      "emoji": "💹",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "あいみょん、新曲2曲を2週連続配信 新アー写＆弾き語りCDの裏側映像も (クランクイン！)",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYXI0c0ZkUURMWWRzQ3FOYTF5SFR6amV1aWxYcEVRZ3ozQmk1WXR3MFFfeWdXS1hhM0IxR1ItR2lRTDVlSWVSWl9LVkdGNjZNOEJFdVpIczkwTHBLNGdadDJNWXBlblBZSzZkVGZBQktnUjAtRzlvMnFFYnRadmZUU18yNnREbU95eXJUVWl3?oc=5",
       "source": "Yahoo!ニュース",
@@ -344,7 +404,7 @@
     },
     {
       "title": "あいみょん、新曲2曲を2週連続配信 新アー写＆弾き語りCDの裏側映像も - 音楽 - ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwVFpjVXZoNkZHZW8wVC0wRXhsN0xMelNna040dUNaZ1ZkaGxTUU9wdk1XY2tYZHl5ODhqOFBvclRGcEVLNDJhVVhoeG0xZTA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE15YnRUZm9mV1hlWE9QbEZZQ1c2NEpDY3R3Tk1VWGJ4ejJRU1JvLVJtUmpTVjRzZmxfbERkZHdOd1BKNzUtS1BheWM1by0?oc=5",
       "source": "クランクイン！",
       "published": "2026-12-16T05:55:00+00:00",
       "summary": "あいみょん、新曲2曲を2週連続配信 新アー写＆弾き語りCDの裏側映像も - 音楽 - ニュース クランクイン！",
@@ -439,15 +499,15 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "日銀“12月利上げ後”は「27年4月か7月」で中立金利実現!?物価目標は柔軟化の可能性",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1YNDBvdFRQZndxeUNRUkZRTXhUd25pTlVVeTRsSFNYQ0tqV3hRRU1vWDRvV0JvWUtKalJ5VV8wYU5QQ0tYaXBRSXlWM3g?oc=5",
-      "source": "ダイヤモンド・オンライン",
-      "published": "2026-12-15T19:12:00+00:00",
-      "summary": "日銀“12月利上げ後”は「27年4月か7月」で中立金利実現!?物価目標は柔軟化の可能性 ダイヤモンド・オンライン",
-      "id": "3a4dcd3fc637bc5a",
-      "category": "経済",
-      "topic": "経済・ビジネス",
-      "emoji": "💹",
+      "title": "米津玄師、「アイネクライネ」が自身11作目となるミリオンポイントを達成【オリコンランキング】",
+      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQUDNnaWgtQVVKTy1FOHB5NU9MX0NnY0VhbTI1aXl5TVZaaXJ1YklmQ0xMek1hNklHbFlXeVJzME9FeDlTYThla2x1V0wyaHRCZTBiTGVWVjJBbUxockNiWm1pdi1jdXZCcGg5bWVxYi1VX2V3Y3RicmxyZEh2RUhabjJ1X29oQTA1SWNMM3o0NjVhOVNmRk9kck45eTh2Rk94Rjg3MDNsWEswLXNqVVJxQ0tRaDVvdENmZElYWEw1b1RhMjFfN3EyWUJQb0tRU2VIZ3NkcEhsclBYUFROQmVNUUhnTEZKclA2dU9nSXRCRGxvRkFIT2IxVU5FaUxhZ0RYbFd2YjNWSXZFMV9FX09jMmdOdWtEd1RTR3FBMGthOEtpSF9GWTdReFVFaDhMYmZkakdXUXhDMTJKMzZld25sdHgyeFpIYV9mRzNSaHh3?oc=5",
+      "source": "山陽新聞",
+      "published": "2026-12-15T19:19:38+00:00",
+      "summary": "米津玄師、「アイネクライネ」が自身11作目となるミリオンポイントを達成【オリコンランキング】 山陽新聞",
+      "id": "f547e6d4363c30b7",
+      "category": "音楽",
+      "topic": "推しアーティスト",
+      "emoji": "🎵",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -484,18 +544,6 @@
       "category": "経済",
       "topic": "経済・ビジネス",
       "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "米津玄師、「アイネクライネ」が自身11作目となるミリオンポイントを達成【オリコンランキング】",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9fVHVBbWhqVElwU3BJRWxZcHEtZFQxeWdVaF9obnFHZFN1R0kta2ZnTGRWNS1nSzgzaEpYaUdOb04wVGZqd3hsU0N3aE96WXVnNklsWWliZGxRUEQwZTJTREdhRm9MMTgwUFM2aGIxOXlDQQ?oc=5",
-      "source": "山陽新聞",
-      "published": "2026-12-15T17:48:38+00:00",
-      "summary": "米津玄師、「アイネクライネ」が自身11作目となるミリオンポイントを達成【オリコンランキング】 山陽新聞",
-      "id": "f547e6d4363c30b7",
-      "category": "音楽",
-      "topic": "推しアーティスト",
-      "emoji": "🎵",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -595,18 +643,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "日本国債、海外投資家が買い 長期金利2.5%「骨太ショック」前に低下",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zYVh4dGtRTHZIS25VWndLZG9JYUZMakVzc3lQbnRTU3hjWVZxaFQ5YVFfQVBpNFRlNkJ4YWxhYVRRbXQ0NnFVdHZuMnRLLUM0ckNjWG1Zd3AtbDczR2JyV0VWLTc1YmI1ZkxZRg?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-15T09:00:00+00:00",
-      "summary": "日本国債、海外投資家が買い 長期金利2.5%「骨太ショック」前に低下 日本経済新聞",
-      "id": "6d1ec28d8abfbd64",
-      "category": "経済",
-      "topic": "経済・ビジネス",
-      "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "「ちいかわもぐもぐ本舗 鎌倉店」限定グッズをお披露目！ 鎌倉の地図をデザインしたトートバッグなど登場へ",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83RjI4MVlsNW53bWFUU3lIaGhnTW5ScjFhV1hQOUw5OEpfLWJSX25KSk50V2JjVzBzV041aGJtWkd0T3M0TFlUQkltM3Q5MVJjeVg5NWlhRQ?oc=5",
       "source": "クランクイン！",
@@ -616,18 +652,6 @@
       "category": "地域",
       "topic": "地域ニュース 鎌倉",
       "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "【鹿児島県】中小企業が使える補助金一覧（2026〜2027年度）受付の時期と目的別の制度",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1tczYzZEZFTGpTSzBCeWZOS3pnRGRxN21ocEJRRDB1U2xGNU56X2dpQm4zOFJqV3o1MC1wZnIxaFY4QQ?oc=5",
-      "source": "BOXIL",
-      "published": "2026-12-15T07:04:41+00:00",
-      "summary": "【鹿児島県】中小企業が使える補助金一覧（2026〜2027年度）受付の時期と目的別の制度 BOXIL",
-      "id": "7b34545576d7c89b",
-      "category": "経済",
-      "topic": "経済・ビジネス",
-      "emoji": "💹",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -787,30 +811,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "12月14日以降にも発売がある、静岡県内で開催予定のライブ・コンサート情報まとめ／2027年2月・高橋優、4月・あいみょん、5月・アイナ・ジ・エンドも！",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtTkFZR280Z2h3bWxaaVlvOU9BTWp1Q0VMU2tUaUVQTHJpMHVBbXRoS051UnIxZ3RWTEdmRGZTa1RldFpETy00QTRHNmZIT0RuSGxwTDJUd3FOYW1PYjlRdXNsYnRVVVBNeXNQMzVwYTFPVUVlb05BRzJB0gF_QVVfeXFMT0FZRlJNZjh4c2dEVGRrNGJzR09FN3lPRGotbEVub3BhT2xsZkhsR0k0Wkk5WUxKaWRSZW1Md1BxOG1tUm50cmVla1lLZ3AtVHZtWnltWkpzR09PNXZGSzh3TmppTWhnUTNxSWlBYktMNmtkcndyOExGYVRXUmc3RQ?oc=5",
-      "source": "ｄメニューニュース",
-      "published": "2026-12-14T00:53:01+00:00",
-      "summary": "12月14日以降にも発売がある、静岡県内で開催予定のライブ・コンサート情報まとめ／2027年2月・高橋優、4月・あいみょん、5月・アイナ・ジ・エンドも！ ｄメニューニュース",
-      "id": "94ce006d02bcacb8",
-      "category": "音楽",
-      "topic": "推しアーティスト",
-      "emoji": "🎵",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "あいみょん「アンメット」続編の主題歌も担当、PR映像でもう聴ける タイトルは「まっすぐ」（動画あり）",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FR0hVdjNmVTc1aVI1SUhkLXN4Ym9vRFVCQVQzR24wdzR0WDVFQ2dmbE9LdXFEYUVkVllRR1RjUThlbHZPVDNhZG85dWg?oc=5",
-      "source": "ナタリー",
-      "published": "2026-12-13T23:30:00+00:00",
-      "summary": "あいみょん「アンメット」続編の主題歌も担当、PR映像でもう聴ける タイトルは「まっすぐ」（動画あり） ナタリー",
-      "id": "8aa67ef9a85049d2",
-      "category": "音楽",
-      "topic": "推しアーティスト",
-      "emoji": "🎵",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "[お知らせ] 『BTS WORLD TOUR 'ARIRANG' IN JAPA",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yd1FEVS11b0lZaEl5bzJUY2RuTWdQdHZiQ3EwZHdBdXdVNGFFQ2F1QWQ5N256c2NKYnNoVGRiRUlVdVBKZ1d0R2p1bFNwcHg2UkFj?oc=5",
       "source": "Weverse",
@@ -823,12 +823,12 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "忍者コスプレで当日参加OK！「くの一武道大会 丹波 福知山の段」",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rLXFlQzVlRVVyZFhfTlBDenk4NlVES0lWWjRjRS0weUFWQUtPQnNISUFwOGI1SUZiejNabWVBQndlUHhwZTlhZHZUNWRGVnJkUUw1ZNIBWkFVX3lxTFBLeHVUVnF6dXJiVzlOaXg0RDZXTkc3WGVacm9QS0pCZ1E2N3Frc0IyRE9qcW9jMEg0V0FnVW53cmRfWFpmVTdOLThNbHhxcnBTVDluNG5CQm40QQ?oc=5",
-      "source": "ウォーカープラス",
-      "published": "2026-12-13T08:00:00+00:00",
-      "summary": "忍者コスプレで当日参加OK！「くの一武道大会 丹波 福知山の段」 ウォーカープラス",
-      "id": "1638e8084470e732",
+      "title": "【ドッカンバトル】 天下一大武道大会での交戦・トランクス（青年期）の評価",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVVZIVlFyTkpfbzNSeWU2b3dIYWU5WXR3eGhoUDJFRXVvNGdDd0RhQkRzcEV4SmlBQThBcGNlMXcwNUJPQVBIbEI1VHAyUXhpZG5IamI5dWhqTHMyQU1sT2NaeWNaX1U1TTIwR0JlN0VxLWlnTUxXdlR6OGFwdmptU25mbGJta3Q2aUF2eTAycWUyWHRqNmJIb2VJWk5iNmpJM3dhYzZtTDRPVnRXNGUwMFZR?oc=5",
+      "source": "神ゲー攻略",
+      "published": "2026-12-13T12:00:07+00:00",
+      "summary": "【ドッカンバトル】 天下一大武道大会での交戦・トランクス（青年期）の評価 神ゲー攻略",
+      "id": "1a145955d0dfc46d",
       "category": "武道",
       "topic": "合気道・武道",
       "emoji": "🥋",
@@ -979,6 +979,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "ユーミン（松任谷由実）のライブ倍率・当落2026｜「THE WORMHOLE TOUR」の一般発売・公式トレード",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QWU9naUtDUGFSYmN1dno2TWVpejM3RnRoc2RfeVRNaFFJb1NpYWQxdEhQRGhabWVCVzhvTzdUOHhja0U4SHR4MW9fYw?oc=5",
+      "source": "LIGNEA",
+      "published": "2026-12-08T08:00:00+00:00",
+      "summary": "ユーミン（松任谷由実）のライブ倍率・当落2026｜「THE WORMHOLE TOUR」の一般発売・公式トレード LIGNEA",
+      "id": "59b6f43cc700de93",
+      "category": "音楽",
+      "topic": "ライブ・コンサート全般",
+      "emoji": "🎤",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "横浜アリーナ公演を収録し、初回盤・通常盤で特典映像が異なる！Aぇ! group LIVE DVD「Aぇ! group LIVE TOUR 2026 Runway」",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4yOURXdUNlaWJDbDcxQTIzX2tFdEhxWGJWeGstUTFKRGZidjh1UWtyTTl5eXJsaVN6OU5kU1RfOFN0dDNIbnc?oc=5",
       "source": "Dtimes",
@@ -1000,18 +1012,6 @@
       "category": "地域",
       "topic": "地域ニュース 品川",
       "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "M!LK『シャカリキレボリューション』 「ツアーファイナル・1/17(日)横浜アリーナ公演」U-NEXTで独占生配信決定！ 【告知動画】公開！！",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM2dqd1JkMlQtdVNxc2QyQVlVRXVRQTd5UUdhRXhLYk9CLXBka29ESmFhZWhDMXJWVmZSc2NIM3RqQWEzWkJfVU5uTHBUbXRCQ0J6anRlQXBSbWhrRVhhXzlYRmRnNTF4RmlJeG92VmVNeTI0NzgxRVJuODNjcmgzMXpYVDRQdXM?oc=5",
-      "source": "J-CAST ニュース",
-      "published": "2026-12-05T08:00:00+00:00",
-      "summary": "M!LK『シャカリキレボリューション』 「ツアーファイナル・1/17(日)横浜アリーナ公演」U-NEXTで独占生配信決定！ 【告知動画】公開！！ J-CAST ニュース",
-      "id": "6ce05b3dc34113c4",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
