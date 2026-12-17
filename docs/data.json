@@ -1,6 +1,6 @@
 {
   "app_title": "MyNews",
-  "generated_at": "2026-12-17T13:23:42.731016+00:00",
+  "generated_at": "2026-12-17T14:24:10.886695+00:00",
   "categories": [
     "音楽",
     "不動産",
@@ -20,13 +20,13 @@
       "name": "ライブ・コンサート全般",
       "category": "音楽",
       "emoji": "🎤",
-      "count": 12
+      "count": 7
     },
     {
       "name": "道場物件（品川・大田）",
       "category": "不動産",
       "emoji": "🏠",
-      "count": 2
+      "count": 3
     },
     {
       "name": "道場物件（鎌倉・湘南）",
@@ -66,6 +66,18 @@
     }
   ],
   "items": [
+    {
+      "title": "【鎌倉市】建長寺で心を整えるマインドフルネス体験講演会を1月30日に開催",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wYWFwM2c4VWlYQkdQM2xlcTB5UmJEWi1GTGlYbGk4MlZzaVVYcy1saVd5dTFkcllYZkwtRnI0ekFIYUlzZlRsUEZLTFIzOU51YVlsZ3FacHNRUjVRUHBnY3BUcDJjX1huWnhCQnk4Tlg?oc=5",
+      "source": "湘南人",
+      "published": "2026-12-17T13:37:36+00:00",
+      "summary": "【鎌倉市】建長寺で心を整えるマインドフルネス体験講演会を1月30日に開催 湘南人",
+      "id": "7821d22769167eaf",
+      "category": "地域",
+      "topic": "地域ニュース 鎌倉",
+      "emoji": "📍",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
     {
       "title": "AnthropicがMessages APIをRustで書き直し、CPU負荷70%減",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeE92cU8yaFh2R1ZfMVVoTm9QWFN2ZE40ZTdQMUowTlR3M19lSHBoX3pwYkEzUjFacnJKVUE5OG1qXzJVaGlMRHJucGRydU5EZndRZWN2djd1d2V4VlBTZjZLRU9QY0ZxYmZ6anJ3bDlWTWQyM0VROV9jdGlZaGpuRThfN1NjR0VtTFY3WXA1RGtSb1E?oc=5",
@@ -271,18 +283,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "英中銀、連続利上げの公算 政策金利4.25%に",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wa0FYdlZzdFB1VlhnbUFFNXV5Vm82U1lUekVJX3BNaE5oWWg5V1ladHQ2V2hfcFVBaVFGeE00TnpwSVR4ejBVejNNR1lqS2dGajV5YmZrRC03Vi1nb1ZPSi00ODl6SXZTX2pDbA?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-17T04:49:26+00:00",
-      "summary": "英中銀、連続利上げの公算 政策金利4.25%に 日本経済新聞",
-      "id": "c62c2e4e35cb83fd",
-      "category": "経済",
-      "topic": "経済・ビジネス",
-      "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "東京都が中小企業の年末の資金繰りを支援！制度融資「クイックつなぎ」の融資限度額を拡充",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QRWxmYXZFZmlWcURZQTNJVWtqY0Rob1lScDEzVzc1TDRVdjFCS1FhYVRnb2hJZEtaMUtXWUZzRm9QUVRXSGZZRVVTRDFMekcyb29r?oc=5",
       "source": "創業手帳株式会社",
@@ -355,18 +355,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "Aぇ! group最新映像作品『Aぇ! group LIVE TOUR 2026 Runway』がオリコン週間映像ランキングで3作連続・通算3作目の3部門同時1位獲得",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wTlRrM1pPenNZYjFNazlBM1VJcnFXbDhuOXRja2oyTlVDakU5Rlc1VHJrZ2draFVLS2l4cURhTEFscHY0b21lRElVa0RPVHQ5MF9TaHZnU2U?oc=5",
-      "source": "THE FIRST TIMES",
-      "published": "2026-12-16T19:02:28+00:00",
-      "summary": "Aぇ! group最新映像作品『Aぇ! group LIVE TOUR 2026 Runway』がオリコン週間映像ランキングで3作連続・通算3作目の3部門同時1位獲得 THE FIRST TIMES",
-      "id": "bd720e2eb1c9152f",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "【鎌倉市】玉縄小学校内で子育てサロン「ぐんぐん」クリスマス会を12月18日開催",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zWWVSSzk3WlE0NjFEVGlhS2dMa3FldXhpS2owdU41b0xOOVVab1lZQmNkRmxKR082RE9ES2ZzSzIyZ1Fuc1BpUjkzRmNfS283S1p5dnVkdWI1SXZaRVBBYndzWGlqZDFGVFcxbg?oc=5",
       "source": "湘南人",
@@ -413,18 +401,6 @@
       "topic": "推しアーティスト",
       "emoji": "🎵",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "「ちいかわもぐもぐ本舗」鎌倉にオープン 大仏姿のぬいぐるみなど限定グッズが勢揃い (2026年12月16日掲載)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GczhUSS1oNmN2dGVYLTVGY1otRTRZNUo3NGxMaGN1R3c3S09xY2ZMOWk3X2VwenlxbE1pWFNwQnBhRnR0LVdVLXlELXV2ME51RXQ4RTE5YzUyWldFaVE?oc=5",
-      "source": "ライブドアニュース",
-      "published": "2026-12-16T08:40:33+00:00",
-      "summary": "「ちいかわもぐもぐ本舗」鎌倉にオープン 大仏姿のぬいぐるみなど限定グッズが勢揃い (2026年12月16日掲載) ライブドアニュース",
-      "id": "d3965387b99abf2a",
-      "category": "地域",
-      "topic": "地域ニュース 鎌倉",
-      "emoji": "📍",
-      "image": ""
     },
     {
       "title": "鎌倉紅谷の「クルミッ子 8個入」が20名に当たるクリスマスキャンペーン実施中",
@@ -559,18 +535,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "【鎌倉市】建長寺で心を整えるマインドフルネス体験講演会を1月30日に開催",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wYWFwM2c4VWlYQkdQM2xlcTB5UmJEWi1GTGlYbGk4MlZzaVVYcy1saVd5dTFkcllYZkwtRnI0ekFIYUlzZlRsUEZLTFIzOU51YVlsZ3FacHNRUjVRUHBnY3BUcDJjX1huWnhCQnk4Tlg?oc=5",
-      "source": "湘南人",
-      "published": "2026-12-15T22:59:50+00:00",
-      "summary": "【鎌倉市】建長寺で心を整えるマインドフルネス体験講演会を1月30日に開催 湘南人",
-      "id": "7821d22769167eaf",
-      "category": "地域",
-      "topic": "地域ニュース 鎌倉",
-      "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "鎌倉市職員に冬賞与 支給額、平均89万円 鎌倉市",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GMmhnMUc3bmRHdmY5cU5WaFJ1Q2FfbFlzLVhwdWJ2aEc5ZFRkVjltQ0FIaExkMl9RX2tGczZaMHpJVnVMbEh1RW0zMUlERWNMdXp1WXZaaFFyRk9EOXIxU2xNb0pmTGplQlREUnVn?oc=5",
       "source": "au Webポータル",
@@ -631,6 +595,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "コード決済と銀行の連携 預金金利や特典が重要に",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MUk0yR1VsNzlWZ2ZxbkdnWV8wSjFVc0dMYWtmckFsWm5WVjdFeEgxcUFuVXMzMzgybTRDNkp2S0FkdjMzeFIzdHdubFZRVTRra0F2ekk2bnBITWhFRjBhc3psWmltTGZNdTVwVg?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-15T19:00:00+00:00",
+      "summary": "コード決済と銀行の連携 預金金利や特典が重要に 日本経済新聞",
+      "id": "f2537baa21960557",
+      "category": "経済",
+      "topic": "経済・ビジネス",
+      "emoji": "💹",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "あいみょん、新アルバムより2週連続で先行配信「オレンジジュース」と「コアラ抱っこしたい」",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE52cWJDR0NUeVZKOW1XcldXazNaMUhxQUhHc05DRkFOMXZYQ2h2dXBhVk16U2o1TjU1R25rUGNxYUY4ckRSM2tvdnpYZ3Q?oc=5",
       "source": "ナタリー",
@@ -679,6 +655,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "自然素材で挑戦！こどもクラフト教室 １月23日に鎌倉中央公園で開催 参加者募集中 鎌倉市",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02UDQ3QV9hQ2xwdnd3WU5ENHlzZlljV0lNVHhfRldNSEU1MGdLdFVBNk54RFVvckdEQnVxdktfTmNmeERuQi1JaW54dl9mUnBsYmNzV01YY2RBRzk4ZGNZdkxmTERZS0pzNFZYeDF3?oc=5",
+      "source": "au Webポータル",
+      "published": "2026-12-15T11:04:00+00:00",
+      "summary": "自然素材で挑戦！こどもクラフト教室 １月23日に鎌倉中央公園で開催 参加者募集中 鎌倉市 au Webポータル",
+      "id": "cc53def9cc0aaecd",
+      "category": "地域",
+      "topic": "地域ニュース 鎌倉",
+      "emoji": "📍",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "「剣道」VS「なぎなた」の熱い戦い 2026年の勝者は？琴平高校で年末恒例の異種武道大会 香川",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FbThJOGM0amV6ZUdFMkVWRzRxajhwb1J0YVA2bWZlS1NrSnB6b21CQk1IQldNTThyVG9NMHktdmRkSDZPZWg1angtcGNWVmot?oc=5",
       "source": "KSBニュース",
@@ -715,18 +703,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "GLAY アリーナツアー2027年公演分アップグレードシート受付開始｜GLAY公式サイト",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01UnJHRUZkWjFrN3JVaVJjYTF2d3pOclBOc2Y5ZndpbVhldE9ZVkRBXzBZcjNFa1hGWEw4R05CX0RValZrc2JabE90N09mYXdiNnc?oc=5",
-      "source": "GLAY公式サイト",
-      "published": "2026-12-15T03:02:22+00:00",
-      "summary": "GLAY アリーナツアー2027年公演分アップグレードシート受付開始｜GLAY公式サイト GLAY公式サイト",
-      "id": "f547c02c5acc6a71",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "加害生徒に別室指導せず被害者不登校 「適応障害は風邪」は謝罪 品川区立学校いじめ問題（産経新聞）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PRXEyeTBOZ3VJanlORmYwTHFweE0xWHhtLWdPU0hXNlo4TEpVa1V4OFVfeXlSUldhOXVOXzZzVlVpamVaQ1laMF9lN3IwVmU4TkpRMnpIZVJVVW1lamF0TmZUM3Bmam1icTAzUE5WQjRCZjI4aWpHbU9SdGpueE0?oc=5",
       "source": "Yahoo!ニュース",
@@ -736,18 +712,6 @@
       "category": "地域",
       "topic": "地域ニュース 品川",
       "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "東方神起 ユンホ、全国アリーナ4都市8公演で8.3万人を動員！初コンサート日本公演『U-KNOW PROJECT 26 : SCENE ♯1 – EDIT』を完遂",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4tQVdaQmgwTUVaSnZGdWZ1cU5lM1B5Mzd5dWItMTVpOU1yc0RKYTI3YndVaXlreFBUVWMyaUhXbUxCUHVvR2hlUzNDWQ?oc=5",
-      "source": "日刊エンタメクリップ",
-      "published": "2026-12-14T15:00:09+00:00",
-      "summary": "東方神起 ユンホ、全国アリーナ4都市8公演で8.3万人を動員！初コンサート日本公演『U-KNOW PROJECT 26 : SCENE ♯1 – EDIT』を完遂 日刊エンタメクリップ",
-      "id": "07689f67580a1281",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -772,30 +736,6 @@
       "category": "地域",
       "topic": "地域ニュース 品川",
       "emoji": "📍",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "初の横浜アリーナ単独公演で14年の歴史をアツく、キュートに振り返る！ 「i☆Ris 14th Anniversary Live ～FANTASISTA～」レポート",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82dFZJMzFUMm9MVVFCblJJbVFiUHZpeW1tbW1NQm9QeG5Bal9ReHNMX0ZOeHROOUhQTHJycFhDX0ZSMlJidVFFdmV5U0g?oc=5",
-      "source": "れポたま！",
-      "published": "2026-12-14T06:46:16+00:00",
-      "summary": "初の横浜アリーナ単独公演で14年の歴史をアツく、キュートに振り返る！ 「i☆Ris 14th Anniversary Live ～FANTASISTA～」レポート れポたま！",
-      "id": "166972a382d9a76c",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」【横浜アリーナ公演】 『PREMIUM MILK』会員限定機材席開放販売 実施決定！ | スマートニュース",
-      "url": "https://news.google.com/rss/articles/CBMiswVBVV95cUxOTzBUcWF6dUxZYjhyS1k5dXJ5aXJJa0VCclNQZ0ZVbmpNOW5yMGc1TUNWcDc4YVdGc1BOcmwyeVFlR0hBREZXNUFEendHaS1oM0tlRWlTd3lEMEsyZDdnQlhCUmpoVFp0LUF1cERNWU1BZEFOMUdGYTdqQ1hZOVpRdjJsOEVMMWt0VF9YbjczNng0OVppWVJOd0h6LU5hY09zTnBVTXE2ckgtQ05MUHZYajFtRXR6UlJQUDdqSm5idDY3WTJYZkEwSmt5ZW5CMk1yUHF3ZnhEV3dLaS14YTBMOTRYcF9McENkUjctSDhEUDRkNUlsbEthZjVjZ1hBRzBTSDBYOHB2RU4xU1VLbEFUdjVJamthY3JVRWk3Y1dSVWk1bmFhanU2ZkNzMmJPTUFwYmVpRkNwc2QtZGlTWDBudkQ4SXFyZ1loQlJSRjF2X1AxUV9DN3J4WDRwUWZsRldjbkRyS2Flb0I3QzdBRHY5a3kxaWx5Tzd6bE5rSGVmaHpzRHlwdnBULWRYeUNlSW9LNUItNFJJYktYakx6Y1Z1LTBCNlpaamxTSkczUDcyOG9vY2c5M013MHk5b0JnT3JoRTZkb2Y1WVRxSDdQYWdXeXNSWTlzeGtJaHlMRkF6enZ4RUdqdDJQbE5Nc3BtZUJTTUczVUYxSVJQeXVVNVlMa1ViY2FmLUlnRGQ2SU1ZclZJTGNfeUo2UEVIMzNxY0Jpam9VRXhOT3N6aGdKc2tpcEFhN3ZqdE0wRVcwbUdWTmpjYmh4cTJHOGtIUnA4V3lNQ3IxUnNxSURGcHVrOUZ4QVdTeGZTX24yN2J4d2pTNFM1bHc1Tl95T3lVRVJNbXlBQzBQR29GLVZNVVFZNDhzWUtyT1pfQWg3dlJ5bWR0Z1l3b0hma0RxbTdyU0lCMHZESjFz?oc=5",
-      "source": "SmartNews",
-      "published": "2026-12-14T04:20:00+00:00",
-      "summary": "M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」【横浜アリーナ公演】 『PREMIUM MILK』会員限定機材席開放販売 実施決定！ | スマートニュース SmartNews",
-      "id": "fd4caead0a307259",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -943,15 +883,15 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "Hey! Say! JUMP JUMPdate!横浜アリーナ全公演セットリストまとめ",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE83UEVpQ0NzQVZsSUNsa2VCR0lCWmdPNmhuZ1NoYnlSMmdPQURneS1yQ2cyT19rYkJObGlLMWptZlY0cm94WW44Zmp3?oc=5",
-      "source": "もとりょこblog -",
-      "published": "2026-12-09T05:26:42+00:00",
-      "summary": "Hey! Say! JUMP JUMPdate!横浜アリーナ全公演セットリストまとめ もとりょこblog -",
-      "id": "868554e5882a043b",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
+      "title": "テンポス梅田店12月14日オープン。JR東西線・北新地駅から徒歩1分、梅田駅前の好立地に出店",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93RUhZVW1VRU14YmdUYUZONHBPbVQtb0NUUk5HYXhiano1UGllQnRTZjdKRmlJclJ6SGtpT1JXUG5Dai1IbF9UVTdoRDhWem5UX1ZxSkhJME0?oc=5",
+      "source": "東奥日報社",
+      "published": "2026-12-09T04:39:40+00:00",
+      "summary": "テンポス梅田店12月14日オープン。JR東西線・北新地駅から徒歩1分、梅田駅前の好立地に出店 東奥日報社",
+      "id": "60d3b90f5a95047c",
+      "category": "不動産",
+      "topic": "道場物件（品川・大田）",
+      "emoji": "🏠",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -964,18 +904,6 @@
       "category": "武道",
       "topic": "合気道・武道",
       "emoji": "🥋",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "横浜アリーナ公演を収録し、初回盤・通常盤で特典映像が異なる！Aぇ! group LIVE DVD「Aぇ! group LIVE TOUR 2026 Runway」",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4yOURXdUNlaWJDbDcxQTIzX2tFdEhxWGJWeGstUTFKRGZidjh1UWtyTTl5eXJsaVN6OU5kU1RfOFN0dDNIbnc?oc=5",
-      "source": "Dtimes",
-      "published": "2026-12-08T08:00:00+00:00",
-      "summary": "横浜アリーナ公演を収録し、初回盤・通常盤で特典映像が異なる！Aぇ! group LIVE DVD「Aぇ! group LIVE TOUR 2026 Runway」 Dtimes",
-      "id": "af14d7ff984f3dd8",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -1015,17 +943,41 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "横浜アリーナ公演を収録し、初回盤・通常盤で特典映像が異なる！Aぇ! group LIVE DVD「Aぇ! group LIVE TOUR 2026 Runway」 (2026年12月8日掲載)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50V1ZpX2QzR1otQ1ZVUlR6dWJLZTE5UndRcnFDV3pORXJyZUF1RGhDR0lRbllnSkdsQ2NybGg2N3BXbTRZS0NPQTVaRzZOdVBsY3FYUjdqWHBzTWIwVnc?oc=5",
-      "source": "ライブドアニュース",
-      "published": "2026-12-08T06:37:15+00:00",
-      "summary": "横浜アリーナ公演を収録し、初回盤・通常盤で特典映像が異なる！Aぇ! group LIVE DVD「Aぇ! group LIVE TOUR 2026 Runway」 (2026年12月8日掲載) ライブドアニュース",
-      "id": "e9b4bdcf949c9ee9",
+      "title": "中川晃教、デビュー25周年記念ライブを東阪で開催 東京公演のチケット一般発売スタート（ぴあ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWZUdOUnJFVU5RejBPNVJEX2JrRkhWblRIMFMxaTZTNUNRNi1aeS1aR1JBSGhkSlNEOV9HdGZCZXItMmRzMW0tUG8yR2NkaFVhTGgtd2JfMEJrSGNkUUJ6NGtndXYwcnJFZXNTSjNtQk4xUjh3LUxwNGRsOGxZM1k?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-05T08:00:00+00:00",
+      "summary": "中川晃教、デビュー25周年記念ライブを東阪で開催 東京公演のチケット一般発売スタート（ぴあ） Yahoo!ニュース",
+      "id": "8e9455542bf56ff8",
+      "category": "音楽",
+      "topic": "ライブ・コンサート全般",
+      "emoji": "🎤",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "明日10時より一般販売スタート！！ 中川晃教 25th Anniversary Concert 「I Sing」2027年3月6日（土）東京国際フォーラム ホールC",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3eFVvLTItRS1EcDBnRkV5Q2JMRVloSW52cjN6V2pZM3JOLTZTZFpSaDRvTjlFalBlMDZBUl9waTU0WG1lcTBMT0gtLXpuRTJ3dllWODVJTTNxNk5NUjZ0TDZNYy1MVjc4SGc?oc=5",
+      "source": "PR TIMES",
+      "published": "2026-12-04T08:00:00+00:00",
+      "summary": "明日10時より一般販売スタート！！ 中川晃教 25th Anniversary Concert 「I Sing」2027年3月6日（土）東京国際フォーラム ホールC PR TIMES",
+      "id": "d2aba6ff9f391a91",
+      "category": "音楽",
+      "topic": "ライブ・コンサート全般",
+      "emoji": "🎤",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Snow Manのチケット倍率・当落2026・2027｜「ALL SUITE」一般発売と東京・大阪の公式リセール日程",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwNHlOTkFacjRQeS16TkdIQ09RclFsMDhhZWV5M1BITGUwTktLRlM3N0lENXhLaWQwNkZ5T0FkUkpKbm9iREJManZWNjU?oc=5",
+      "source": "LIGNEA",
+      "published": "2026-12-04T08:00:00+00:00",
+      "summary": "Snow Manのチケット倍率・当落2026・2027｜「ALL SUITE」一般発売と東京・大阪の公式リセール日程 LIGNEA",
+      "id": "817f1a1bc69a084c",
       "category": "音楽",
       "topic": "ライブ・コンサート全般",
       "emoji": "🎤",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     }
   ],
-  "count": 80
+  "count": 76
 }
