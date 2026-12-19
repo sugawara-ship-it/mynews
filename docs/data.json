@@ -1,6 +1,6 @@
 {
   "app_title": "MyNews",
-  "generated_at": "2026-12-19T10:08:45.881070+00:00",
+  "generated_at": "2026-12-19T11:29:33.717837+00:00",
   "categories": [
     "音楽",
     "不動産",
@@ -38,7 +38,7 @@
       "name": "地域ニュース 品川",
       "category": "地域",
       "emoji": "📍",
-      "count": 8
+      "count": 9
     },
     {
       "name": "地域ニュース 鎌倉",
@@ -66,6 +66,42 @@
     }
   ],
   "items": [
+    {
+      "title": "Claude Code 2.1.353 MCPスキルと多数の修正",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vQmUwdFVnYmZTX3k3WktKWVdtbkNnZ1kwZGlrdTF0RktnbVlMYmwxZ3BhNWpUZzU5WW5GOUtMM1FYcEM0M3N5SEJvOHl3cXlyUXFpdWJyd1B4enJlNndIVWxLY3Q4RERJcm1RZXdlSHRZazh2XzRtdld5Qkh2eTg?oc=5",
+      "source": "Meteora Web",
+      "published": "2026-12-19T11:15:46+00:00",
+      "summary": "Claude Code 2.1.353 MCPスキルと多数の修正 Meteora Web",
+      "id": "0cb119b06957f4bd",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Anthropicの共同創業者であるJack Clarkは、2027年には人工知能において2026年の10倍も激しい変化が起こる可能性があると警告している",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcEYyaks4LVZwbnFFbWJzUmhHd3VvdUtxQzdiMXR6M0FvbjV5bFZSRU9ZSzVVUlRWeEJaaDFDcGV2c1BzaXFKakNOdm5ndzVERi1UUzcwRlhKUm05QXBHZEdwQTktNFpweUt0X3RRcnhTUE9jUEhpNGZ4RmQ4bFJ6Rmc4Mm0ycGdkNnFtQVpWcmtNZDY3c1g4Z2J2TTlVOTR5QnFiM2xaUjBWWkpoT0lJ?oc=5",
+      "source": "Informat.ro",
+      "published": "2026-12-19T09:59:00+00:00",
+      "summary": "Anthropicの共同創業者であるJack Clarkは、2027年には人工知能において2026年の10倍も激しい変化が起こる可能性があると警告している Informat.ro",
+      "id": "cb4f454d113ebfec",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Claude Opus 5.6はいつ？延期と最新状況（2026年12月）",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQmc3T0RDQnREeF91M3VpUWRIVjMyNTA3Mm9OY2tCeEg5dk1hdFVDYW9zRktINGFIb09HeVNFTzJMS1dGY3ZjY2dVa2twa2VUUjFSb1lOVEtDdmhvd20xUlU2STdia0JsWlBiTktLS01RUGlGdEgwQzU3U3Q0OEJ4Zno3WGxuUURHYU9TS2pBbkw?oc=5",
+      "source": "Pasquale Pillitteri",
+      "published": "2026-12-19T09:16:31+00:00",
+      "summary": "Claude Opus 5.6はいつ？延期と最新状況（2026年12月） Pasquale Pillitteri",
+      "id": "c50151bc6508b44a",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
     {
       "title": "Claude Codeのmodを導入して自作する方法、手順つきガイド",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcHlhVmowNTE2UXo3dHhWbWJYRXpQdzZsbVRIWk9XVTZPR2ZpbGFLUHVicjY4RDI4SS01MkcxbkstQThCLXljLVpNSGNVNnNvaWhxeVIta0VqZTBWd0wybEhKY0tLSXcwM082SlkzZUJUZXZjaDdLaGxRT0YxRm5hZTdZcVg0UQ?oc=5",
@@ -103,16 +139,16 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "Claudeに3万2000件の音楽再生履歴を渡したら、自分の好みがもっとよくわかった（ライフハッカー・ジャパン）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyY3hBYTBzMndySXg1QmFhbDJGN2NCN1ZqWEFwX1U1aVB1U0pCQWNPZXJYaTdIQkthaWxBWWxaOEJJUUpnc0NBeWV6Xy1RdEtCcnhZdkxCYjNJdVRDUnVTT0luWVhYTlZVN2phV2o0enJRM3NHaWJKS19aNkNwZEE?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-19T07:01:02+00:00",
-      "summary": "Claudeに3万2000件の音楽再生履歴を渡したら、自分の好みがもっとよくわかった（ライフハッカー・ジャパン） Yahoo!ニュース",
-      "id": "575eb98b7b801972",
+      "title": "Claudeに3万2000件の音楽再生履歴を渡したら、自分の好みがもっとよくわかった",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKY2p2cWNKTENycmJELTItVTluRERLTEJsR0tFeks3R1ZGUTZkMVRIMFNkNFRzUFZnNVlzRWJhX01hZHlSSk9qVzUwTUJ2UWdhdzNQVUM0eVYzUVItMWU4dWJiS1VrVU9jV01oUGo2U1VEV2gwS21YYjZvVQ?oc=5",
+      "source": "ライフハッカー",
+      "published": "2026-12-19T07:00:00+00:00",
+      "summary": "Claudeに3万2000件の音楽再生履歴を渡したら、自分の好みがもっとよくわかった ライフハッカー",
+      "id": "e43cab94d8aad89c",
       "category": "テック",
       "topic": "テクノロジー・AI",
       "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+      "image": ""
     },
     {
       "title": "AnthropicがClaudeのAI研究機能に新たな制限を導入",
@@ -187,30 +223,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "Anthropic、AIモデルすり替え検証「FlashProve」改良 設計秘匿のまま証明可能に",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BbVk4WGFOOHhueXBqQk91djVVLUxoQ2c1NWRqeU82QVd2MXBfWGVUQ1hhWUsxczBFWHNpQkVqc1Q5aExLYU91Vm9jeTNOX2NhMGd6RWpURWR4TXhwOUhxaFROTnhfVmJtXy1ucWNQWDhSZ29k?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-12-19T02:05:00+00:00",
-      "summary": "Anthropic、AIモデルすり替え検証「FlashProve」改良 設計秘匿のまま証明可能に BigGo ファイナンス",
-      "id": "a2c2360a786d773d",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "Anthropic、次期Claude OpusでLLMの事前学習研究を制限へ",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ0c0RUZxaENqZzE0MTAyMWpqVENFMlh0d3FCVnhibzZUaEs4THIxTlV0dFlCeDBEeGg0ZS1yVzhIVzJMcEktOHBTUlRnQ1N3OEFwdDlXRDlKVFVnM2NIUDdMMm1QQmpmTjFyMFkyYi1EOEpFNjM4eko5NzFHbWtFd2lWUjhkeW8zZmhWVGo3QjgtS1doNzRnWA?oc=5",
-      "source": "Unite.AI",
-      "published": "2026-12-19T02:03:09+00:00",
-      "summary": "Anthropic、次期Claude OpusでLLMの事前学習研究を制限へ Unite.AI",
-      "id": "854677fac6edc24f",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "日本銀行はインフレと経済成長のバランスを取るため、金利を引き上げる。",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdERCRzFDbXlqdmZCUjU0c0xDUXpseWVxdmhnRlJZSVpjQ2xWc2JwV1EwdjY3NTl1TWRZWmlDLUtneWRmR1JpVEVqVEpEMWhjOWtlYWJteW5MTVFzRTczWENDMldwUXBIVlZ4SEtNTy1iQWNXZWpmcjRCZTF5bzNwbmt5ZWNOSkJO?oc=5",
       "source": "Vietnam.vn",
@@ -220,18 +232,6 @@
       "category": "経済",
       "topic": "経済・ビジネス",
       "emoji": "💹",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "AstraやFableの新版、発表直後は凄いけど時間が経つと… 的な疑いも解消？ Anthropicが「本当にそのモデルか」を検証する技術",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGQTFnZWlUbGlDOWNWYW5Dbl82T2x2Tm14UDFtNkkxOHBZNEJTMno4QzZ4Y3JMal8tZ0E1ZTNRWkpJOXIxV1ZZV1ljN0JmRUlBS0E?oc=5",
-      "source": "CNET Japan",
-      "published": "2026-12-19T01:40:00+00:00",
-      "summary": "AstraやFableの新版、発表直後は凄いけど時間が経つと… 的な疑いも解消？ Anthropicが「本当にそのモデルか」を検証する技術 CNET Japan",
-      "id": "187e6a627bc982ea",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -292,6 +292,18 @@
       "category": "経済",
       "topic": "経済・ビジネス",
       "emoji": "💹",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "桑田佳祐×あいみょん「なごり雪」配信開始 ライブアルバム『九段下フォーク・フェスティバル'25』発売カウントダウン企画",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EYXhkYVlWdS1YS19fc0YxWDBGcDBOTTRUM3V4dVdHb09McW1JMXhHUVpfOGNmYUtvNGNWME9XbjBpUDVaTlVZTFpqSFEtVURQWHc?oc=5",
+      "source": "山陽新聞",
+      "published": "2026-12-18T18:54:22+00:00",
+      "summary": "桑田佳祐×あいみょん「なごり雪」配信開始 ライブアルバム『九段下フォーク・フェスティバル'25』発売カウントダウン企画 山陽新聞",
+      "id": "9808c40ab211e96b",
+      "category": "音楽",
+      "topic": "推しアーティスト",
+      "emoji": "🎵",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -763,18 +775,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "あいみょん、新曲2曲を2週連続配信 新アー写＆弾き語りCDの裏側映像も (クランクイン！)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYXI0c0ZkUURMWWRzQ3FOYTF5SFR6amV1aWxYcEVRZ3ozQmk1WXR3MFFfeWdXS1hhM0IxR1ItR2lRTDVlSWVSWl9LVkdGNjZNOEJFdVpIczkwTHBLNGdadDJNWXBlblBZSzZkVGZBQktnUjAtRzlvMnFFYnRadmZUU18yNnREbU95eXJUVWl3?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-16T05:55:00+00:00",
-      "summary": "あいみょん、新曲2曲を2週連続配信 新アー写＆弾き語りCDの裏側映像も (クランクイン！) Yahoo!ニュース",
-      "id": "f44dae3a1d8218e1",
-      "category": "音楽",
-      "topic": "推しアーティスト",
-      "emoji": "🎵",
-      "image": ""
-    },
-    {
       "title": "「まだゴミ出せる?」 品川区がごみ収集状況のリアルタイム確認サービス",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoRE45NTVUalV6Yl82Z3Fla3BlY0lBSWx5bkt6LTZJQ2VsNjRucTBWM1NpQzgzTUdQNWFGQ3UtOXdINU5VaWQ1SjBGTHE5dGI2dThqa0pRdnJZU0pNQ1FHZ3l6N2U?oc=5",
       "source": "Impress Watch",
@@ -877,18 +877,6 @@
       "published": "2026-12-14T04:20:00+00:00",
       "summary": "M!LK ARENA TOUR 2026-2027「シャカリキレボリューション」【横浜アリーナ公演】 『PREMIUM MILK』会員限定機材席開放販売 実施決定！ | スマートニュース SmartNews",
       "id": "fd4caead0a307259",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "BoA、日本デビュー25周年のフィナーレへ…2027年1月8日 東京で「2026 BoA the LIVE FINALE」開催",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GZm1EUlRqTkJjempDUW5nWUlfSktpbkN2dzJuM24tdTgtTDJiYnZ3Y2syZUtxZjNvUWxEczh3NVlXS0NZLTJnNkFISWRnVVZUT0tzNUZINHRkaWR0WlFyRGFaNmZ2eFlnSFE?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-12-14T04:00:06+00:00",
-      "summary": "BoA、日本デビュー25周年のフィナーレへ…2027年1月8日 東京で「2026 BoA the LIVE FINALE」開催 PR TIMES",
-      "id": "c35e9f7d974fbeff",
       "category": "音楽",
       "topic": "ライブ・コンサート全般",
       "emoji": "🎤",
@@ -1003,6 +991,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "ポップアップイベントに来場",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5IRk8tdGNrNThIX0poMTMxLTZVTmx3c2U3UHdsXzh2ck9sWEZJNFhOd0s5MkZEMVJOblhrMTlNeEdTcUEzWHN0Q1BRMmFYVFNfRGtZSFA2UQ?oc=5",
+      "source": "品川経済新聞",
+      "published": "2026-12-10T04:48:40+00:00",
+      "summary": "ポップアップイベントに来場 品川経済新聞",
+      "id": "e43436db62d2ddf4",
+      "category": "地域",
+      "topic": "地域ニュース 品川",
+      "emoji": "📍",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "大井町で「しながわみんなの展覧会」開催迫る こども作品枠と企画展を新設（みんなの経済新聞ネットワーク）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwQmxHMFMxV280dlpxSkxScnMycnR6M0tUemNWMlliYUxtbE55X0F6X2FqbVZGRlZEVlFScjVHT0dCQmlvYlQwRWhDZm5naXYxeHNXQjdKTjBDM1dhVlpNajBHQnVZQ1NVX09jQzZGMmZmdElOcmZjbWloZzd1akE?oc=5",
       "source": "Yahoo!ニュース",
@@ -1051,6 +1051,18 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
+      "title": "ちゃんみな自身初の東京ドーム公演を全国100館規模の映画館でライブビューイング！一般発売1時間完売のプレミア公演",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vNjFrVTZYaldWamh5SjFKV19PNkc1MWJJZTdDaXBBZGpaZW9yU0Q0YlRkQzYtZHNteUVPa2ZGUXEtTVZ1cVc0ci1Yb3FzWk16QUFxd2N30gFbQVVfeXFMT3V6NjFiMkk5b1JvNWptNjgya0xJWDN4X0VfRHpEQ2w5LWR2MTV0QkJMVW1KNlhkTXloLU96V2NxNmNwTDFFbGRTR3VlbGZtcEdudHRPcmhqbENHYw?oc=5",
+      "source": "ウォーカープラス",
+      "published": "2026-12-08T08:00:00+00:00",
+      "summary": "ちゃんみな自身初の東京ドーム公演を全国100館規模の映画館でライブビューイング！一般発売1時間完売のプレミア公演 ウォーカープラス",
+      "id": "04b0f4c7ebcbaba4",
+      "category": "音楽",
+      "topic": "ライブ・コンサート全般",
+      "emoji": "🎤",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "目黒川沿いで「目黒川みんなのイルミネーション2026」",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VbFlDbVR6YkFDNVlPZlBVUV9reFhpd3YzTmJ0aGQteGVhRXRqSU1ZSDB2QTZHemFCWFhuVnh3TkpMQjdtbkpfdzRzVWd1aFZkTTJMd1o0WjlLNTJzT013eDROeUZJeWZpY3c?oc=5",
       "source": "PR TIMES",
@@ -1063,5 +1075,5 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     }
   ],
-  "count": 83
+  "count": 84
 }
