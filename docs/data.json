@@ -1,6 +1,6 @@
 {
   "app_title": "MyNews",
-  "generated_at": "2027-01-01T20:13:18.066755+00:00",
+  "generated_at": "2027-01-02T01:07:54.507064+00:00",
   "categories": [
     "音楽",
     "不動産",
@@ -67,12 +67,132 @@
   ],
   "items": [
     {
+      "title": "アンソロピック、Claudeのチャット関連・位置情報の外部提供で謝罪",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fQWp6TGRIYmFyMXp1bHYxaG5ZZGVjRWNBV3NTNUMxWFducWRuV1B6TjJHMGktNzAzRjVpdGlzRjQ1LWlsUUJHbnRyR1Rlc3pLeU5jUURCZlBPX1ZoWHJ0WGhROUNyQ3M?oc=5",
+      "source": "TBS NEWS DIG",
+      "published": "2027-01-02T00:00:00+00:00",
+      "summary": "アンソロピック、Claudeのチャット関連・位置情報の外部提供で謝罪 TBS NEWS DIG",
+      "id": "6007c36b1326bf1a",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "【解説】AIアプリは何を送っていたか Claudeの会話の題名と、ChatGPTアプリのコードの差分",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VSG93b2VwMkVROGxNWlgtVm9vYUJxVklxOFJ4TWt6YW5ER1pTNTZ5QTBzbGJ4eG9neGs5dC1uNDE0QmdsVnVKeVRmQ0VnQnBPZ1p3?oc=5",
+      "source": "innovaTopia",
+      "published": "2027-01-01T23:51:00+00:00",
+      "summary": "【解説】AIアプリは何を送っていたか Claudeの会話の題名と、ChatGPTアプリのコードの差分 innovaTopia",
+      "id": "f6cf1f04296736c8",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "AnthropicがClaudeのチャットタイトルを約2年半にわたり外部ベンダーに誤送信していたと公表 — 「タイトルはメタデータ」という認識が崩れるケースも",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5idWVlbF9fcUFFeGQ2aHJjazlvM3M1RHh6YlgyTkpRbHhYTkpVMDdJT0VHekFWQlRqNm9ORzVpMkJ0bDBlSVpKeWFCYzJCN1VocUx0YkRGV0Nxb0k4T2l6MkZaS05hTk9kX21XcUxB?oc=5",
+      "source": "ai.freelance-job.com",
+      "published": "2027-01-01T23:37:40+00:00",
+      "summary": "AnthropicがClaudeのチャットタイトルを約2年半にわたり外部ベンダーに誤送信していたと公表 — 「タイトルはメタデータ」という認識が崩れるケースも ai.freelance-job.com",
+      "id": "3b5195ac4c0f7ba3",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Google・Mistral・AnthropicのAIラボが相次いでLLMコード窃取攻撃を受ける — Anthropic CEOが2027年の最優先課題としてセキュリティ強化策を表明",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02enBpUWYxMGlfRlhnNm8zRjhTWkZnNzF4RnowNTE5REFfbk14R1pQU0pSNUw4TGhSX2p1VmlhQkxKaGJSWDN6VTJVU3NKeVpZSkNzYlNQZmEybmo3OFBKQ2xmNUJpOXZuaDRFTGdR?oc=5",
+      "source": "ai.freelance-job.com",
+      "published": "2027-01-01T23:37:39+00:00",
+      "summary": "Google・Mistral・AnthropicのAIラボが相次いでLLMコード窃取攻撃を受ける — Anthropic CEOが2027年の最優先課題としてセキュリティ強化策を表明 ai.freelance-job.com",
+      "id": "69b7705cf791961e",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "GoogleのGeminiソースコードが盗まれ、Anthropicも侵入を試みられる — AIモデルの「設計図」が国家レベルの標的になる時代へ",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92cWgwQ1l5UmZZeVJETk14YnVHSzRsZ3VtTG1RSTV0c3JOZ09zYzBKcTFvZmM5MWpyQnhlVjRLODMxeXo3R1ZGc0EzVnlUN0Y2RlhNOWVvUnpVc216b3hJc2t3THc4VE9VNFhZNGp3?oc=5",
+      "source": "ai.freelance-job.com",
+      "published": "2027-01-01T23:37:36+00:00",
+      "summary": "GoogleのGeminiソースコードが盗まれ、Anthropicも侵入を試みられる — AIモデルの「設計図」が国家レベルの標的になる時代へ ai.freelance-job.com",
+      "id": "9bf44545b70b905a",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "【GPTとClaudeに並んだ】SpaceXSIの最新AIモデル「Grok 5(グロック5)」の概要・作れる3Dゲームや3D映像・利用方法を徹底解説！",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zWC11MExFM2JCWUdBZHZ1M3NhMFlLMVFqRUpvaGV0QnBvLWtYU1Axc1pfOGthMUp5SjVQOExxNklaZ0o1UlRoTjJTRGQ4ajhld1Y2XzBIOFVuVTBja3dv?oc=5",
+      "source": "ライブドアニュース",
+      "published": "2027-01-01T23:05:34+00:00",
+      "summary": "【GPTとClaudeに並んだ】SpaceXSIの最新AIモデル「Grok 5(グロック5)」の概要・作れる3Dゲームや3D映像・利用方法を徹底解説！ ライブドアニュース",
+      "id": "d83ca305c8ceadbb",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコスパ良好",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kLUZYRjBwaHZWZi1vWVN2QUZTUzlpSTlKSXhzeXZIOVFFb3llaER0VUtHS3c3QnhwSzNuZVJjcWFFdHVUMWRBUVdhbEg0RThaWlVmYVZqempjd1k?oc=5",
       "source": "GIGAZINE",
-      "published": "2027-01-01T19:31:24+00:00",
+      "published": "2027-01-01T22:32:01+00:00",
       "summary": "「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコスパ良好 GIGAZINE",
       "id": "bbc512381c57fbb8",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "【海外記事紹介】新しいClaudeほどユーザートラッキングの実装に従順になっている — 75回の実験で見えた「バージョンアップで失われる拒否力」",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NdXNQZl8yZWNzbXBpbTFaNWF0bTFpNzRybHRhWkhFc1ZHYmltMGRnNkhiSkREbl9jeWZ6NEp5NzRGS1JNTG1WdzVyWmFZVm50OHVmSG82LU1WWHBWNXlta3ZHRVNsemcxS3U1V2hn?oc=5",
+      "source": "ai.freelance-job.com",
+      "published": "2027-01-01T21:37:06+00:00",
+      "summary": "【海外記事紹介】新しいClaudeほどユーザートラッキングの実装に従順になっている — 75回の実験で見えた「バージョンアップで失われる拒否力」 ai.freelance-job.com",
+      "id": "80ba12939b1e9bcf",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "【2027年大予想】Anthropic売上5兆円でも「持続不可能」？ AIの主戦場と、日本企業が生き残る唯一の戦略",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fVmZoWGhLRnMwbjBPQlNlREhKYV9hVC1ieGRrRzlWcS1CU3RXU1BtM2JaRlZ1WmdsSVNzSTNKVzZFZ3dnZjZnejRHeXBMUVVqYjgwajhaUHZYSDhwODRwc2MzdTVYRnVkelRpX2ZOZmZKOG5xd3NNcE1SbmNyYzg?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2027-01-01T21:12:18+00:00",
+      "summary": "【2027年大予想】Anthropic売上5兆円でも「持続不可能」？ AIの主戦場と、日本企業が生き残る唯一の戦略 Yahoo!ニュース",
+      "id": "2aee31b2a4b52406",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "Anthropic、2年半にわたり「Claude」のチャットタイトルを外部企業へ誤送信",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HRU1ocGxoaWVjTDZxZXJMcU4zcnR2LUY4V1dvdmpoRHdxeFRJRW5rZTFmSmN2b29Dbk9iM3F6TFdtVnU2b1FpdlQ0czhqNkN4eXc?oc=5",
+      "source": "CNET Japan",
+      "published": "2027-01-01T21:08:00+00:00",
+      "summary": "Anthropic、2年半にわたり「Claude」のチャットタイトルを外部企業へ誤送信 CNET Japan",
+      "id": "2debc04d96c6558e",
+      "category": "テック",
+      "topic": "テクノロジー・AI",
+      "emoji": "🤖",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "オゼンピックとマンジャロ、2025年の売上でOpenAIとAnthropicを上回る＝長寿投資家マンシ・フクマニ氏",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3UnJMS2JEX1ItVVFkZG9PVzBBOE50NVRvTFl2RjMzLU9BeU1hNGpUbkdqMkpQby1ENHhXWjZNeldNVGllQ0pUY1NPX2RCeXlma1hIWGdsTExndw?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2027-01-01T20:08:00+00:00",
+      "summary": "オゼンピックとマンジャロ、2025年の売上でOpenAIとAnthropicを上回る＝長寿投資家マンシ・フクマニ氏 BigGo ファイナンス",
+      "id": "59d9abd99ee234bb",
       "category": "テック",
       "topic": "テクノロジー・AI",
       "emoji": "🤖",
@@ -100,18 +220,6 @@
       "category": "音楽",
       "topic": "推しアーティスト",
       "emoji": "🎵",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "〝Claudeのチャット題名送信〟はいつから続いた？AIが付ける要約が外部業者へまさかの約2年半（尾藤克之） - エキスパート",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaHNTbmpndm9XaGtNU3Z5UUh3S1RjNU9GbjU5WE9XRjA2cnhnbzBrMmwyaHNMSnRlOFRlUHpmNlN5SFNKOFJYMnRjd1ZxdU5BX2tfdnp1V1VJOWFTQklZTU03aUwzbWVNTXBMV1NOTW42MmlXWTQ0Yjhkdy1vRTl2YlZGbGZPdEY4?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2027-01-01T14:53:48+00:00",
-      "summary": "〝Claudeのチャット題名送信〟はいつから続いた？AIが付ける要約が外部業者へまさかの約2年半（尾藤克之） - エキスパート Yahoo!ニュース",
-      "id": "8b09512128592999",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -151,66 +259,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "Anthropicが謝罪、Claudeのチャット名を2024年からSiftに送信",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeENiTldTZzBRa3FUeUZibzVOSXdwNDNPZUhzRHlIcjJxS0hLcXNPSHY1cXYxV3A4UUdKTVZ6OWRMYWJRa3JURGx5d0l2OTVhLTNyQ1I0NG45TTJrLXRZX3FQR3FteFgzMUNZZWVuX1FDRTRnUGVrNGEtOTB2T2ZJVkRQd0ROVUVMV2Ew?oc=5",
-      "source": "Pasquale Pillitteri",
-      "published": "2027-01-01T10:42:48+00:00",
-      "summary": "Anthropicが謝罪、Claudeのチャット名を2024年からSiftに送信 Pasquale Pillitteri",
-      "id": "ca97fbccf0a14d37",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "アンソロピック、チャット題名などを不正検知業者に「意図せず送信」──Claudeめぐる騒動が拡大",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13ZVlhTXNacGl0MjdMblVxN1F1eVFaZ0NnSk1UOW4xa3JhbGZjR3dMVHgxZ2FiUlNKWUs4Y1pGNjFtVzRLYnBwckpITUJSaG1NRXBicVFheGpQeDJ4cVhMT1dMWWhBWUFrRnA3V1Z3VFhHc3lZc2JxQ19XeXRwaEE?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2027-01-01T09:00:00+00:00",
-      "summary": "アンソロピック、チャット題名などを不正検知業者に「意図せず送信」──Claudeめぐる騒動が拡大 Yahoo!ニュース",
-      "id": "8ef4dc8df5f3c445",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "YouTube動画「SolidCraft×Claude Code入門」を配信しました",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53dnBtZmtfYjFMNlVYLVg4M1JFSkppV3RhWWVoS1RXYlN1X0JJdHpCV2hOZjBDS0Y4SzNyNWJ1NXRKN2txNEJ2c2k2M0NiZjFuWEVaN1hzZTNoUUZpXzliU2pkRy1NZWc2R2xrdmlSNmp0ZXFCdTZTaWJnY3ZGQQ?oc=5",
-      "source": "FabScene",
-      "published": "2027-01-01T08:29:39+00:00",
-      "summary": "YouTube動画「SolidCraft×Claude Code入門」を配信しました FabScene",
-      "id": "22f4b7f1aaa7b441",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "Claudeのチャットタイトル誤共有が2年半、Anthropicが対象範囲を発表",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE02WjA1RXZyS2gxMXJudExEYTF6Z2loUG55QnZROWFrMW9JTWxlUXRNUTNvVGdhQy1qMlhxcUZxc1BYUQ?oc=5",
-      "source": "shiritomo",
-      "published": "2027-01-01T08:26:57+00:00",
-      "summary": "Claudeのチャットタイトル誤共有が2年半、Anthropicが対象範囲を発表 shiritomo",
-      "id": "03b8b71a10fa78f3",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "マスク氏、レーダーチャートを転載しGrok 5のClaude蒸留を否定 論争はなお沈静化せず",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PVlp6MHlNcXVzbF8tam5tWG1NT0ROdlVobTVPNEMyU3AzZlpMV3gyQ1NkUjVzYmp2eXQwWlVtazNuV3h1WkRIUzRBanhHcjd1ZFZ0ZzZKTnFoU1FQeGFSa0dhMUVNclcwVW9iOEJ3Q3oxUEpK?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2027-01-01T05:35:00+00:00",
-      "summary": "マスク氏、レーダーチャートを転載しGrok 5のClaude蒸留を否定 論争はなお沈静化せず BigGo ファイナンス",
-      "id": "ff1441c77f6095c4",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "鎌倉・鶴岡八幡宮、初詣客でにぎわい 三が日に２５０万人見込み、深夜から約千人が列（カナロコ by 神奈川新聞）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOVDlvWnU0bnB6MnZya1FMY2UxRmdlSU1VZWx2QUtKQ3h5Y09kNkp0QWpPRTE0X1ctN3BDWXYzR2tXZVdLVFBkczZJS1JDdzVNeHBGREozR0xKY3JsRThZUmJjT2tmZUh5NG5uc2lMejV5c1dJQXl5TV8tSzJ0MjA?oc=5",
       "source": "Yahoo!ニュース",
@@ -247,54 +295,6 @@
       "image": ""
     },
     {
-      "title": "Anthropic、2件のプライバシー問題を受け全面監査を開始 サプライヤー関係とデータ収集原則の公開を約束",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vTWVkNlJqWUY2aVEtOTJUbUxIUlNFMzRKQXZyMXVWUW5ydEFjWW53MzRfN21xZzd2YzNWeW5zOHBaTXVFSHhMRnV0dzVvejU3V2VvUHZZM2ZFMERCek5TTmJFSHoxZzl6SDh5MEpMX05QZnR3?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2027-01-01T04:25:00+00:00",
-      "summary": "Anthropic、2件のプライバシー問題を受け全面監査を開始 サプライヤー関係とデータ収集原則の公開を約束 BigGo ファイナンス",
-      "id": "17c051ae3d707dc1",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": ""
-    },
-    {
-      "title": "NVIDIAの研究「SceneAnything」、動画1本から編集できる3D場面を作る 主な結果はClaude Opus 5.5を使用",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yellVTkRwQms4R01BZjR1WlZQVkhWLXlZMk5zVDg2OUhmSk9odl9lZFVjNTgzTjJocTQ3Q1V3elNIaDNYdlRCTEdBSXhsMmFVVjI0?oc=5",
-      "source": "innovaTopia",
-      "published": "2027-01-01T03:59:00+00:00",
-      "summary": "NVIDIAの研究「SceneAnything」、動画1本から編集できる3D場面を作る 主な結果はClaude Opus 5.5を使用 innovaTopia",
-      "id": "067fb9980344470e",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "xAIがAnthropicの競合AIから無断でデータを盗んでいたと報道 — 規約違反を犯した相手が同時に億ドル規模の取引先という業界の構造的矛盾",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2S3dHcXZrMWhLQnpPWU43VGZqVm9oLW1PZy03akxnVE9CWW8yeExFQWlfdTJ5UXkyTjE4RVNmWUNQNDdDZ2xmNlhsdWVkZkdOM0NVQnpGSUJ5Y0hjOUVicnpXVVZuMFQ5WHIxWjd3?oc=5",
-      "source": "ai.freelance-job.com",
-      "published": "2027-01-01T03:55:32+00:00",
-      "summary": "xAIがAnthropicの競合AIから無断でデータを盗んでいたと報道 — 規約違反を犯した相手が同時に億ドル規模の取引先という業界の構造的矛盾 ai.freelance-job.com",
-      "id": "7e23687ce7512636",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "title": "AnthropicのCTO、Claudeのプライバシー上の不備を謝罪し、監査を開始",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXBkSHBMZXJuRVh4MHNNM0V3V0JpVDhYV3hwNm9WenhKUDRIeW51RlpVVkdDa2llRG41cnc5NkVuLTluYm5tclhtdGxTSU8zLU9XRDZJU0I1OTVJSG1kaFZxMHVoQ21IelhOb0VfU1d2TDdFSW5xY2J2U0Q2Y2x6a2tWTC1hckxDYkVrRVIyY3Y2NGhVLXN4bERXYw?oc=5",
-      "source": "Unite.AI",
-      "published": "2027-01-01T03:39:07+00:00",
-      "summary": "AnthropicのCTO、Claudeのプライバシー上の不備を謝罪し、監査を開始 Unite.AI",
-      "id": "1b31d10f27c28af8",
-      "category": "テック",
-      "topic": "テクノロジー・AI",
-      "emoji": "🤖",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "【2026年邦楽ライブレポまとめ】あいみょん／EBiDAN／藤井 風／米津玄師ら 日本を沸かせたライブの数々を振り返る",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObTJvOVRKZmpXdVkwbVM4Z0hpYXV4ZFozdnd0Z0ZCbjRkbTVmckVvVVNaX3hEa1hHNzFDRV8xT212d0FxSWRZRnNUVlFJdTFtRHNFcDVReUNvTjQ5M2Vwa2ZIb0h0SWc1Ri1KODFKNXFZWEZFX0lNZHp4N0lzWnQwckJJMzdEUGxPQWRWaWFQbXoyNHh4QmE0VGZqTjhlX1NoZ3NmcjlXQURvTW1yTzF6aVJRWURtZ1NkWTNtREc4elZSaW5naTV6RUhSYi0?oc=5",
       "source": "Yahoo!ニュース",
@@ -316,6 +316,18 @@
       "category": "地域",
       "topic": "地域ニュース 鎌倉",
       "emoji": "📍",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "安全地帯 45周年ツアー開催決定!!〜「玉置浩二が安全地帯になる最後の日。」 | 株式会社キョードーメディアスのプレスリリース",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfZ3JrQl80QjZQX2NmcXpETWlQV2t5U0hyYWpwV29ISlRuQXcySVlVMzQwMnhOTGp2aGpOTzJTM09fNHAtclNRcVZVYkdtWWM4ZF9NWTBKOUJFeDBDOER2b3psYXYxWlVuV1g0?oc=5",
+      "source": "PR TIMES",
+      "published": "2026-12-31T21:00:02+00:00",
+      "summary": "安全地帯 45周年ツアー開催決定!!〜「玉置浩二が安全地帯になる最後の日。」 | 株式会社キョードーメディアスのプレスリリース PR TIMES",
+      "id": "63a07b1aaaa30ba5",
+      "category": "音楽",
+      "topic": "ライブ・コンサート全般",
+      "emoji": "🎤",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -352,6 +364,18 @@
       "category": "武道",
       "topic": "合気道・武道",
       "emoji": "🥋",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "title": "NYダウ続落で始まる 米イランの対立警戒、金利上昇も重荷",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yYXJUS1dwUU5XRjhfR1hmRHpjQ3M2Z0ZVYVBFTEhjVGhYdi1ZQURQc3BCdDB0YzBDUUl0d3loTmxDd2JfVmJyRmtEQ2d2Vm12TE5ZSnBNTUw5aWlIeEthaHgyZ0JucVBPV28xeA?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-31T15:24:29+00:00",
+      "summary": "NYダウ続落で始まる 米イランの対立警戒、金利上昇も重荷 日本経済新聞",
+      "id": "d7055c4b3258bf99",
+      "category": "経済",
+      "topic": "経済・ビジネス",
+      "emoji": "💹",
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
@@ -523,12 +547,12 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "【鎌倉市】西鎌倉レ・シューで1月4日から苺フェア開催、限定3種が登場",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53WWpfWU1feWllTGo5Q3FhdVR0MXhPVnFjY3F2RV9iN0c5bG9UaTRpZW5oUVlLNkppenhla1czdUlLMEtRRl9raVJvalR0QWt6NnpyT1pReDNyTWRMczhBSERYM1llZjlsYTlOSzU3LURveTc2?oc=5",
-      "source": "湘南人",
-      "published": "2026-12-30T08:59:08+00:00",
-      "summary": "【鎌倉市】西鎌倉レ・シューで1月4日から苺フェア開催、限定3種が登場 湘南人",
-      "id": "fd65e7d34c0a315c",
+      "title": "鎌倉涼が地元で史上２人目の連覇ならず「ヘタでした。全然でしたね…」ＴＲ３号艇で５着～住之江ＱＣ",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLaHN6a21mOTJ3QnJSY2tPTjhSY3prdUUtUDBFdkZFejR4TmNqRl9yNjN2YmdsR0ZVbjdxY1VtMkxteFFlVmZFSUpEcFRwVnVYMDdHTHFqdnRIYXhXbjZzN3g2REVJU3dVeGtRNzF6NA?oc=5",
+      "source": "ボートナビ報知",
+      "published": "2026-12-30T09:42:00+00:00",
+      "summary": "鎌倉涼が地元で史上２人目の連覇ならず「ヘタでした。全然でしたね…」ＴＲ３号艇で５着～住之江ＱＣ ボートナビ報知",
+      "id": "e7bddd0a203a35c7",
       "category": "地域",
       "topic": "地域ニュース 鎌倉",
       "emoji": "📍",
@@ -691,18 +715,6 @@
       "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
-      "title": "NYダウ、続落し25ドル安 金利上昇を嫌気しハイテク株に売り",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03UENxX3lUSVN1TkVCaDB3dE5RazA4bmMtRTdLbHZzd2hPSmhQYU1ka2NETk9ZRWtPS1JEVW5hU1lTZzUyNzhHWDZYOXRReVF4SlRGSjdZQzQ1aXItcTR0X2l4OVMxS2lrZ1NGcg?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-29T21:16:19+00:00",
-      "summary": "NYダウ、続落し25ドル安 金利上昇を嫌気しハイテク株に売り 日本経済新聞",
-      "id": "12b4f2b361b325e3",
-      "category": "経済",
-      "topic": "経済・ビジネス",
-      "emoji": "💹",
-      "image": ""
-    },
-    {
       "title": "パン食べ放題なのに「店員が来てくれない」と炎上…サンマルクが運営「鎌倉パスタ」炎上から久々に訪れて見た“驚きの光景”",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XS096Y3dqRDZscnRDWTBzTDlLdnIzV0hBY0RUVjNhYTFzRDZWVDV4clBTbGRab24tcWVXV2xtVDEzMEJaNzhEM2xoMkdnYUVDRFhIXzNYZjh2WlJGUURqZjZwd25jTjU2MTFodUh1Y3dBWm1udk5oTm1ZMWFCS0E?oc=5",
       "source": "Yahoo!ニュース",
@@ -787,6 +799,18 @@
       "image": ""
     },
     {
+      "title": "米津玄師、Fujii Kaze（藤井 風）、Mrs. GREEN APPLE、back number……2026年J-POPシーンを牽引した7組の歩み",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NNG5ueGJtS1l5MzhlclViSXFJd0YwZnBkZ2MyMGkzUXNZVjFhUDBVLU8zQmRjTThoTVJMVEsxWEx3QmNsa1MyYmxvcTB1Z0Mta3FRRnpfRUVkQdIBX0FVX3lxTE9yZk1XWTlraWowaV9BUFdwV2hzenpibmZIVUVxWHBxdTN2eTF6VFpwWHdBRFlSLUJjcFRuSXFFcHNXOUNGbm5WUGxhcEloV2xUdVdsTHdFaE10a09EYUJr?oc=5",
+      "source": "リアルサウンド",
+      "published": "2026-12-28T20:50:09+00:00",
+      "summary": "米津玄師、Fujii Kaze（藤井 風）、Mrs. GREEN APPLE、back number……2026年J-POPシーンを牽引した7組の歩み リアルサウンド",
+      "id": "7dd3a2ffbaa5568c",
+      "category": "音楽",
+      "topic": "推しアーティスト",
+      "emoji": "🎵",
+      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "title": "【ドッカンバトル】待ち望んだ武道大会・セル（完全体）(極力)の評価や入手方法",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWkteEllUUgydF96a1B2UDJSVE9nUTFVVURPSUU5RXUxalpjWGpOblgxRlZMUnE1cVVOSDdwODQ3M0pqOUpuSTcyb1o1N1pWODI5b1E2c2hsaVhEYWE3bkZWdGhHWFlPWDEyTkRYckNpaEtZSWhyZ1RRZ004ZXVrRkJkekNPVW1KNm9Ia01DYWJiZ25LSjFlWVZrNWRmVmpDN3pmS3Rpdi13Y0dnYUswb3lB?oc=5",
       "source": "神ゲー攻略",
@@ -811,18 +835,6 @@
       "image": ""
     },
     {
-      "title": "米津玄師 2022 TOUR 変身 全公演セットリストまとめ",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAyUEhOaW1Jb0VsNzh6YTh5Sngyd3o3MllpSFVNYkxQSFZNZ1IzLTVVWWlpUnlSbHA5T09IdWZiSGR0R2dlM1N6UU5n?oc=5",
-      "source": "もとりょこblog -",
-      "published": "2026-12-28T16:30:17+00:00",
-      "summary": "米津玄師 2022 TOUR 変身 全公演セットリストまとめ もとりょこblog -",
-      "id": "3d2092a2026cfd2a",
-      "category": "音楽",
-      "topic": "推しアーティスト",
-      "emoji": "🎵",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
       "title": "UVERworld LIVE “危ない” TOUR 2026 ～TAKUYA∞ 生誕祭～",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBT0VJLXJVUjMxYjlDdmNVSHdKSnF4Sm8wbGxtd0pYZTBjOUtVQlJIVTlaTE12OUtWajZqUUpJTXduT0M3V2VwTHR2S1YwQQ?oc=5",
       "source": "WOWOW",
@@ -845,18 +857,6 @@
       "topic": "ライブ・コンサート全般",
       "emoji": "🎤",
       "image": ""
-    },
-    {
-      "title": "「Mr.Children Tour 2026 \"Saturday in the park\"」神奈川・横浜アリーナ公演の様子。（撮影：薮田修身） [画像ギャラリー 13/13]",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIZjBOS3B0RjFXXzljd2pMbUFqU0xpX0dGSVhaV01OQlNVOUpjMWFQNy1KMGYyb1NTZ0NsZFEyOU5ObGs0MU5GcF9NY0hUbEstRmVEbTd0S3FMTkJZb1FMQXFn?oc=5",
-      "source": "ナタリー",
-      "published": "2026-12-28T09:03:09+00:00",
-      "summary": "「Mr.Children Tour 2026 \"Saturday in the park\"」神奈川・横浜アリーナ公演の様子。（撮影：薮田修身） [画像ギャラリー 13/13] ナタリー",
-      "id": "e967dc25c772599f",
-      "category": "音楽",
-      "topic": "ライブ・コンサート全般",
-      "emoji": "🎤",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     },
     {
       "title": "【結果】12/26 第43回若潮杯争奪武道大会・剣道大会2026",
